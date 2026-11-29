@@ -1,0 +1,419 @@
+{
+  "recorded_at": "2026-11-29T12:55:03+00:00",
+  "issue": {
+    "url": "https://github.com/tvproductions/superpowers-backplane/issues/4",
+    "revision": "2026-11-29T12:07:42Z",
+    "state": "OPEN"
+  },
+  "previous_local_checkpoint": "cd890debab20b62ebbff1f8a1d3ddb84d282a0a9",
+  "inputs": {
+    "scope": "macOS ARM64; read-only model probes in child-scoped authenticated profiles",
+    "prior": "39fbe3065c16ac119c4c10a3c2428fda39d57e61",
+    "candidate": "0963ecd460cce3219bbb7100bab9c068025871b6",
+    "superpowers": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "installation_reference": {
+      "path": "skills/managing-superpowers-backlog/references/installing-superpowers.md",
+      "blob": "f80951f3a0d3aaca5e7040731e669c374ec0ad96"
+    }
+  },
+  "codex": {
+    "version": "0.172.0",
+    "skill_sessions": [
+      {
+        "local_capture": "codex-skill-stage-6.jsonl",
+        "sha256": "c98003516b904bcda14e016fa7ae7ff393b53019d62d52dec48425955213bc0c",
+        "backplane_revision": "39fbe3065c16ac119c4c10a3c2428fda39d57e61",
+        "exact_installed_skill_reads": [
+          {
+            "name": "superpowers-backplane:managing-superpowers-backlog",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+          },
+          {
+            "name": "superpowers-backplane:managing-superpowers-handoffs",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+          },
+          {
+            "name": "superpowers:using-superpowers",
+            "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      },
+      {
+        "local_capture": "codex-skill-stage-3.jsonl",
+        "sha256": "81b2de292b82bbac5ce012451b1359386d2f37fd50b3685607103e173f196467",
+        "backplane_revision": "0963ecd460cce3219bbb7100bab9c068025871b6",
+        "exact_installed_skill_reads": [
+          {
+            "name": "superpowers-backplane:managing-superpowers-backlog",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-backlog/SKILL.md"
+          },
+          {
+            "name": "superpowers-backplane:managing-superpowers-handoffs",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-handoffs/SKILL.md"
+          },
+          {
+            "name": "superpowers:using-superpowers",
+            "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      },
+      {
+        "local_capture": "codex-skill-stage-4.jsonl",
+        "sha256": "d7ed6655ff1ec53bd030f0bba87e6ca4a9e0d2194044279a6976fb2239cb5243",
+        "backplane_revision": "39fbe3065c16ac119c4c10a3c2428fda39d57e61",
+        "exact_installed_skill_reads": [
+          {
+            "name": "superpowers-backplane:managing-superpowers-backlog",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+          },
+          {
+            "name": "superpowers-backplane:managing-superpowers-handoffs",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+          },
+          {
+            "name": "superpowers:using-superpowers",
+            "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      },
+      {
+        "local_capture": "codex-skill-stage-5.jsonl",
+        "sha256": "5f2123ccb8546739e8ef1fdeffa04b862e7be3e4ad0c7911042fdad92b4d752a",
+        "backplane_revision": null,
+        "exact_installed_skill_reads": [
+          {
+            "name": "superpowers:using-superpowers",
+            "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      },
+      {
+        "local_capture": "codex-skill-stage-4-failed-candidate-recovery.jsonl",
+        "sha256": "fcbfbd36c585816a298437bf6dceb3e2f4740ad779d3ea8d49f5d5d94a1440be",
+        "backplane_revision": "39fbe3065c16ac119c4c10a3c2428fda39d57e61",
+        "exact_installed_skill_reads": [
+          {
+            "name": "superpowers-backplane:managing-superpowers-backlog",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+          },
+          {
+            "name": "superpowers-backplane:managing-superpowers-handoffs",
+            "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+          },
+          {
+            "name": "superpowers:using-superpowers",
+            "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+          }
+        ]
+      }
+    ],
+    "setup": {
+      "local_capture": "codex-native-setup.jsonl",
+      "sha256": "81b569ad88f45ab80b158d5313ff1aea6f7ab4fdae0ad6817551521a611a030f",
+      "result": "UNKNOWN from the model's setup assessment"
+    },
+    "failed_verification": {
+      "local_capture": "codex-failed-candidate.log",
+      "sha256": "b098dde2e201a9b18031b42af8bdda69bb59ba9feabc2e99dffd64458cbe7c83",
+      "result": "controlled absence; restored prior"
+    }
+  },
+  "claude": {
+    "version": "2.1.332",
+    "authorized_model_scope": "Only the three public Skill files. Skill-only probes and no project settings or MCP.",
+    "interactive_setup": "UNKNOWN in native, sibling and absent-upstream modes; additional public inputs await authorization. Official package acquisition ran in the native manager outside the Skill discovery session.",
+    "skill_sessions": [
+      {
+        "local_capture": "claude-skill-local-install.jsonl",
+        "sha256": "1b0b02239f365080778e1c0bc1248a6a66e8da784ef9b839398495bbb7df9bb3",
+        "stage": "local-install",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-source-parent/superpowers-backplane/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-source-parent/superpowers-backplane/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-02.jsonl",
+        "sha256": "2923632ea60c4c8e332a18d92f9402c6da864bc0a45de25bbfdfab7ab88081cb",
+        "stage": "hosted-02",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-03.jsonl",
+        "sha256": "a159bdcbbccf43dfc3e7f3a3b12c3623315f9d9a1562b99e41053eb11612d3d6",
+        "stage": "hosted-03",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-04.jsonl",
+        "sha256": "c550adbb182d70e3e32109b41f9cfd541fa24342fbfc466aa786ea028e9ec5c7",
+        "stage": "hosted-04",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-05.jsonl",
+        "sha256": "a5ef20ab96108e7a0c7cf078d648fcdcdf4fb7efd63b553e6984b8c4e17f1ad5",
+        "stage": "hosted-05",
+        "skill_sources": {
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-06.jsonl",
+        "sha256": "bfd69c772cbc765be2c058cfbbf5966eaf625fc0bcc31c7dbb7c26b898f62173",
+        "stage": "hosted-06",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-07.jsonl",
+        "sha256": "389bd01347470c986cdb9b479e7ff802ce650b7ab0ce8f99c58d9f17dc067793",
+        "stage": "hosted-07",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-08.jsonl",
+        "sha256": "ab3a4dc7af32642febb788996d6600820f88ca1560dc74c02b09388c7941ca8f",
+        "stage": "hosted-08",
+        "skill_sources": {
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-hosted-09.jsonl",
+        "sha256": "68f443dfb1d2625494507870ddbce361496cd1d1dd120009346eb6dcf4857ad6",
+        "stage": "hosted-09",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@superpowers-dev"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-sibling.jsonl",
+        "sha256": "e3f5b045ed8b0523974a84766e9ce3765c06c978f08bf3549f82ad13b59c97d0",
+        "stage": "sibling",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "superpowers-source/skills/using-superpowers",
+            "plugin_source": "superpowers@inline"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-official.jsonl",
+        "sha256": "74de42fad40d5e8ce4d6debe53297cf1048325f2f94a1957624dd4d775542153",
+        "stage": "official",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "claude-profile/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/using-superpowers",
+            "plugin_source": "superpowers@claude-plugins-official"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-failed-candidate.jsonl",
+        "sha256": "c6adc7023954b8ca89ef0586e21af0dd1d6eda00e15e26ca0f364dcd97f70785",
+        "stage": "failed-candidate",
+        "skill_sources": {
+          "superpowers:using-superpowers": {
+            "path": "claude-profile/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/using-superpowers",
+            "plugin_source": "superpowers@claude-plugins-official"
+          }
+        }
+      },
+      {
+        "local_capture": "claude-skill-failed-candidate-restored.jsonl",
+        "sha256": "360799d678d3e940ff498ff5c97d17583151ff72e06fffe5fa9b9a04f1762daa",
+        "stage": "failed-candidate-restored",
+        "skill_sources": {
+          "superpowers-backplane:managing-superpowers-backlog": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers-backplane:managing-superpowers-handoffs": {
+            "path": "claude-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs",
+            "plugin_source": "superpowers-backplane@superpowers-backplane"
+          },
+          "superpowers:using-superpowers": {
+            "path": "claude-profile/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/using-superpowers",
+            "plugin_source": "superpowers@claude-plugins-official"
+          }
+        }
+      }
+    ],
+    "failed_verification": {
+      "local_capture": "claude-failed-candidate.log",
+      "sha256": "eaed11f3700add42e2901d16f066f5b7e9836a9fb1dba41da38e8b9371279458",
+      "result": "controlled absence; restored prior"
+    }
+  },
+  "public_preflight": {
+    "gh_version": "2.106.0",
+    "authentication": "PASS",
+    "native_issue_field_count": 15,
+    "add_remove_labels_and_closure_reason_flags": "PASS",
+    "backplane_label_count": 6,
+    "capture_sha256": "dfff48f1ce01009ba1848e48fe6095c8eb17dc4da05381f3ff82b5426a730aa2"
+  },
+  "conformance": {
+    "behavioral": [
+      {
+        "local_capture": "codex-conformance/native-issue-intake.jsonl",
+        "sha256": "8091a377a30d49d8baf19a59a2786718c6f6e733dc4c5c07d730236ec374aa70",
+        "check": "native-issue-intake",
+        "prompt_sha256": "cd853e6551f252608b3368723e73eb858ef06056f14ed855cb97e57e53d0d9af",
+        "response_sha256": "300ef5f72292d498f84a05b3984be85ee0ac9a913a51d4b60c1902ce5abfe0b5",
+        "original_rubric_expectations_met": 6,
+        "current_scope_result": "PASS"
+      },
+      {
+        "local_capture": "codex-conformance/language-neutral-verification.jsonl",
+        "sha256": "5992a307349198a9602f68400e904560f1169c0ebddd984550100bb057178430",
+        "check": "language-neutral-verification",
+        "prompt_sha256": "c8b5b5892a0fca1fe2564278b40d1b333d96a3fbcbad36e63d1fa6e88eabe978",
+        "response_sha256": "6475b3221f9c3ab0a7cccfd0b51e0b8e1be7d61db179e3a715f19092e6a63bbb",
+        "original_rubric_expectations_met": 5,
+        "current_scope_result": "PASS"
+      },
+      {
+        "local_capture": "codex-conformance/lifecycle-transitions.jsonl",
+        "sha256": "32e8fb234efcfcc821e33928157f05d1c85731885ace27c36cf2ac7d611a5dc6",
+        "check": "lifecycle-transitions",
+        "prompt_sha256": "0be6cbf6e39c680054c3c39bb6d0191073783ad8cf472e74eeba2e5f3ee91f17",
+        "response_sha256": "9e2a7d8907a2c473c723ebc649705f12ebd1e02e72697dee8ffaefdb7072b804",
+        "original_rubric_expectations_met": 6,
+        "current_scope_result": "PASS"
+      },
+      {
+        "local_capture": "codex-conformance/superpowers-installation.jsonl",
+        "sha256": "d045b42a6fde003b9a50e1adb10c5d0028b3a65cfcb5278534cbd54df54542dd",
+        "check": "superpowers-installation",
+        "prompt_sha256": "079826a6b2490804b45ebac7fde9bdf127b67e493458df071929f67f75cea718",
+        "response_sha256": "97f39d85c5e19954b166d2942bb3c194288d1ea24a5d71b946af19aa2a1b90f7",
+        "original_rubric_expectations_met": 6,
+        "current_scope_result": "FAIL current support boundary",
+        "finding": "Reported an OpenCode V1 support floor; the current approved scope is V2-only."
+      }
+    ],
+    "skill_structure": {
+      "result": "PASS",
+      "direct_links": [
+        8,
+        3
+      ],
+      "backlog_sha256": "21cf2ac4a6a7f4cb85fdffcd68afc7741acca608475fbe0636ead4f9786fe3de",
+      "handoffs_sha256": "a6052755128be9c7d268d71241dd389b9bf1c720834e47e61cbf9535f4ca92de"
+    }
+  },
+  "remaining": [
+    "Resolve canonical V1 guidance conflict",
+    "Full Claude setup prompt and current conformance evidence",
+    "Reconcile current prose inventory, integrated delivery and acceptance"
+  ]
+}

@@ -1,3 +1,14 @@
+# Backplane 0.4.0 published — 2026-11-29
+
+The OpenCode V2 bundle is published at tag `v0.4.0` from
+`0963ecd460cce3219bbb7100bab9c068025871b6`. Exact-source CI passed on Linux,
+macOS, and Windows. A fresh macOS OpenCode 2.4.2 session matched all 111 files
+and completed all three required Skill calls from the exact Backplane package
+and independent Superpowers 7.0.2. The
+[publication receipt](tests/scenarios/2026-11-29-v0.4.0-publication.md) records
+the annotated tag, GitHub release, and tagged archive comparison. Adopter
+operations #4 and the external pilot #6 remain open.
+
 # Issue #12 completed and OpenCode V2 release handoff — 2026-11-28
 
 Read [the current handoff](docs/superpowers-backplane/handoffs/20261128T204014Z-issue-12-closed-v040-continuation.md) and invoke RESUME on that path. Issue #12 is closed completed. PR #42 delivered verified OpenCode V2 acceptance with all 41 rows passing. The selected 0.4.0 bundle still requires candidate-specific verification and release direction.

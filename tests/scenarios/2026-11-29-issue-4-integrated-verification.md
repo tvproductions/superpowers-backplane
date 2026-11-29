@@ -47,8 +47,36 @@ was `22f0b463e7a5e579904dd6211a520321035526f7` (7.0.2).
 | --- | --- |
 | AC1. Approved license recognition | SATISFIED. Hosted SPDX MIT and exact merged license bytes passed. |
 | AC2. Accurate support boundaries | SATISFIED. The merged README, guide and installation reference match reviewed inputs and the accepted V2-only scope. |
-| AC3. Followable adopter operations | Exact merged package installation and discovery passed at the host surfaces above. The [operations reconciliation](2026-11-29-issue-4-operations-reconciliation.md) maps prior setup, update, rollback, removal and recovery tests to their original hosts and pins. Those operation-specific results retain their stated scope. |
+| AC3. Followable adopter operations | SATISFIED. Exact merged package installation and discovery passed at the host surfaces above. The [operations reconciliation](2026-11-29-issue-4-operations-reconciliation.md) maps supported setup, update, rollback, removal and recovery paths to observed results at their tested hosts and pins. The remaining literal Claude sibling launch passed as described below. |
 | AC4. No required Projects, IssueOps or consuming-project runtime | SATISFIED. The merged README and operations guide retain those boundaries. The scoped Codex and Claude behavioral evidence exercises consumer-owned verification. |
 
-This receipt records integrated verification at the merge SHA. Issue
-closure is a separate operation.
+## Final acceptance review
+
+The independent closeout review confirmed AC1, AC2 and AC4 and identified
+one remaining literal-command observation for AC3. The earlier replay
+scored valid sibling setup using the documented `--plugin-dir` launch and
+both refusal cases using the complete PowerShell wrapper. It had recorded
+only the refusal paths for the literal wrapper.
+
+The final replay ran the unmodified fourth block from the merged Claude
+guide under PowerShell 7.7.0. The literal block SHA-256 was
+`cc0b619689114247d6c25cef2939a9fa04620528829ab6ad714d54bcbabc28a1`.
+The supplied sibling had the exact `obra/superpowers` Git origin, a clean
+tree, and the verified 7.0.2 revision and four required skill files. The
+wrapper reached its native `claude --plugin-dir` invocation. Claude Code
+2.1.332 displayed its interactive prompt in the isolated consumer, and
+`/exit` returned a successful exit for the wrapper. This launch complements
+the previous independently attributed setup and Skill executions.
+
+The merged OpenCode guide, adapter, metadata and skill entry points match
+the inputs used for prior accepted behavior. The V2 host conformance
+and operation results retain their original scopes.
+A separate attempt to check authentication for an optional fresh OpenCode
+model run encountered a managed-service port conflict. It produced no
+additional Skill result and does not change the passed package and catalog
+checks above. The verification acceptance relies on the documented V2
+runtime results at their original revisions and the exact merged package
+and relevant-byte comparisons.
+
+The accepted delivery remains the exact PR #43 merge SHA. This later
+receipt stores the criterion assessment separately.

@@ -28,7 +28,7 @@ This is policy alignment without circular template adoption.
 records the verified strict Astral engineering baseline.
 [Release v0.4.0](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.4.0)
 delivers OpenCode V2 acceptance. The full adoption milestone, adopter operations
-and external pilot remain open. See the [v0.4.0 scope](docs/superpowers-backplane/releases/2026-11-28-v0.4.0.md).
+and external pilot were open at publication. See the [v0.4.0 scope](docs/superpowers-backplane/releases/2026-11-28-v0.4.0.md).
 For development continuity, read `HANDOFF.md`.
 
 Backplane development **MUST** meet the

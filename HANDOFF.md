@@ -1,3 +1,7 @@
+# Adopter operations #4 completed, pilot #6 unblocked — 2026-11-29
+
+Read [the #4 closeout handoff](docs/superpowers-backplane/handoffs/20261129T194114Z-issue-4-closed-pilot-unblocked.md) and invoke RESUME on that path. PR #43 delivered verified adopter operations, and issue #4 closed completed. Pilot #6 has no open blockers. It remains in backlog with its own repository authorization and planning gates.
+
 # Backplane 0.4.0 published — 2026-11-29
 
 The OpenCode V2 bundle is published at tag `v0.4.0` from

@@ -20,7 +20,7 @@ monitoring, and handoffs belong here. The mode document separates intended
 scope from verified capability. The starter refers to these workflows.
 
 For this project's own releases, [the release-policy binding](docs/release-policy.md)
-adopts gz-skills-first-starter as the authoritative shared policy source,
+adopts GZ Starter as the authoritative shared policy source,
 including SemVer, new major-release PRDs and source consistency checks.
 This is policy alignment without circular template adoption.
 

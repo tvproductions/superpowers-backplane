@@ -87,7 +87,7 @@ extra distributions. For approved dependency changes use uv's owning commands,
 regenerate the lock and run the full applicable gate. Preserve unrelated pins.
 
 If the caller lacks the tested uv, use an authorized supported selection such
-as `uv tool run --from uv==0.13.7 uv ...`; do not change a machine-wide install
+as `uv tool run --from uv==0.13.10 uv ...`; do not change a machine-wide install
 as an incidental baseline repair. Nested tools must still resolve to the
 intended selection. Record actual provenance and changed behavior verification.
 

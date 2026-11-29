@@ -60,6 +60,10 @@ Configured selection does not update or prove normal-profile cache installation.
 Rollback source remains stable 7.0.1 / 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b.
 No starter adoption, user activation or consumer migration is performed.
 
+The [November 27 Windows maintenance](tests/scenarios/2026-11-27-dependency-maintenance.md)
+verified v7.0.2 as the stable release and tested repository-scoped gz-skills
+v0.14.0. The Windows development checkout remained on Superpowers v7.0.1.
+
 On November 29, the stable release still resolved to the commit above.
 Project declarations now select supporting gz-skills v0.15.0 at
 `fa8bc11d05d57eb98484cbdae81033ea825db956`. An isolated OpenCode V2 profile

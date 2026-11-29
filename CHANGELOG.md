@@ -2,9 +2,19 @@
 
 ## Unreleased
 
-The [selected 0.4.0 scope](docs/superpowers-backplane/releases/2026-11-28-v0.4.0.md)
-covers OpenCode V2 setup, lifecycle, and integrated acceptance. The acceptance
-record will identify the exact verified host and upstream combinations.
+## 0.4.0 — November 29, 2026
+
+- Support [OpenCode V2 installation and maintenance](docs/installing-opencode.md)
+  with the native `plugins` configuration and a separately installed
+  Superpowers plugin. The supported floor is OpenCode 2.0.4.
+- Cover native, sibling-checkout, and absent-upstream setup, plus immutable
+  install, update, rollback, uninstall, and recovery procedures.
+- The [integrated acceptance](tests/scenarios/2026-11-28-issue-12-opencode-v2-acceptance.md)
+  passed all 41 V2 rows. It used Windows OpenCode 2.1.4 with independently
+  installed Superpowers 7.0.1 and 7.0.2, and verified refusal on OpenCode
+  2.0.3 before loading the package.
+- See the [release scope](docs/superpowers-backplane/releases/2026-11-28-v0.4.0.md)
+  for the accepted work and the remaining adoption obligations.
 
 ## 0.3.0 — November 15, 2026
 

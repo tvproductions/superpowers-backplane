@@ -59,3 +59,11 @@ supporting gz-skills v0.13.0 (release SHA 0bdab63fc503c6b36e2dd487932689b4e555e4
 Configured selection does not update or prove normal-profile cache installation.
 Rollback source remains stable 7.0.1 / 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b.
 No starter adoption, user activation or consumer migration is performed.
+
+On November 29, the stable release still resolved to the commit above.
+Project declarations now select supporting gz-skills v0.15.0 at
+`fa8bc11d05d57eb98484cbdae81033ea825db956`. An isolated OpenCode V2 profile
+loaded both exact packages. The existing macOS development checkout still
+resolves to Superpowers v7.0.1. See the
+[maintenance verification](tests/scenarios/2026-11-29-dependency-refresh.md)
+for native discovery and scope.

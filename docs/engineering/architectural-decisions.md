@@ -7,10 +7,10 @@ their retrievable actual approval; new/material replacement choices require
 separate explicit approval of their identified edition before dependent work.
 Continue independent authorized tasks and preserve reviewed bytes/history.
 
-Use released gz-skills v0.13.0, source
-0bdab63fc503c6b36e2dd487932689b4e555e41a, for its readable
-[portable procedure](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/skills/gzs-architectural-decisions/SKILL.md)
-and [template](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/skills/gzs-architectural-decisions/references/adr-template.md).
+Use released gz-skills v0.15.0, source
+fa8bc11d05d57eb98484cbdae81033ea825db956, for its readable
+[portable procedure](https://github.com/tvproductions/gz-skills/blob/fa8bc11d05d57eb98484cbdae81033ea825db956/skills/gzs-architectural-decisions/SKILL.md)
+and [template](https://github.com/tvproductions/gz-skills/blob/fa8bc11d05d57eb98484cbdae81033ea825db956/skills/gzs-architectural-decisions/references/adr-template.md).
 Read the selected native source when available; configuration alone does not
 establish installation, discovery or behavior. Unavailable required content
 limits affected claims. This repository binding does not mandate gz-skills or

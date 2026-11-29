@@ -5,7 +5,7 @@
   // SUPERPOWERS.md remains the upstream dependency record.
   "plugins": [
     "superpowers@git+https://github.com/obra/superpowers.git#v7.0.2",
-    "git+https://github.com/tvproductions/gz-skills.git#v0.13.0"
+    "git+https://github.com/tvproductions/gz-skills.git#v0.15.0"
   ],
   // Backplane's own development skills supplement the managed plugins.
   "skills": ["./skills"]

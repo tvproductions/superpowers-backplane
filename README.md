@@ -61,7 +61,7 @@ Upstream Superpowers supplies the development workflow; this Backplane adds
 native GitHub backlog and product continuity around that workflow. gz-skills
 is a separate, optional companion, installed and configured independently.
 The three projects are meant to work together. For development here, this
-repository enables the released gz-skills `v0.13.0` plugin through repository
+repository enables the released gz-skills `v0.15.0` plugin through repository
 configuration for Codex, Claude Code and OpenCode V2. This is a development
 tool choice, not a dependency imposed on Backplane adopters or adoption of the
 starter bundle. Superpowers and Backplane retain their workflow authority;
@@ -71,8 +71,9 @@ independently under the ignored `.agents/superpowers` checkout and records that 
 revision in `SUPERPOWERS.md`.
 
 For repository-scoped OpenCode V2 use, `opencode.jsonc` pins the native
-Superpowers plugin to `v7.0.2`, gz-skills to `v0.13.0`, and exposes this
+Superpowers plugin to `v7.0.2`, gz-skills to `v0.15.0`, and exposes this
 repository's own `./skills`. Codex uses `.agents/plugins/marketplace.json`
 with `.codex/config.toml`; Claude Code uses `.claude/settings.json` at project
-scope. Native plugin managers own their caches; these settings do not enable
+scope. Claude Code pins the immutable marketplace index that selects gz-skills
+`v0.15.0`. Native plugin managers own their caches; these settings do not enable
 gz-skills account-wide. Restart an existing session to refresh its skill list.

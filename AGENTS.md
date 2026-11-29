@@ -106,7 +106,7 @@
 
 ## Companion Starter Guidance
 
-- [GZ Starter](https://github.com/tvproductions/gz-starter)
+- [GZ Lite](https://github.com/tvproductions/gzlite)
   is the authoritative shared engineering and release policy alignment source.
   Follow [docs/release-policy.md](docs/release-policy.md): check the source before
   release preparation, at scoped policy/tooling maintenance and when notified of

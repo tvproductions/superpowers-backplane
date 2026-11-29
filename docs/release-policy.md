@@ -3,9 +3,9 @@
 ## Authority
 
 The operator designated
-[GZ Starter](https://github.com/tvproductions/gz-starter)
+[GZ Lite](https://github.com/tvproductions/gzlite) (formerly GZ Starter)
 as the authoritative shared engineering and release policy alignment source.
-Its [versioning policy](https://github.com/tvproductions/gz-starter/blob/main/docs/versioning.md)
+Its [versioning policy](https://github.com/tvproductions/gzlite/blob/main/docs/versioning.md)
 owns SemVer classification, 0.x treatment, coherent minor-release bundles,
 compatible patches, newly written PRDs for every major including 1.0.0,
 independent component versions and immutable release identities.
@@ -208,3 +208,21 @@ Astral checkpoint is historical: the separate [full acceptance](../tests/scenari
 and v0.2.0 publication supersede that prerequisite's status. Current engineering
 compliance does not implement the remaining release doctrine. The design's
 current discussion-3 identity and earlier gap-review-2 receipt remain distinct.
+
+## Source review and dependency refresh — November 29, 2026
+
+The repository formerly named GZ Starter now resolves to GZ Lite. Reviewed
+`docs/versioning.md`, `CHANGELOG.md`, `docs/baseline-policy.md`, and
+`docs/engineering/python.md` at
+[main `152eb09`](https://github.com/tvproductions/gzlite/tree/152eb09b1f2479a19a8d4d108098d1866e979a66).
+The latest published release was
+[v0.14.1](https://github.com/tvproductions/gzlite/releases/tag/v0.14.1)
+at `a1992c659d15ee5b5c7f97ec0cb5989a216c5c58`.
+
+SemVer, coherent minor bundles, independent releases, a new PRD for every
+major, and Backplane's workflow ownership continue to apply. Retain Backplane's
+Python 3.14 family and minimum-only uv compatibility policy. The companion's
+adopter tooling and migration procedures apply to its own bundle; Backplane
+uses the published gz-skills package directly. The dependency update is
+independent of the selected OpenCode V2 release scope. See the
+[maintenance verification](../tests/scenarios/2026-11-29-dependency-refresh.md).

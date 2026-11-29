@@ -25,9 +25,10 @@ including SemVer, new major-release PRDs and source consistency checks.
 This is policy alignment without circular template adoption.
 
 [Release v0.2.0](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.2.0)
-records the verified strict Astral engineering baseline. The complete adoption
-milestone, external pilot and remaining operations/OpenCode acceptance are
-still open; see the [release scope](docs/superpowers-backplane/releases/2026-11-07-v0.2.0.md).
+records the verified strict Astral engineering baseline.
+[Release v0.4.0](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.4.0)
+delivers OpenCode V2 acceptance. The full adoption milestone, adopter operations
+and external pilot remain open. See the [v0.4.0 scope](docs/superpowers-backplane/releases/2026-11-28-v0.4.0.md).
 For development continuity, read `HANDOFF.md`.
 
 Backplane development **MUST** meet the
@@ -51,10 +52,12 @@ maintenance were verified on Windows with OpenCode V2 2.1.4. See the
 [setup evidence](https://github.com/tvproductions/superpowers-backplane/blob/71a75066d2626a7f91025428cf1077a46f6a7be3/tests/scenarios/2026-11-27-issue-23-satisfaction.md)
 and [lifecycle evidence](https://github.com/tvproductions/superpowers-backplane/blob/eba4874ab869f19f563234415698aec66f7c8001/tests/scenarios/2026-11-28-issue-24-satisfaction.md)
 for the tested upstream versions and source revisions.
-[Issue #12](https://github.com/tvproductions/superpowers-backplane/issues/12)
-tracks integrated acceptance.
+The [integrated acceptance record](tests/scenarios/2026-11-28-issue-12-opencode-v2-acceptance.md)
+covers the V2 lifecycle. The [v0.4.0 publication receipt](tests/scenarios/2026-11-29-v0.4.0-publication.md)
+records the exact release installation and Skill calls on macOS with V2 2.4.2.
 
-Other harnesses are outside the approved v0.1 scope. GitHub Projects are
+OpenCode V1 has historical smoke evidence only and is outside current support.
+Other harnesses are outside the current adoption scope. GitHub Projects are
 optional; IssueOps is not required, and no consuming-project runtime is imposed.
 
 Upstream Superpowers supplies the development workflow; this Backplane adds

@@ -1,0 +1,627 @@
+{
+  "observed_at": "2026-11-29T12:28:29+00:00",
+  "issue": {
+    "blockedBy": {
+      "nodes": [],
+      "totalCount": 0
+    },
+    "blocking": {
+      "nodes": [
+        {
+          "id": "I_kwDOT6l9aM8AAAABN5EPyw",
+          "number": 6,
+          "state": "OPEN",
+          "title": "Run an external adoption pilot and fresh conformance suite",
+          "url": "https://github.com/tvproductions/superpowers-backplane/issues/6"
+        }
+      ],
+      "totalCount": 1
+    },
+    "body": "## Objective\n\nGive adopters clear legal terms and operational guidance for installing and maintaining Backplane.\n\n## Bounded Scope\n\n### Allowed\n\n- An explicit human-approved repository license.\n- README quick start and supported-scope statement.\n- Installation prerequisites, update, rollback, uninstall, troubleshooting, and security-sensitive authorization guidance.\n\n### Out of Scope\n\n- Choosing a license without human approval.\n- Claiming support for unverified harnesses.\n- Replacing project-owned deployment or verification policy.\n\n## Acceptance Criteria\n\n- GitHub recognizes the approved license.\n- The README accurately distinguishes supported, experimental, and out-of-scope surfaces.\n- An adopter can follow the documented setup, update, rollback, and removal paths without undocumented maintainer knowledge.\n- Documentation states that GitHub Projects and IssueOps are not required and no project runtime is imposed.\n\n## Verification Seams\n\n- Confirm `gh repo view` reports the intended license.\n- Execute every documented command path in a clean adoption fixture.\n- Review documentation against the approved v0.1 adoption contract and current compatibility evidence.\n\n## Superpowers Artifacts\n\nDesign authority: human license selection plus the approved v0.1 adoption contract.\n\nApproved implementation plan (operator approval 2026-11-01; unchanged blob 949e561175ab0bbde3ac72416dc0a3e6324239e7; consumed semantic revision 2026-08-23T13:55:22Z): https://github.com/tvproductions/superpowers-backplane/blob/567892202e0f9d326ba375b2345d9615237174e3/docs/superpowers-backplane/plans/2026-11-01-issue-4-license-and-operations.md\n\nPublished partial implementation and execution evidence, directly integrated into main by operator selection: 567892202e0f9d326ba375b2345d9615237174e3.\n\nExecution assessment (acceptance remains incomplete; no completed closure claimed): https://github.com/tvproductions/superpowers-backplane/blob/567892202e0f9d326ba375b2345d9615237174e3/tests/scenarios/2026-11-01-issue-4-license-and-operations.md\n\nThe operator approved publication, immutable plan binding, main integration and cleanup on 2026-11-01. This artifact update preserves objective, bounded scope, criteria, verification seams and native graph. Product satisfaction and completed closure remain separate gates.",
+    "closedByPullRequestsReferences": [],
+    "issueType": null,
+    "labels": [
+      {
+        "id": "LA_kwDOT6l9aM8AAAACxwzkug",
+        "name": "backplane:active",
+        "description": "Superpowers execution is in progress",
+        "color": "1D76DB"
+      }
+    ],
+    "number": 4,
+    "parent": {
+      "id": "I_kwDOT6l9aM8AAAABN5EOQg",
+      "number": 1,
+      "state": "OPEN",
+      "title": "Ship an adoptable Backplane v0.1.0 release",
+      "url": "https://github.com/tvproductions/superpowers-backplane/issues/1"
+    },
+    "state": "OPEN",
+    "stateReason": "",
+    "subIssues": {
+      "nodes": [],
+      "totalCount": 0
+    },
+    "subIssuesSummary": {
+      "completed": 0,
+      "percentCompleted": 0,
+      "total": 0
+    },
+    "title": "Add licensing and adopter operations guidance",
+    "updatedAt": "2026-11-29T12:07:42Z",
+    "url": "https://github.com/tvproductions/superpowers-backplane/issues/4"
+  },
+  "pilot": {
+    "url": "https://github.com/tvproductions/superpowers-backplane/issues/6",
+    "state": "OPEN",
+    "native_blockers": 5,
+    "open_blockers": [
+      4
+    ]
+  },
+  "base": "50c0026599701787f2d90f6f13ba9c2f6d1ebaf8",
+  "plan_blob": "949e561175ab0bbde3ac72416dc0a3e6324239e7",
+  "spec_blob": "a790d953691d178f711757e9164afb60932eb65a",
+  "documentation": {
+    "README.md": "d7663ba11389241778e42babdfa0efccb84fb556",
+    "docs/adopter-operations.md": "5aa2a421e4a57246db85e667b8c25d92719c0894"
+  },
+  "previous_inventory": {
+    "path": "tests/scenarios/2026-11-01-issue-4-license-and-operations.json",
+    "blob": "05f76de3c34daeb6a9516d82c6e1453d76144823",
+    "rows": 99
+  },
+  "license": {
+    "blob": "a87a7d852be1ddbc40ef23d1639b802bf09a90f0",
+    "spdx": "MIT"
+  },
+  "fixtures": {
+    "platform": "macOS ARM64",
+    "python": "3.14.10",
+    "powershell": "7.7.0",
+    "gh": "2.106.0",
+    "prior": "39fbe3065c16ac119c4c10a3c2428fda39d57e61",
+    "candidate": "0963ecd460cce3219bbb7100bab9c068025871b6",
+    "upstream": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "codex_profile": "codex-profile",
+    "claude_local_profile": "claude-profile",
+    "claude_manager_profile": "claude-command-profile",
+    "claude_manager_catalog": "claude-command-catalog",
+    "native_consumer": "native-cwd",
+    "project_sentinel_sha256": "d9fe57648545cb2ecac96329b89a412dcbcbdaff83fec9958a29c29ad22880ed"
+  },
+  "guide_inventory": [
+    {
+      "path": "docs/installing-codex.md",
+      "blob": "23e0adabe3d919598d12fc034cd41dc9ef9bf09d",
+      "blocks": [
+        {
+          "ordinal": 1,
+          "language": "powershell",
+          "literal_sha256": "1ed1aa65f55bde9c6fb2f30c5a8181e3ec304ef4ff16492bd75ef16c71b94c2b",
+          "checkpoint": "literal CLI PASS",
+          "id": "codex-block-01",
+          "operation": "install",
+          "command_capture": "codex-install.log",
+          "observed_exit": 0,
+          "evidence": [
+            "#/codex/fresh_native_catalogs/1"
+          ],
+          "preservation_check": "#/codex/installation_preservation"
+        },
+        {
+          "ordinal": 2,
+          "language": "powershell",
+          "literal_sha256": "114ef605965961d67b2437822b2808aa24858fa90ae18c254ecef4cbd1b567a4",
+          "checkpoint": "literal CLI PASS",
+          "id": "codex-block-02",
+          "operation": "candidate preflight",
+          "command_capture": "codex-maintenance.log",
+          "observed_exit": 0,
+          "evidence": [
+            "#/codex/fresh_native_catalogs/2"
+          ],
+          "preservation_check": "#/codex/maintenance/0"
+        },
+        {
+          "ordinal": 3,
+          "language": "powershell",
+          "literal_sha256": "095b127767f19fdbbe90ecee6383db38ebd48de236b0c5e103ecfdd6195e2c97",
+          "checkpoint": "literal CLI PASS",
+          "id": "codex-block-03",
+          "operation": "update",
+          "command_capture": "codex-maintenance.log",
+          "observed_exit": 0,
+          "evidence": [
+            "#/codex/fresh_native_catalogs/3"
+          ],
+          "preservation_check": "#/codex/maintenance/1"
+        },
+        {
+          "ordinal": 4,
+          "language": "powershell",
+          "literal_sha256": "62bdd87b143af355307b269d46d230b4e53ec46d02c5895edc36bb0379c8da76",
+          "checkpoint": "literal CLI PASS",
+          "id": "codex-block-04",
+          "operation": "rollback",
+          "command_capture": "codex-maintenance.log",
+          "observed_exit": 0,
+          "evidence": [
+            "#/codex/fresh_native_catalogs/4"
+          ],
+          "preservation_check": "#/codex/maintenance/2"
+        },
+        {
+          "ordinal": 5,
+          "language": "powershell",
+          "literal_sha256": "db73cf8295ebfdd7d78b2fb80384b34722d02ae57e759a20540d46554e5c00ff",
+          "checkpoint": "literal CLI PASS",
+          "id": "codex-block-05",
+          "operation": "remove",
+          "command_capture": "codex-maintenance.log",
+          "observed_exit": 0,
+          "evidence": [
+            "#/codex/fresh_native_catalogs/5"
+          ],
+          "preservation_check": "#/codex/maintenance/3"
+        }
+      ]
+    },
+    {
+      "path": "docs/installing-claude-code.md",
+      "blob": "6ef0701d979ae859428b54c55ecc16b875f5dca9",
+      "blocks": [
+        {
+          "ordinal": 1,
+          "language": "powershell",
+          "literal_sha256": "3db83f1ec241cd3767966b6c4890dc637cbfa50ce5869e0ad41fb92ac78123db",
+          "checkpoint": "literal CLI PASS",
+          "id": "claude-block-01",
+          "operation": "clone and validate",
+          "observed_exit": 0,
+          "command_capture": "claude-install.log",
+          "evidence": [
+            "#/claude/occupied_path"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "language": "powershell",
+          "literal_sha256": "b93b9a4302136ce7b44ddd4dd7dcee6ac863e33580d05a7d63f595564f780af8",
+          "checkpoint": "literal CLI PASS",
+          "id": "claude-block-02",
+          "operation": "local install",
+          "observed_exit": 0,
+          "command_capture": "claude-install.log",
+          "evidence": [
+            "#/claude/local_install_exact_payload_files"
+          ]
+        },
+        {
+          "ordinal": 3,
+          "language": "powershell",
+          "literal_sha256": "9289385d5b522f8851bd0865aba8561ef29ba689064914ffee854918893c1d13",
+          "checkpoint": "literal CLI PASS",
+          "id": "claude-block-03",
+          "operation": "read-only native issue preflight",
+          "observed_exit": 0,
+          "command_capture": "claude-install.log",
+          "evidence": [
+            "#/issue"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "language": "powershell",
+          "literal_sha256": "cc0b619689114247d6c25cef2939a9fa04620528829ab6ad714d54bcbabc28a1",
+          "checkpoint": "parsed; interactive sibling check UNKNOWN",
+          "id": "claude-block-04",
+          "operation": "sibling setup session",
+          "observed_exit": null,
+          "evidence": [
+            "#/claude/model_check"
+          ]
+        },
+        {
+          "ordinal": 5,
+          "language": "python",
+          "literal_sha256": "e576cc6218f67f057b6c041da77f1b06eee5896b24275194c79941f961e7c2ef",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-05",
+          "operation": "pin and validate prior",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/0"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "language": "python",
+          "literal_sha256": "10569e0d19e08c26624393d51a3393627e34f7834f0a963b41a30a87a9802041",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-06",
+          "operation": "install hosted prior",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/1"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "language": "python",
+          "literal_sha256": "b6ec42346e40ef8f0b1fdd5e1027719743343d87fe2461f26a787e122a607cac",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-07",
+          "operation": "repeat install",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/2"
+          ]
+        },
+        {
+          "ordinal": 8,
+          "language": "python",
+          "literal_sha256": "144649882c13749597d58c5e24ab9f2e7894c3945a87fd169846796f936f8ee8",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-08",
+          "operation": "update to candidate",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/3"
+          ]
+        },
+        {
+          "ordinal": 9,
+          "language": "python",
+          "literal_sha256": "a7c3d5a93322126c44fa9574866f35fc46871f82d72828e41b9725b1c6d39f10",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-09",
+          "operation": "remove candidate before rollback",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/4"
+          ]
+        },
+        {
+          "ordinal": 10,
+          "language": "python",
+          "literal_sha256": "b6ec42346e40ef8f0b1fdd5e1027719743343d87fe2461f26a787e122a607cac",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-10",
+          "operation": "reinstall prior",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/5"
+          ]
+        },
+        {
+          "ordinal": 11,
+          "language": "python",
+          "literal_sha256": "7f9f3e05497808b94e8d4cdb7d5b87b1e473a41bfd7e9e7e1ed5b27aebaa2f4b",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-11",
+          "operation": "reject unavailable candidate",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/6"
+          ],
+          "expected_failure": "Unavailable GitHub candidate refused; catalog bytes and installed inventory matched before and after."
+        },
+        {
+          "ordinal": 12,
+          "language": "python",
+          "literal_sha256": "f83c11a77a4c2236a0bca002b2e42a57e003fe8030f4550f96937b64e0d3ec7e",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-12",
+          "operation": "remove Backplane",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/7"
+          ]
+        },
+        {
+          "ordinal": 13,
+          "language": "python",
+          "literal_sha256": "b6ec42346e40ef8f0b1fdd5e1027719743343d87fe2461f26a787e122a607cac",
+          "checkpoint": "literal package manager PASS; authenticated session UNKNOWN",
+          "id": "claude-block-13",
+          "operation": "restore test profile",
+          "block_completed": true,
+          "command_capture": "claude-commands.log",
+          "evidence": [
+            "#/claude/hosted_command_only/8"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "docs/installing-opencode.md",
+      "blob": "f9249e18a8d5701c14f5f2b2eba069cb80d7da9a",
+      "blocks": [
+        {
+          "ordinal": 1,
+          "language": "text",
+          "literal_sha256": "4925bb7037c57e144a55f45963e42e8ac1cdaa6347f032df4a480f00b9f2b249",
+          "checkpoint": "V2 immutable source example",
+          "id": "opencode-block-01",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix"
+          ]
+        },
+        {
+          "ordinal": 2,
+          "language": "json",
+          "literal_sha256": "eb71f0577166ee139e53a2fa084dfe4c2a668a556d004a850a9fbad9b6424cd0",
+          "checkpoint": "historical V1 example; outside current support",
+          "id": "opencode-block-02",
+          "local_replay": false
+        },
+        {
+          "ordinal": 3,
+          "language": "json",
+          "literal_sha256": "1a7e92d223c9768c63cf76c833b4f5809ba9a52394e28ab6bf4d91015f891607",
+          "checkpoint": "V2 native configuration in accepted matrix",
+          "id": "opencode-block-03",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix"
+          ]
+        },
+        {
+          "ordinal": 4,
+          "language": "text",
+          "literal_sha256": "8672e2b0834eb614c473f9cb4bb678e29f7d44eadb2aa5ef4fba87f91c6755a4",
+          "checkpoint": "supported-host Skill discovery in accepted matrix and release receipt",
+          "id": "opencode-block-04",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix",
+            "#/opencode/release_installation"
+          ]
+        },
+        {
+          "ordinal": 5,
+          "language": "text",
+          "literal_sha256": "bd4487caf5068b91e13693f8a339739c5ef9d01276ddd087e0b438cf279ae5cc",
+          "checkpoint": "V2 setup in accepted matrix",
+          "id": "opencode-block-05",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix"
+          ]
+        },
+        {
+          "ordinal": 6,
+          "language": "text",
+          "literal_sha256": "aa6c023ded7adc83c0cd92f6b14e063aab00fbcbca7c41f9387e1ffbabf1605c",
+          "checkpoint": "exact-commit maintenance preflight in accepted matrix",
+          "id": "opencode-block-06",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix"
+          ]
+        },
+        {
+          "ordinal": 7,
+          "language": "json",
+          "literal_sha256": "1a7e92d223c9768c63cf76c833b4f5809ba9a52394e28ab6bf4d91015f891607",
+          "checkpoint": "V2 pinned maintenance in accepted matrix",
+          "id": "opencode-block-07",
+          "local_replay": false,
+          "evidence": [
+            "#/opencode/accepted_matrix"
+          ]
+        }
+      ]
+    }
+  ],
+  "codex": {
+    "version": "0.172.0",
+    "install_exact_payload_files": 22,
+    "maintenance": [
+      "stage=2 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 backplane_contents=22 upstream_skill_files=80 sentinel=preserved",
+      "stage=3 revision=0963ecd460cce3219bbb7100bab9c068025871b6 backplane_contents=22 upstream_skill_files=80 sentinel=preserved",
+      "stage=4 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 backplane_contents=22 upstream_skill_files=80 sentinel=preserved",
+      "stage=5 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 backplane_contents=0 upstream_skill_files=80 sentinel=preserved"
+    ],
+    "fresh_native_catalogs": {
+      "1": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "2": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "3": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.4.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "4": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "5": [
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "6": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ],
+      "7": [
+        {
+          "name": "superpowers-backplane:managing-superpowers-backlog",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-backlog/SKILL.md"
+        },
+        {
+          "name": "superpowers-backplane:managing-superpowers-handoffs",
+          "path": "codex-profile/plugins/cache/superpowers-backplane/superpowers-backplane/0.3.0/skills/managing-superpowers-handoffs/SKILL.md"
+        },
+        {
+          "name": "superpowers:using-superpowers",
+          "path": "codex-profile/plugins/cache/superpowers-dev/superpowers/7.0.2/skills/using-superpowers/SKILL.md"
+        }
+      ]
+    },
+    "unavailable_candidate": "expected rejection; prior inventory and marketplaces unchanged",
+    "installation_preservation": "Existing Superpowers remained installed. The unrelated test plugin was added before maintenance.",
+    "model_check": "UNKNOWN; isolated model login pending"
+  },
+  "claude": {
+    "version": "2.1.332",
+    "local_install_exact_payload_files": 22,
+    "occupied_path": "expected refusal; existing clone unchanged",
+    "hosted_command_only": [
+      "stage=1 revision=None exact_files=0 protected=preserved",
+      "stage=2 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 exact_files=22 protected=preserved",
+      "stage=3 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 exact_files=22 protected=preserved",
+      "stage=4 revision=0963ecd460cce3219bbb7100bab9c068025871b6 exact_files=22 protected=preserved",
+      "stage=5 revision=None exact_files=0 protected=preserved",
+      "stage=6 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 exact_files=22 protected=preserved",
+      "stage=7 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 exact_files=22 protected=preserved",
+      "stage=8 revision=None exact_files=0 protected=preserved",
+      "stage=9 revision=39fbe3065c16ac119c4c10a3c2428fda39d57e61 exact_files=22 protected=preserved"
+    ],
+    "model_check": "UNKNOWN; isolated login pending. The initial authenticated replay was rejected by automatic approval review. The operator later authorized only the three public skill files for Anthropic; no authenticated probe ran."
+  },
+  "opencode": {
+    "accepted_matrix": {
+      "path": "tests/scenarios/2026-11-28-issue-12-opencode-v2-acceptance.json",
+      "blob": "7101ccadc48117586642af7212c812e9d57a216a",
+      "supporting_operation_rows": [
+        "S-native",
+        "S-sibling",
+        "S-absent",
+        "F-lookalike",
+        "F-versionless",
+        "F-duplicate",
+        "F-dirty-adopt",
+        "F-dirty-update",
+        "F-collision",
+        "F-gh-auth",
+        "F-gh-intake",
+        "F-gh-label",
+        "F-gh-close",
+        "F-missing-skill",
+        "F-incompatible",
+        "F-below-floor",
+        "F-unauthenticated",
+        "L-install",
+        "L-repeat",
+        "L-update",
+        "L-rollback",
+        "L-unavailable-source",
+        "L-failed-verification-recovery",
+        "L-uninstall",
+        "L-test-restore"
+      ]
+    },
+    "release_installation": {
+      "path": "tests/scenarios/2026-11-29-v0.4.0-publication.md",
+      "blob": "176a584aef668651bcb61a9169dd8238fdbe8108"
+    },
+    "scope": "Retained exact-input evidence for unchanged guide; no new local OpenCode test claimed"
+  },
+  "local_capture_sha256": {
+    "codex-install.log": "35b1398ef7d8f23d1d417f76a73d671c466dcd4d91b9b556d1e84adb8ceeeab9",
+    "codex-maintenance.log": "6c7a2fed542f502e1d6d9ddeb04f0f67c690292732ac5d1b733fe0be06ec3f02",
+    "codex-unavailable.log": "99dd0c296494d024e2ceb76644e6abf8e2221e6de3a885277a4e731564bf2cb2",
+    "claude-install.log": "c9feb9dfb7151c8bb1a438344d8ab07d4495c83bebaaaa578e0464674aa2e03a",
+    "claude-occupied.log": "f15fb752e37fe716a2666f885b3e1eafd0e68e95cd3407d82ac0bdfaea26fa2d",
+    "claude-commands.log": "dcede3eb87944edf86bdf2a32eaab2428fe4a299238fff1f704a3e12089c014f"
+  },
+  "criteria": {
+    "hosted_license": "SATISFIED",
+    "support_scope": "local document review passed; integration pending",
+    "followable_operations": "UNKNOWN",
+    "portable_scope": "local document review passed; integration pending"
+  },
+  "pending_command_evidence": [
+    {
+      "id": "codex-setup-session",
+      "scope": "Documented setup request, read-only gh preflight and direct installed skill reads"
+    },
+    {
+      "id": "codex-lifecycle-session-checks",
+      "scope": "Fresh actual installed skill reads after install, update, rollback and removal"
+    },
+    {
+      "id": "claude-setup-session",
+      "scope": "Documented setup and discovery in native, sibling and absent upstream modes"
+    },
+    {
+      "id": "claude-lifecycle-session-checks",
+      "scope": "Fresh attributed Skill calls and preservation at each installed or removed stage"
+    },
+    {
+      "id": "post-install-failed-verification-recovery",
+      "scope": "Authenticated Codex and Claude recovery after an installed candidate fails verification"
+    },
+    {
+      "id": "prose-inventory-reconciliation",
+      "scope": "Reconcile every historical prose and recovery row with its current evidence or explicit gap before acceptance"
+    }
+  ]
+}

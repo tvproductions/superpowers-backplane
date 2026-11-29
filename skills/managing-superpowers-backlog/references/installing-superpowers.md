@@ -24,6 +24,12 @@ authoritative `obra/superpowers` Git package source or an official marketplace
 channel that upstream itself documents. A package cache need not be a Git
 checkout.
 
+Check the current installation guide for the active host's support boundary
+before changing the installation. OpenCode V1 support is deprecated. Backplane
+supports OpenCode V2 starting at 2.0.4, as documented in the
+[OpenCode installation guide](../../../docs/installing-opencode.md). For OpenCode
+V1 or V2 below 2.0.4, report the host as unsupported and stop.
+
 1. Verify the active harness and package identity. Confirm the source or
    catalog is upstream-documented; reject lookalikes, unknown provenance, and
    conflicting duplicate installations.
@@ -37,9 +43,6 @@ checkout.
    solely to satisfy checkout-mode rules. If upstream is absent, install it
    through that harness's documented stable channel and preserve host prompts
    and permissions.
-5. Check the host compatibility boundary in the v0.1 adoption specification.
-   OpenCode V1 starts at 1.18.29 and V2 at 2.0.4; an older version is reported
-   unsupported until separately tested and approved.
 
 The repository's own development checkout at `.agents/superpowers` remains a
 separate checkout. Its existence does not prove another harness has an

@@ -18,13 +18,12 @@ leave GitHub issue state unchanged.
 | --- | --- | --- |
 | Codex | [Installation, setup, pinned change/restoration and removal](installing-codex.md); [native acceptance](../tests/scenarios/2026-09-19-codex-installation.md) | Historical Windows evidence, with the exact CLI and source revisions recorded there; replay for changed inputs |
 | Claude Code | [Installation, setup, troubleshooting, update, rollback and removal](installing-claude-code.md); [integrated acceptance](../tests/scenarios/2026-10-26-issue-11-satisfaction.md) | Accepted on Claude Code 2.1.311, with separately recorded upstream inputs and immutable Backplane delivery; other versions/platforms need their own evidence |
-| OpenCode V1/V2 | [Pinned initial installation and skill loading](installing-opencode.md); [initial-smoke acceptance](../tests/scenarios/2026-11-01-issue-20-satisfaction.md) | Initial native smokes used V1 1.18.31 and V2 2.1.4. Full setup/failure coverage belongs to #21/#23; lifecycle to #22/#24; final acceptance to #12 |
+| OpenCode V2 | [Installation, setup, update, rollback and removal](installing-opencode.md) · [Integrated V2 acceptance](../tests/scenarios/2026-11-28-issue-12-opencode-v2-acceptance.md) | Supported floor 2.0.4. Windows V2 2.1.4 covered setup, lifecycle and recovery. The [v0.4.0 receipt](../tests/scenarios/2026-11-29-v0.4.0-publication.md) covers the exact release installation and three Skill calls on macOS V2 2.4.2 |
 
-Other harnesses are outside the approved v0.1 contract. OpenCode update,
-rollback and uninstall are pending verification; do not extrapolate them from
-an initial package load. The contract floors V1 1.18.29 and V2 2.0.4 do not
-mean that every later host release has been tested. This is development source;
-manifest version `0.1.0` alone does not establish a published release.
+OpenCode V1 appears in the [historical adapter smoke record](../tests/scenarios/2026-11-01-issue-20-satisfaction.md)
+and is outside current support. Other harnesses are outside the current adoption
+scope. Choose a source from [published releases](https://github.com/tvproductions/superpowers-backplane/releases)
+and confirm its immutable Git revision.
 
 ## First installation and setup
 
@@ -43,8 +42,8 @@ manifest version `0.1.0` alone does not establish a published release.
 4. In a fresh session, directly load upstream `using-superpowers` and both
    Backplane skills. Record their separate installation roots, host version,
    upstream source/version or revision, Backplane revision and `gh` capability
-   checks. Package installation alone is not completed setup. OpenCode's
-   initial discovery smoke remains distinct from full setup acceptance.
+   checks. Complete the host guide's setup and capability checks after package
+   discovery succeeds.
 
 The linked guides own executable commands and input prompts. Run their blocks
 in order, with the recorded revision/profile substitutions and immediate
@@ -108,6 +107,7 @@ defines the precise lifecycle conditions.
 
 Historical acceptance retains its original inputs. Changed guide commands,
 packages, host versions or upstream inputs require affected checks to be rerun.
-See the [#4 execution evidence](../tests/scenarios/2026-11-01-issue-4-license-and-operations.md)
-for current replay and hosted-license gaps; this document does not certify
-unperformed operations or complete the pending host issues.
+See the [#4 issue](https://github.com/tvproductions/superpowers-backplane/issues/4)
+for the adopter-operations acceptance status and the
+[initial replay record](../tests/scenarios/2026-11-01-issue-4-license-and-operations.md)
+for the original command observations.

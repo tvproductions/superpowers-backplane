@@ -1,3 +1,7 @@
+# Heavy SDD reconciliation findings and proposed sequence — 2026-11-30
+
+Read the [#45 findings handoff](docs/superpowers-backplane/handoffs/20261130T012351Z-issue-45-heavy-sdd-findings-and-sequence.md) and invoke RESUME on that path. The [report](tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) accounts for all twelve archived requirements and the [proposed sequence](docs/superpowers-backplane/plans/2026-11-30-heavy-sdd-follow-up-sequence.md) orders six candidate outcomes under #44. On re-entry, reconcile the handoff's recorded managed-worktree state with this checkout and start with maintainer review of #45 and the prospective 1.0 scope decision. Follow-up issue intake remains pending scope approval.
+
 # Heavy SDD intake and handoff scope check — 2026-11-30
 
 Read [the current handoff](docs/superpowers-backplane/handoffs/20261130T003924Z-heavy-sdd-intake-and-handoff-scope.md) and invoke RESUME on that path. Heavy SDD has capability issue #44 and reconciliation child #45. The handoff scope check is on main. Pilot #6 and the Codex marketplace decision remain separate.

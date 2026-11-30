@@ -162,6 +162,10 @@
 - Treat Git sync as bidirectional: fetch and reconcile remote changes, include
   explicitly authorized local artifacts, and verify remote arrival. Do not call
   a sync complete while requested local artifacts remain untracked or unpushed.
+- When a handoff or Git sync preserves unfinished product implementation, apply
+  the [work-item scope check](skills/managing-superpowers-handoffs/references/handoff-contract.md#work-item-scope).
+  Report pending or deferred backlog intake and its next action even when Git
+  transport succeeds. Preserve the work under existing Git authorization.
 - Routine Git synchronization and small documentation/evidence publication need
   only guarded Git/file operations and verification. Do not invoke the full
   brainstorming, planning, worktree, execution, TDD, review, or branch-finishing

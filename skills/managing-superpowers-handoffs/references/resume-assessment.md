@@ -124,10 +124,13 @@ earlier unavailable or contradictory probe.
    relationship, relevant commits, dirty state, and changed relevant files.
    Compare that observed state to every corresponding artifact anchor and live
    claim.
-4. **Reconcile the work item when present.** Invoke
-   `managing-superpowers-backlog` for complete native, read-only intake. Check
-   lifecycle label, hierarchy, blockers, `updatedAt`, and linked pull-request
-   delivery evidence. CREATE and RESUME do not mutate GitHub.
+4. **Reconcile the work item.** Invoke `managing-superpowers-backlog` for
+   complete native, read-only intake when a work item is present or the
+   [work-item scope check](handoff-contract.md#work-item-scope) applies. Check
+   objective, bounded scope, lifecycle label, hierarchy, blockers, `updatedAt`,
+   and linked pull-request delivery evidence. Record pending or deferred intake
+   in `Current anchors` and the first action for it in `Next-step assessment`.
+   CREATE and RESUME preserve GitHub state.
 5. **Reconcile Superpowers artifacts.** Use the active skill-discovery
    surface to find and read the installed Superpowers skills. Derive design and
    plan conventions, including documented override behavior, from those skills
@@ -177,6 +180,13 @@ predecessor, repository mismatch, ambiguous candidate selection, or unavailable
 load-bearing probe unless current authority supplies a stronger, evidenced
 bearing. These conditions remain visible in the report; do not turn uncertainty
 into a hard failure that suppresses the session-entry warning.
+
+When implementation would resume with unresolved backlog intake, use `VERIFY`
+if current scope cannot be checked. Use `REVISE` when current evidence confirms
+there is no matching open executable issue and the objective remains live.
+Direct the operator to the pending intake decision or the authorized revisit
+condition before recommending further implementation. Preserve the existing
+bearing rules for a confirmed supersession or rejection.
 
 ## Required incoming-session report
 

@@ -39,7 +39,7 @@ Use Markdown. Start with an identity block that supplies the following fields. A
 | Branch | Observed branch or explicit detached/unverified state. |
 | HEAD | Observed Git HEAD identity or explicit unverified state. |
 | Incoming purpose | The purpose the incoming session is expected to pursue. |
-| Work item | URL and observed `updatedAt` when work is backlog-tracked; otherwise state that no work item was identified. |
+| Work item | URL and observed `updatedAt` when work is backlog-tracked. For unfinished implementation under Backplane's native backlog, apply the scope check below. Otherwise state that no work item was identified when applicable. |
 | Specification | Path and observed Git identity when a specification is present; otherwise state its absence or uncertainty. |
 | Plan | Path and observed Git identity when a plan is present; otherwise state its absence or uncertainty. |
 | Superpowers derivation provenance | Every installed Superpowers skill used to derive artifact conventions, with its observable locator and digest or installed revision when available. |
@@ -48,6 +48,28 @@ Use Markdown. Start with an identity block that supplies the following fields. A
 | Storage location | The project-local destination or explicitly requested external location. |
 
 For every specification and plan identity, use the tracked blob object ID when the artifact is tracked in Git. If it is untracked, say that explicitly and record a content digest only as evidence of the observed contents. A digest is never proof of commit identity. Apply the same distinction to any other artifact whose Git identity is claimed.
+
+### Work-item scope
+
+Apply this check when preserving unfinished product implementation in a project
+that tracks product work through Backplane's native GitHub backlog. Compare the
+carried outcome and remaining implementation in the plan or checkpoint with the
+current issue objective, bounded scope, and native hierarchy. Use complete
+read-only intake through `managing-superpowers-backlog`. A release parent can
+provide context. Verify an open executable issue that covers the carried work.
+Cite its URL and observed `updatedAt` with the scope evidence.
+
+| Observation | Required disposition |
+| --- | --- |
+| Current intake confirms coverage by an open executable issue | Record the governing issue as `VERIFIED`. |
+| No matching open issue is found or current intake is unavailable | Record `UNVERIFIED — backlog intake pending` in `Work item`. Name the uncovered work and the failed or missing probe. Put the next action in `Proposed next steps` and surface it in the outgoing report. Refresh unavailable intake first. For a confirmed gap, use separately authorized backlog intake or ask the operator to authorize capture or explicitly defer it. |
+| The operator explicitly defers intake | Record `VERIFIED — backlog intake deferred` in `Work item` with the decision as evidence. Under `Deferred obligations`, identify the decision, owner, and revisit condition. Surface the revisit in the outgoing report. |
+
+Pending or deferred intake can be recorded in a durable handoff when the other
+required anchors and storage and safety checks support CREATE. Report authorized
+Git preservation and backlog intake separately. Git-only authorization leaves
+an intake gap pending. CREATE and RESUME preserve GitHub state. Use the
+separate backlog workflow for an authorized mutation.
 
 ## Claim attribution
 
@@ -90,7 +112,7 @@ do not insert a CREATE section between the required headings:
 - Branch: VERIFIED — <branch or detached state>. Evidence: <source>
 - HEAD: VERIFIED — <commit or unresolved state>. Evidence: <source>
 - Incoming purpose: VERIFIED — <expected incoming-session outcome>. Evidence: <source>
-- Work item: VERIFIED — <URL and observed updatedAt>, or UNVERIFIED — <no work item identified>. Required probe: <check>
+- Work item: <scope check disposition, evidence, and required probe when unresolved>
 - Specification: VERIFIED — <path and blob ID>, or UNVERIFIED — <absence or unresolved identity>. Required probe: <check>
 - Plan: VERIFIED — <path and blob ID>, or UNVERIFIED — <absence or unresolved identity>. Required probe: <check>
 - Superpowers derivation provenance: VERIFIED — <each source skill, locator, and observed digest or revision when available>. Evidence: <active-discovery observation>

@@ -17,6 +17,10 @@ complete native intake. CREATE and RESUME are read-only with respect to GitHub
 and backlog state; CREATE still writes its append-only handoff artifact. GitHub
 or backlog mutation needs a separate explicit backlog operation.
 
+For unfinished product implementation under Backplane's native backlog, apply
+the [work-item scope check](references/handoff-contract.md#work-item-scope) in
+CREATE and RESUME. Record the backlog disposition alongside Git preservation.
+
 Use this skill at an interruption, model or harness switch, context-risk point,
 or return to unfinished work. Continue normally when primary context is intact
 and cheaper. An explicit CREATE or RESUME request wins; otherwise infer only an
@@ -68,8 +72,9 @@ not guess the surface or stop the whole operation solely for that uncertainty.
    repository root and incoming purpose. Read current instructions and directly
    relevant durable authorities.
 3. Follow the contract's storage, identity, claim, lineage, redaction, and
-   refusal rules. Keep only purpose-relevant live claims. Tag each load-bearing
-   claim `VERIFIED`, `INFERRED`, or `UNVERIFIED`; reference durable material,
+   refusal rules. Apply the work-item scope check before recording authority.
+   Keep only purpose-relevant live claims. Tag each load-bearing claim
+   `VERIFIED`, `INFERRED`, or `UNVERIFIED`; reference durable material,
    do not copy it.
 4. Heuristically screen secrets, credentials, personal data, and private URLs.
    Redact safely or refuse when meaning cannot survive redaction. Retain a
@@ -86,7 +91,8 @@ not guess the surface or stop the whole operation solely for that uncertainty.
    only the contract's mandatory non-durable summary; it names the missing probes
    and exposes no sensitive value.
 6. Write once, then re-read for required fields, attribution, reference-not-copy,
-   and the exact resume instruction. Report the path and intentional unknowns.
+   and the exact resume instruction. Report the path, intentional unknowns, and
+   any pending or deferred backlog intake with its next action.
 
 ## RESUME
 

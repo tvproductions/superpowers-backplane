@@ -1,3 +1,7 @@
+# Heavy SDD intake and handoff scope check — 2026-11-30
+
+Read [the current handoff](docs/superpowers-backplane/handoffs/20261130T003924Z-heavy-sdd-intake-and-handoff-scope.md) and invoke RESUME on that path. Heavy SDD has capability issue #44 and reconciliation child #45. The handoff scope check is on main. Pilot #6 and the Codex marketplace decision remain separate.
+
 # Adopter operations #4 completed, pilot #6 unblocked — 2026-11-29
 
 Read [the #4 closeout handoff](docs/superpowers-backplane/handoffs/20261129T194114Z-issue-4-closed-pilot-unblocked.md) and invoke RESUME on that path. PR #43 delivered verified adopter operations, and issue #4 closed completed. Pilot #6 has no open blockers. It remains in backlog with its own repository authorization and planning gates.

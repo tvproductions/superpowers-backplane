@@ -2,12 +2,13 @@
 
 | Field | Value |
 | --- | --- |
-| Document revision | Draft 1 of the successor PRD |
+| Document revision | Draft 2 of the successor PRD |
 | Status | Proposed for maintainer review |
 | Product release in scope | Prospective Backplane `1.0.0` |
 | Capability | [Heavy SDD, #44](https://github.com/tvproductions/superpowers-backplane/issues/44) |
 | Proposed PRD approver | Jeffry Babb, Backplane maintainer |
-| Predecessor | [Approved September PRD at its archived commit](https://github.com/tvproductions/superpowers-backplane/blob/bc23c2f72a4eabc99ae9b60f9fad13eec1949ffc/docs/project/prd.md) |
+| Prior draft | Draft 1, SHA-256 `e11c5352f9a606f9817fc96d5fb5c9c24844ce3babc6d603d511eca9eda1256b` |
+| Historical predecessor | [Approved September PRD at its archived commit](https://github.com/tvproductions/superpowers-backplane/blob/bc23c2f72a4eabc99ae9b60f9fad13eec1949ffc/docs/project/prd.md) |
 | Review input | [#45 reconciliation report](../../../tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) |
 
 ## Purpose and users
@@ -18,7 +19,8 @@ The primary user is a maintainer adopting Heavy mode in a real repository. Backp
 
 ## Scope
 
-- Propose Codex, Claude Code, and OpenCode V2 as the 1.0 host baseline. The project declares the host variants it uses. Verify the exact installed Backplane and independent Superpowers sources on each declared variant. If a bundle is in scope, its owner also verifies the selected gz-skills, Superpowers, and Backplane combination. Use existing installed-host evidence where the tested inputs and claim match. [Current host support](../../adopter-operations.md)
+- Propose Codex, Claude Code, and OpenCode V2 as the 1.0 host baseline. Backplane owns verification of the complete Heavy workflow with independently installed Backplane and Superpowers on each host variant in its public support matrix. Use existing installed-host evidence where the tested inputs and claim match. [Current host support](../../adopter-operations.md)
+- The bundle owner qualifies its exact gz-skills, Superpowers, and Backplane combination against the bundle's own support commitments. A bundle test that exposes a defect in Backplane's public contract counts as a Backplane release finding. Backplane 1.0 readiness depends on Backplane's public contract and the evidence specified below.
 - Reuse the existing GitHub issue hierarchy, dependencies, lifecycle rules, and typed evidence references. Project views and dated checkpoints can present the current records. ADR references use the existing `checkpoint/v1` collections under ADR-0001 edition 1. [Governance](../governance.md) · [ADR-0001 edition 1](../../decisions/ADR-0001-001-reference-decisions-through-existing-checkpoints.md)
 - Carry forward the legacy issue identities and accepted evidence. Keep [the adoption arc #1](https://github.com/tvproductions/superpowers-backplane/issues/1) and its [external Codex pilot #6](https://github.com/tvproductions/superpowers-backplane/issues/6) under their existing criteria. A pilot observation can contribute to Heavy acceptance when it supports a specific criterion at matching inputs.
 - Defer OpenCode V1 qualification and formal legacy migration unless an adopter need justifies their scope. Leave deterministic tooling and generated views to [the field-evidence decision in #9](https://github.com/tvproductions/superpowers-backplane/issues/9). Material changes to runtime, persistence, schema, or authority boundaries require separate architectural approval before dependent implementation.
@@ -29,7 +31,7 @@ Carried requirements keep their archived wording and criteria. A changed obligat
 
 | ID | Requirement | Measurable success criterion |
 | --- | --- | --- |
-| `BP-R013` | Before claiming Heavy readiness, the adopter identifies its approved project rules, requirements and architecture sources or their equivalents, and names a human approver. The adopter declares its hosts and whether it uses independent components or a bundle. | A readiness check identifies the approved sources and exact installed components for each declared variant. A missing or stale approval prevents a ready result. In bundled use, a missing or incompatible component also prevents a ready result. |
+| `BP-R013` | Before claiming Heavy readiness, the adopter identifies its approved project rules, requirements and architecture sources or their equivalents, and names a human approver. The adopter declares its hosts and whether it uses independent components or a bundle. | A readiness check identifies the approved sources and exact installed components for each declared variant. A missing or stale approval prevents a ready result. A bundled adopter also verifies that its exact installed combination matches the bundle owner's qualification. |
 | `BP-R002` | The project PRD shall own each approved requirement's stable ID, exact wording, approval, intended users, and success criteria; a GitHub issue shall anchor and track the requirement without superseding its wording. | Changing an issue alone leaves requirement approval unchanged; a PRD change is detected and affected traces/evidence are re-evaluated. |
 | `BP-R014` | Backplane uses its current capability, outcome, gate, and external-boundary record kinds and native issue types. Participating tracked issues follow the existing lifecycle rules. Incidental issues may enter with only their native identity. | An intake exercise accepts an ordinary unpromoted issue without a record code, accepts a participating capability with its backlog label, and rejects a tracked outcome with missing or conflicting lifecycle labels. Execution selection identifies an approved bounded leaf. |
 | `BP-R004` | Approved planned nodes and requirements shall have never-reused semantic IDs independent of GitHub issue numbers and release versions. | Family moves preserve IDs; a semantic change creates a new ID with an explicit historical link; duplicate and dangling IDs fail validation. |
@@ -38,7 +40,7 @@ Carried requirements keep their archived wording and criteria. A changed obligat
 | `BP-R007` | SP-BP shall distinguish verification of specified requirements from validation of intended use and stakeholder needs. | The release gate requires separately identified verification and validation evidence with methods, results, source revisions, and accepting person; neither substitutes for the other. |
 | `BP-R009` | A release shall have a stable record and issue anchor independent of its mutable target version, selected outcomes, immutable published inclusion, and separate gate and publication states. | A slipped target version does not rename semantic IDs; `released_in` cannot change after publication without a new corrective record. |
 | `BP-R010` | Publication shall require verified included outcomes on integrated source, current traces, distinct intended-use validation, a review against the project's declared public compatibility contract and SemVer, and explicit human authorization for the exact candidate. | A missing or unknown input blocks publication; agent-authored approval, plan completion, PR creation, issue closure, or tag existence alone does not satisfy the human decision. |
-| `BP-R016` | Backplane supports native adoption and independent Superpowers discovery on the declared Codex, Claude Code, and OpenCode V2 variants while preserving unrelated user state. | Each declared variant passes applicable install, update, rollback, Backplane-only removal, source-provenance and conformance checks. A fresh session observes both independent sources and exercises the Heavy workflow. |
+| `BP-R016` | Backplane supports native adoption and independent Superpowers discovery on the declared Codex, Claude Code, and OpenCode V2 variants while preserving unrelated user state. | Each declared variant passes applicable install, update, rollback, Backplane-only removal, source-provenance and conformance checks with independently installed Backplane and Superpowers. A fresh session observes both sources and exercises the Heavy workflow. |
 | `BP-R017` | Backplane carries forward the existing adoption arc and its accepted evidence with their original identities, relationships, closure meanings and acceptance revisions. | A before-and-after review accounts for the 21 archived issue identities and explains each authorized relationship or scope change. Prior evidence remains retrievable at its accepted revisions. |
 
 For `BP-R004`, the adopting project owns the code namespace and the history within it. For `BP-R009`, `released_in` names the published inclusion relationship. Its representation belongs to the subsequent design.
@@ -61,11 +63,11 @@ At 1.0, document the supported skill and plugin identifiers, their adopter-facin
 
 ## Evidence of readiness
 
-1. **Self-hosted verification.** Run the selected Heavy workflow on Backplane with approved requirements, an issue-bound plan, integrated outcome evidence, a checkpoint using the existing schema, and a release rehearsal. Reconcile the existing issue graph. Change an approved input in a controlled case and observe that the affected trace and candidate lose their current status while the prior evidence remains available.
-2. **External intended-use validation.** An authorized maintainer of an adopting repository exercises the complete approved Heavy workflow on the declared variants. They trace an approved requirement through an issue-bound plan and integrated delivery to current evidence, demonstrate a handoff, and use that evidence to assess a release candidate in rehearsal. Capture actual results, host and source identities, and the named adopter's acceptance. Name the repository, accepting person, and declared variants before this exercise.
+1. **Self-hosted verification.** Run the selected Heavy workflow on Backplane with independently installed Backplane and Superpowers, approved requirements, an issue-bound plan, integrated outcome evidence, a checkpoint using the existing schema, and a release rehearsal. Reconcile the existing issue graph. Change an approved input in a controlled case and observe that the affected trace and candidate lose their current status while the prior evidence remains available.
+2. **External intended-use validation.** An authorized maintainer of an adopting repository exercises the complete approved Heavy workflow on the declared variants. They trace an approved requirement through an issue-bound plan and integrated delivery to current evidence, demonstrate a handoff, and use that evidence to assess a release candidate in rehearsal. Capture actual results, host and source identities, and the named adopter's acceptance. Name the repository, accepting person, and declared variants before this exercise. If the pilot uses a bundle, verify the exact installed combination against the bundle owner's qualification before accepting the pilot results.
 3. **Candidate review.** The release approver reviews the actual integrated source, fresh criterion evidence, separate external validation, public compatibility, and SemVer classification. Reconcile changed inputs before asking for authorization of the exact candidate. Keep the earlier acceptance evidence and the later publication decision at their respective revisions.
 
-The draft leaves three choices for review. Name the external adopter and accepting person. Decide whether to make a bundled configuration part of Backplane's own 1.0 commitment and name its qualification owner if included. Confirm the exact public host matrix and the owner of the self-hosted exercise.
+The draft leaves the external adopter, accepting person, exact public host matrix, and owner of the self-hosted exercise for review.
 
 ## Document revision and approval
 

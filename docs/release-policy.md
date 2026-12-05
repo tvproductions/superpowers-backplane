@@ -226,3 +226,18 @@ adopter tooling and migration procedures apply to its own bundle; Backplane
 uses the published gz-skills package directly. The dependency update is
 independent of the selected OpenCode V2 release scope. See the
 [maintenance verification](../tests/scenarios/2026-11-29-dependency-refresh.md).
+
+## Source review on December 5, 2026
+
+Compared GZ Lite main `5e984675a40826bcb4a97cb00fb58741617e6e5b` with the
+November 29 review, including versioning, changelog, baseline policy, Python
+engineering and Astral acceptance. The published v0.19.0 source is
+`300fdf596d9109bc78a12272b458358e31162a9f`. The version-mirror changes
+govern GZ Lite's own packaging. Backplane retains its independent SemVer
+and prospective major-PRD policy. GZ Lite's record migration and stricter
+template ty rules apply to its adopters. Backplane keeps its existing
+type-checking configuration and tests the new stable ty family against it.
+The maintenance evidence covers Backplane's Python 3.14 family, latest stable
+tools and repository-scoped native dependencies.
+[Reviewed source](https://github.com/tvproductions/gzlite/tree/5e984675a40826bcb4a97cb00fb58741617e6e5b)
+and [local results](../tests/scenarios/2026-12-05-dependency-refresh.md).

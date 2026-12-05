@@ -71,3 +71,10 @@ loaded both exact packages. The existing macOS development checkout still
 resolves to Superpowers v7.0.1. See the
 [maintenance verification](tests/scenarios/2026-11-29-dependency-refresh.md)
 for native discovery and scope.
+
+On December 5 the macOS development checkout moved to the recorded stable
+v7.0.2 commit after all five compatibility checks passed. Fresh Codex
+discovery resolved the project links to that checkout and the authored
+Backplane skills. The three project hosts now load gz-skills v0.15.1 at
+`217ae5eca2817b21c7668093929c9848b5ec60d8`. See the
+[maintenance results](tests/scenarios/2026-12-05-dependency-refresh.md).

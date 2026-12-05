@@ -12,16 +12,16 @@ python-preference = "only-managed"
 
 [dependency-groups]
 dev = [
-    "uv==0.13.10",
+    "uv==0.13.13",
     "ruff==0.17.6",
-    "ty==0.0.113",
+    "ty==1.2.0",
     "pre-commit==4.7.0",
 ]
 hygiene = [
     "bandit==1.9.4",
     "cohesion==1.2.0",
     "cosmic-ray==8.9.0",
-    "coverage==7.17.5",
+    "coverage==7.18.0",
     "interrogate==1.7.0",
     "lizard==1.26.1",
     "pip-audit==2.10.1",

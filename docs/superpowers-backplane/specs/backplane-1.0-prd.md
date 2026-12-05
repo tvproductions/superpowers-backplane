@@ -2,12 +2,12 @@
 
 | Field | Value |
 | --- | --- |
-| Document revision | Draft 2 of the successor PRD |
+| Document revision | Draft 3 of the successor PRD |
 | Status | Proposed for maintainer review |
 | Product release in scope | Prospective Backplane `1.0.0` |
 | Capability | [Heavy SDD, #44](https://github.com/tvproductions/superpowers-backplane/issues/44) |
 | Proposed PRD approver | Jeffry Babb, Backplane maintainer |
-| Prior draft | Draft 1, SHA-256 `e11c5352f9a606f9817fc96d5fb5c9c24844ce3babc6d603d511eca9eda1256b` |
+| Prior draft | Draft 2, SHA-256 `3b1cf41036168c4d52a594df8a2a8985c9e0e8e0f6060a8b24e9891a5f989b7c` |
 | Historical predecessor | [Approved September PRD at its archived commit](https://github.com/tvproductions/superpowers-backplane/blob/bc23c2f72a4eabc99ae9b60f9fad13eec1949ffc/docs/project/prd.md) |
 | Review input | [#45 reconciliation report](../../../tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) |
 
@@ -63,8 +63,8 @@ At 1.0, document the supported skill and plugin identifiers, their adopter-facin
 
 ## Evidence of readiness
 
-1. **Self-hosted verification.** Run the selected Heavy workflow on Backplane with independently installed Backplane and Superpowers, approved requirements, an issue-bound plan, integrated outcome evidence, a checkpoint using the existing schema, and a release rehearsal. Reconcile the existing issue graph. Change an approved input in a controlled case and observe that the affected trace and candidate lose their current status while the prior evidence remains available.
-2. **External intended-use validation.** An authorized maintainer of an adopting repository exercises the complete approved Heavy workflow on the declared variants. They trace an approved requirement through an issue-bound plan and integrated delivery to current evidence, demonstrate a handoff, and use that evidence to assess a release candidate in rehearsal. Capture actual results, host and source identities, and the named adopter's acceptance. Name the repository, accepting person, and declared variants before this exercise. If the pilot uses a bundle, verify the exact installed combination against the bundle owner's qualification before accepting the pilot results.
+1. **Self-hosted verification.** Run the selected Heavy workflow on Backplane across its full public host matrix with independently installed Backplane and Superpowers. Exercise approved requirements, an issue-bound plan, integrated outcome evidence, a checkpoint using the existing schema, and a release rehearsal. Reconcile the existing issue graph. Change an approved input in a controlled case and observe that the affected trace and candidate lose their current status while the prior evidence remains available.
+2. **External intended-use validation.** An authorized maintainer of an adopting repository exercises the complete approved Heavy workflow on the host variants the adopter actually uses. They trace an approved requirement through an issue-bound plan and integrated delivery to current evidence, demonstrate a handoff, and use that evidence to assess a release candidate in rehearsal. Capture actual results, host and source identities, and the named adopter's acceptance. Name the repository, accepting person, and the adopter's host variants before this exercise. If the pilot uses a bundle, verify the exact installed combination against the bundle owner's qualification before accepting the pilot results.
 3. **Candidate review.** The release approver reviews the actual integrated source, fresh criterion evidence, separate external validation, public compatibility, and SemVer classification. Reconcile changed inputs before asking for authorization of the exact candidate. Keep the earlier acceptance evidence and the later publication decision at their respective revisions.
 
 The draft leaves the external adopter, accepting person, exact public host matrix, and owner of the self-hosted exercise for review.

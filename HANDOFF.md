@@ -1,3 +1,7 @@
+# Heavy SDD 1.0 PRD review — 2026-12-05
+
+Read the [PRD review handoff](docs/superpowers-backplane/handoffs/20261205T230313Z-issue-44-heavy-sdd-prd-review.md) and invoke RESUME on that path. [Draft 5](docs/superpowers-backplane/specs/backplane-1.0-prd.md) captures the reviewed scope and awaits approval of the exact edition. Implementation issue intake under #44 remains pending. The external pilot is deferred until it can be planned against the approved requirements. The [December 5 dependency refresh](tests/scenarios/2026-12-05-dependency-refresh.md) is recorded in Git.
+
 # Heavy SDD reconciliation findings and proposed sequence — 2026-11-30
 
 Read the [#45 findings handoff](docs/superpowers-backplane/handoffs/20261130T012351Z-issue-45-heavy-sdd-findings-and-sequence.md) and invoke RESUME on that path. The [report](tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) accounts for all twelve archived requirements and the [proposed sequence](docs/superpowers-backplane/plans/2026-11-30-heavy-sdd-follow-up-sequence.md) orders six candidate outcomes under #44. On re-entry, reconcile the handoff's recorded managed-worktree state with this checkout and start with maintainer review of #45 and the prospective 1.0 scope decision. Follow-up issue intake remains pending scope approval.

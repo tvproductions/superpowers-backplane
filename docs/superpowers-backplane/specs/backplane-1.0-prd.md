@@ -2,12 +2,12 @@
 
 | Field | Value |
 | --- | --- |
-| Document revision | Draft 4 of the successor PRD |
+| Document revision | Draft 5 of the successor PRD |
 | Status | Proposed for maintainer review |
 | Product release in scope | Prospective Backplane `1.0.0` |
 | Capability | [Heavy SDD, #44](https://github.com/tvproductions/superpowers-backplane/issues/44) |
 | Proposed PRD approver | Jeffry Babb, Backplane maintainer |
-| Prior draft | Draft 3, SHA-256 `a30b07d5caf252b822f081ebfe849816546e4a65cf29ccd518d8f999f2226ad4` |
+| Prior draft | Draft 4, SHA-256 `f850021f80c67eddb6fb9f228010f29477705fd91c35a639010eee07093509d2` |
 | Historical predecessor | [Approved September PRD at its archived commit](https://github.com/tvproductions/superpowers-backplane/blob/bc23c2f72a4eabc99ae9b60f9fad13eec1949ffc/docs/project/prd.md) |
 | Review input | [#45 reconciliation report](../../../tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) |
 
@@ -60,7 +60,7 @@ For `BP-R004`, the adopting project owns the code namespace and the history with
 
 ## Proposed public compatibility contract
 
-At 1.0, document the supported skill and plugin identifiers, their adopter-facing behavior, the declared host and installation lifecycle, native issue and evidence conventions, optional Project presentation, and the release decision criteria. For the portable checkpoint, use the existing `checkpoint/v1` contract. The exact supported host matrix and public contract require maintainer review before they govern candidate acceptance. Apply the release policy to the whole candidate and its impact on adopters. [Release policy](../../release-policy.md)
+At 1.0, document the supported skill and plugin identifiers, their adopter-facing behavior, the declared host and installation lifecycle, native issue and evidence conventions, optional Project presentation, and the release decision criteria. For the portable checkpoint, use the existing `checkpoint/v1` contract. The 1.0 verification plan will identify the operating systems, host versions, and install paths it will exercise. It will map each environment to the public support claims it verifies. The maintainer reviews the proposed coverage before it governs candidate acceptance. Apply the release policy to the whole candidate and its impact on adopters. [Release policy](../../release-policy.md)
 
 ## Evidence of readiness
 
@@ -69,7 +69,7 @@ At 1.0, document the supported skill and plugin identifiers, their adopter-facin
 3. **External intended-use validation.** An authorized maintainer of an adopting repository exercises the complete approved Heavy workflow on the host variants the adopter actually uses. They trace an approved requirement through an issue-bound plan and integrated delivery to current evidence, demonstrate a handoff, and use that evidence to assess a release candidate in rehearsal. Capture actual results, host and source identities, and the named adopter's acceptance. If the pilot uses a bundle, verify the exact installed combination against the bundle owner's qualification before accepting the pilot results.
 4. **Candidate review.** The release approver reviews the actual integrated source, fresh criterion evidence, separate external validation, public compatibility, and SemVer classification. Reconcile changed inputs before asking for authorization of the exact candidate. Keep the earlier acceptance evidence and the later publication decision at their respective revisions.
 
-Defer pilot planning and repository selection while the PRD and backlog scope are under review. When planning the external exercise against the approved PRD, name the authorized repository, accepting person, and the adopter's host variants. External validation remains a condition of 1.0 candidate acceptance. The exact public host matrix and owner of the self-hosted exercise remain open for PRD review.
+Defer pilot planning and repository selection while the PRD and backlog scope are under review. When planning the external exercise against the approved PRD, name the authorized repository, accepting person, and the adopter's host variants. External validation remains a condition of 1.0 candidate acceptance. The owner of the self-hosted exercise remains to be named during planning.
 
 ## Document revision and approval
 

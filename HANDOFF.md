@@ -1,3 +1,14 @@
+# Backplane 1.0 PRD review decisions — 2026-12-14
+
+Resume from the [December 14 PRD review handoff](docs/superpowers-backplane/handoffs/20261214T233046Z-issue-44-prd-review-foundations.md).
+It captures the five tracking foundations, GZ Lite adoption and GZ-Requirements
+compatibility, live GitHub Projects dogfooding, and preservation of shipped
+history. Use [Draft 5](docs/superpowers-backplane/specs/backplane-1.0-prd.md)
+as the review baseline for Draft 6. The next edition still needs maintainer
+approval before implementation issue intake under #44. The
+[dependency refresh](tests/scenarios/2026-12-14-dependency-refresh.md) records
+the verified development baseline and Superpowers v7.1.0.
+
 # Heavy SDD 1.0 PRD review — 2026-12-05
 
 Read the [PRD review handoff](docs/superpowers-backplane/handoffs/20261205T230313Z-issue-44-heavy-sdd-prd-review.md) and invoke RESUME on that path. [Draft 5](docs/superpowers-backplane/specs/backplane-1.0-prd.md) captures the reviewed scope and awaits approval of the exact edition. Implementation issue intake under #44 remains pending. The external pilot is deferred until it can be planned against the approved requirements. The [December 5 dependency refresh](tests/scenarios/2026-12-05-dependency-refresh.md) is recorded in Git.

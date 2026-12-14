@@ -241,3 +241,26 @@ The maintenance evidence covers Backplane's Python 3.14 family, latest stable
 tools and repository-scoped native dependencies.
 [Reviewed source](https://github.com/tvproductions/gzlite/tree/5e984675a40826bcb4a97cb00fb58741617e6e5b)
 and [local results](../tests/scenarios/2026-12-05-dependency-refresh.md).
+
+## Source review on December 14, 2026
+
+Reviewed `docs/versioning.md`, `CHANGELOG.md`, `docs/baseline-policy.md`,
+`docs/engineering/python.md`, `docs/engineering/astral-alignment.md`, and
+`docs/engineering/astral-acceptance.md` at
+[GZ Lite main `d510285`](https://github.com/tvproductions/gzlite/tree/d5102859b115e911fec745c5e7037f43648ad104),
+compared with the December 5 revision above. Main adds one handoff after
+[v0.25.0](https://github.com/tvproductions/gzlite/releases/tag/v0.25.0)
+at `85e4d3195b6a962c2ea8508da321b228c9ef44d6`. The reviewed policy files
+match the published release.
+
+GZ Lite's version policy keeps future milestones in roadmap or issue records
+and reserves changelog entries for published changes. Backplane records this
+maintenance in the verification receipt and keeps its existing issue-bound
+release authority, SemVer, and prospective PRD requirement for majors.
+GZ Lite's generated lite views and adopter verification commands apply to its
+own bundle. Backplane continues its independently approved Python 3.14 family
+and minimum-only uv compatibility policy. The engineering contract now makes
+the existing Astral CPython distribution requirement auditable through the
+download source, SHA-256, and effective interpreter. The December 14
+[maintenance receipt](../tests/scenarios/2026-12-14-dependency-refresh.md)
+records the actual provisioning and verification.

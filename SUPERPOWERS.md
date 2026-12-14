@@ -2,9 +2,9 @@
 
 - Upstream: `https://github.com/obra/superpowers.git`
 - Channel: stable
-- Release: `v7.0.2`
-- Published: `2026-11-03T22:17:54Z`
-- Resolved commit: `22f0b463e7a5e579904dd6211a520321035526f7`
+- Release: `v7.1.0`
+- Published: `2026-12-12T00:03:32Z`
+- Resolved commit: `522986dabe61efd8bee711a6ffe30df679cf6195`
 - Local checkout: `.agents/superpowers`
 - Discovery surface: `.agents/skills/superpowers`
 
@@ -42,11 +42,14 @@ evidence is in `tests/scenarios/2026-10-12-mac-superpowers-v7.0.0-setup.md`.
 This is local evidence until its commit is transported and verified at the
 integration target; it does not recover Windows issue-31 execution progress.
 
-Before advancing the dependency, inspect the latest stable release, review
-compatibility changes, obtain explicit authorization, run the Backplane
-compatibility preflight and all five conformance checks, then update this record
-to the verified revision. The upstream default branch is an explicit edge-
-channel choice, never the implicit update target.
+The maintainer directed Backplane on December 14, 2026 to follow compatible
+stable Superpowers releases and adjust to upstream changes. The
+[repository's standing update authorization](AGENTS.md#superpowers-dependency)
+covers its stable development selection. Review the exact release and its
+workflow changes, run the compatibility preflight and all five conformance
+checks, verify fresh discovery, and record the verified revision and rollback
+source. Edge remains an explicit channel selection. The portable installation
+reference continues to use each consuming project's own authorization.
 
 On November 15, authorized ADR prerequisite maintenance selects stable 7.0.2.
 The registered continuation worktree exposes its independently verified clean
@@ -78,3 +81,9 @@ discovery resolved the project links to that checkout and the authored
 Backplane skills. The three project hosts now load gz-skills v0.15.1 at
 `217ae5eca2817b21c7668093929c9848b5ec60d8`. See the
 [maintenance results](tests/scenarios/2026-12-05-dependency-refresh.md).
+
+The [December 14 dependency refresh](tests/scenarios/2026-12-14-dependency-refresh.md)
+verified Superpowers `v7.1.0` and selected gz-skills `v0.16.3`. The independent
+macOS checkout and repository OpenCode declaration select the verified stable
+release. The prior verified rollback source is
+`v7.0.2` at `22f0b463e7a5e579904dd6211a520321035526f7`.

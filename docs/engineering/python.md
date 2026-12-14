@@ -36,9 +36,12 @@ Python. None of this imposes a runtime or test framework on consuming projects.
 - Use uv for managed Python, environments, dependencies, lock generation and
   execution. `pyproject.toml` is the metadata/configuration authority and
   `uv.lock` is committed, owning-tool-generated resolution. Do not edit locks.
-- Keep uv-managed Python 3.14; `.python-version` records the verified exact patch.
-  Align metadata, actual interpreter, Ruff, ty and CI. Preserve historic evidence
-  at its original runtime. Family migrations require explicit review.
+- Keep uv-managed Python 3.14 from Astral's `python-build-standalone` distribution.
+  Use uv's built-in download catalog or reviewed immutable Astral metadata and
+  record the artifact source and checksum. Check effective interpreter and
+  download overrides. `.python-version` records the verified exact patch. Align
+  metadata, actual interpreter, Ruff, ty and CI. Preserve historic evidence at
+  its original runtime. Family migrations require explicit review.
 - Select a verified minimum compatible uv without an upper bound, separately
   from its exact tested/dev/CI selection. Freshness requires live official-source
   review and compatibility evidence; a minimum or installed version is not proof.
@@ -87,7 +90,7 @@ extra distributions. For approved dependency changes use uv's owning commands,
 regenerate the lock and run the full applicable gate. Preserve unrelated pins.
 
 If the caller lacks the tested uv, use an authorized supported selection such
-as `uv tool run --from uv==0.13.13 uv ...`; do not change a machine-wide install
+as `uv tool run --from uv==0.13.15 uv ...`; do not change a machine-wide install
 as an incidental baseline repair. Nested tools must still resolve to the
 intended selection. Record actual provenance and changed behavior verification.
 

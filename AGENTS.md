@@ -151,9 +151,20 @@
 - Backplane installation must adopt a compatible, separately installed
   Superpowers plugin or sibling checkout, or obtain upstream through the
   active harness's documented channel.
-- Favor following new compatible upstream releases over indefinite pinning.
-- Use the stable upstream release channel by default. Use the upstream default
-  branch only after an explicit edge-channel selection.
+- The maintainer's standing authorization covers compatible stable updates to
+  Backplane's repository-scoped Superpowers dependency. Check upstream
+  during dependency maintenance and when a new stable release is brought to
+  this project's attention. Apply that authorization to the reviewed stable
+  revision without a separate approval round for each release.
+- Review changes to upstream features and workflow requirements. Reconcile
+  Backplane-owned guidance and compatibility checks with the candidate before
+  advancing the verified revision. Preserve the prior selection if required
+  checks fail or evidence is incomplete. Check a material change to Backplane
+  product scope or architecture against its existing approval rules.
+- Use the upstream default branch only after an explicit edge-channel
+  selection. This project-specific authorization applies to the independent
+  development checkout and repository-scoped selections. Consuming projects
+  authorize their own updates.
 
 ## Workflow
 
@@ -174,6 +185,11 @@
   order: brainstorming, isolated worktree when applicable, writing-plans,
   execution, TDD appropriate to the artifact, review, verification, and branch
   finishing.
+- Before starting an approved plan, verify the execution workspace contains the
+  approved starting revision. Start execution on a dedicated branch when the
+  current branch is `main` or `master`, unless the maintainer explicitly selects
+  execution there. Keep the recorded Backplane workspace and evidence rules
+  when using upstream branch and worktree procedures.
 - Use `superpowers:writing-skills` before creating or changing a skill.
 - Store new Backplane designs under `docs/superpowers-backplane/specs/` and plans
   under `docs/superpowers-backplane/plans/`. Existing `docs/superpowers/`

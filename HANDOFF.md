@@ -1,3 +1,10 @@
+# Backplane 1.0 first outcome ready for design — 2026-12-15
+
+Resume from [the handoff for Anchor approved requirements and preserve work identity](docs/superpowers-backplane/handoffs/20261215T212916Z-issue-46-requirements-authority-intake.md).
+[Anchor approved requirements and preserve work identity (#46)](https://github.com/tvproductions/superpowers-backplane/issues/46)
+is in backlog at revision `2026-12-15T20:06:40Z`. Use approved PRD Draft 7 and
+the live issue to design the bounded outcome before writing its issue-bound plan.
+
 # Backplane 1.0 assessment closed and first outcome filed — 2026-12-15
 
 Use [approved PRD Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md)

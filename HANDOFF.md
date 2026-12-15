@@ -1,16 +1,36 @@
-# Backplane 1.0 PRD Draft 7 approved — 2026-12-15
+# Backplane 1.0 assessment accepted and first outcome scoped — 2026-12-15
 
-Use the [approved Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md)
-for #44. The [approval record](docs/superpowers-backplane/specs/backplane-1.0-prd.md#draft-7-approval)
+Use [approved PRD Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md)
+for the Backplane 1.0 workflow, tracked as
+[Heavy SDD for Superpowers Backplane (#44)](https://github.com/tvproductions/superpowers-backplane/issues/44).
+The [PRD approval](docs/superpowers-backplane/specs/backplane-1.0-prd.md#draft-7-approval)
 binds the maintainer's response to reviewed commit `d8234ac63682dea7d23d15128b9c4d7ed38e24b4`.
 
-Live GitHub intake on December 15 found #44 and its sole child #45 open in
-`backplane:backlog`, with no blockers or closing PRs. Their revisions are
-`2026-11-30T00:13:38Z` and `2026-11-30T00:13:41Z`, respectively. #45 covers the
-assessment and awaits separate acceptance. Intake for the first implementation
-outcome under #44 is pending authorization. That outcome covers the approved
-requirements source, feature-to-issue links, and stable identity. Bind its
-separate authority and identity criteria to `BP-R018` and `BP-R019`.
+## Reconciliation assessment acceptance
+
+The maintainer replied “okay, proceed.” on December 15 to the recommendation
+to accept [Reconcile Heavy SDD requirements against current Backplane (#45)](https://github.com/tvproductions/superpowers-backplane/issues/45)
+and scope the first outcome. The accepted [assessment report](tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md)
+is Git blob `ee331d291f2a4626d32ee42fc014f23a48d2c3f3`, SHA-256
+`8642ddd126b1d6092d5e92917eb9227521c84c680fc2ba25f49c75f748277a9e`.
+The review verified the exact report on remote `main`, all twelve archived
+requirements, all 21 tracked issue identities, and the scoped evidence. Fresh
+repository checks and nine adapter tests passed on local `51901c2` during review.
+
+Live GitHub intake on December 15 found the capability and its sole child
+open in `backplane:backlog`, with no blockers or closing PRs. Their revisions
+are `2026-11-30T00:13:38Z` and `2026-11-30T00:13:41Z`, respectively. Native
+closeout of the accepted assessment awaits authorization.
+
+## First outcome for review
+
+[Anchor approved requirements and preserve work identity](docs/superpowers-backplane/specs/2026-12-15-requirements-authority-and-work-identity-intake.md)
+is the proposed first child for implementation. It covers `BP-R018`, `BP-R019`,
+and the native issue portion of `BP-R014`. Confirm the outcome and acceptance
+owners, the code and namespace, and authorize the selected intake. Plan
+against the actual issue revision after intake. The current GitHub CLI
+credential lacks Project read access, which remains a gap for integrated
+Project verification.
 
 # Backplane 1.0 PRD review decisions — 2026-12-14
 

@@ -2,6 +2,10 @@
 
 **Status** · Proposed issue scope for maintainer review, 2026-12-15.
 
+On 2026-12-15 the maintainer authorized intake. [Anchor approved requirements and preserve work identity (#46)](https://github.com/tvproductions/superpowers-backplane/issues/46)
+now owns the live scope, state, and relationships. The proposal below records
+the inputs and observed state before intake.
+
 ## Authority and live issue reconciliation
 
 The [approved 1.0 PRD](backplane-1.0-prd.md#draft-7-approval) governs this

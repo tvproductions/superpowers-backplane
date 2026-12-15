@@ -3,10 +3,10 @@
 | Field | Value |
 | --- | --- |
 | Document revision | Draft 7 of the successor PRD |
-| Status | Proposed for maintainer review |
+| Status | Approved as Draft 7 on 2026-12-15. See [approval record](#draft-7-approval). |
 | Product release in scope | Prospective Backplane `1.0.0` |
 | Capability | [Backplane 1.0 workflow, #44](https://github.com/tvproductions/superpowers-backplane/issues/44) |
-| Proposed PRD approver | Jeffry Babb, Backplane maintainer |
+| PRD approver | Jeffry Babb, Backplane maintainer |
 | Prior draft | Draft 6 at Git commit `b4fec8b03f92f6f84810b8f96680e3fae531ecff`, SHA-256 `2564fc4c959aec4a8ffd170ff2613fc01efbd5821c185d378393cb14d24996c3` |
 | Historical predecessor | [Approved September PRD at its archived commit](https://github.com/tvproductions/superpowers-backplane/blob/bc23c2f72a4eabc99ae9b60f9fad13eec1949ffc/docs/project/prd.md) |
 | Review inputs | [#45 reconciliation report](../../../tests/scenarios/2026-11-30-issue-45-heavy-sdd-reconciliation.md) and [December 14 review handoff](../handoffs/20261214T233046Z-issue-44-prd-review-foundations.md) |
@@ -95,3 +95,11 @@ Review the #45 assessment independently and reconcile the live #44 hierarchy aga
 Give each circulated edition a distinct document revision. Identify its predecessor and the exact Git revision or content hash under review. The human approval record identifies that edition and its accepted scope. Preserve previously reviewed editions through Git history and record the affected requirements and evidence when scope changes.
 
 The PRD revision identifies the requirements under review. The product version identifies the release. Approving the PRD establishes the conditions a future candidate must satisfy. Candidate selection, SemVer classification and publication follow the separate release policy and approval process.
+
+### Draft 7 approval
+
+On 2026-12-15, the Backplane maintainer approved the prospective 1.0.0 PRD in direct reply to the presentation of Draft 7 in the #44 review conversation.
+
+> approve draft 7
+
+The approved edition is the complete Draft 7 at Git commit `d8234ac63682dea7d23d15128b9c4d7ed38e24b4`, SHA-256 `290822587bb96c6d2942a6ada80a7b07666977e0c429f66b4d0d2639901d57c1`. This annotation updates the approval metadata and preserves the approved text at that commit. Backlog intake, issue acceptance, and candidate publication each follow their own approval process.

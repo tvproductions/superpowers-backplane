@@ -1,13 +1,16 @@
-# Backplane 1.0 PRD Draft 7 — 2026-12-15
+# Backplane 1.0 PRD Draft 7 approved — 2026-12-15
 
-Review [Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md) for
-#44. The maintainer confirmed the requirement identity rule and asked for
-the three Draft 6 review adjustments. Draft 7 gives authority and identity
-separate acceptance criteria, requires 1.0 guidance to describe the single
-Backplane method and record structure, and makes published release inclusion
-permanent with corrections recorded as new linked work. The #45 assessment
-still needs acceptance. After explicit approval of the exact PRD edition,
-reconcile #44 and seek authority for bounded implementation issue intake.
+Use the [approved Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md)
+for #44. The [approval record](docs/superpowers-backplane/specs/backplane-1.0-prd.md#draft-7-approval)
+binds the maintainer's response to reviewed commit `d8234ac63682dea7d23d15128b9c4d7ed38e24b4`.
+
+Live GitHub intake on December 15 found #44 and its sole child #45 open in
+`backplane:backlog`, with no blockers or closing PRs. Their revisions are
+`2026-11-30T00:13:38Z` and `2026-11-30T00:13:41Z`, respectively. #45 covers the
+assessment and awaits separate acceptance. Intake for the first implementation
+outcome under #44 is pending authorization. That outcome covers the approved
+requirements source, feature-to-issue links, and stable identity. Bind its
+separate authority and identity criteria to `BP-R018` and `BP-R019`.
 
 # Backplane 1.0 PRD review decisions — 2026-12-14
 

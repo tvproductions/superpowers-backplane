@@ -1,12 +1,13 @@
-# Backplane 1.0 PRD Draft 6 — 2026-12-15
+# Backplane 1.0 PRD Draft 7 — 2026-12-15
 
-Review [Draft 6](docs/superpowers-backplane/specs/backplane-1.0-prd.md) for
-#44. The maintainer confirmed one Backplane method and record structure. The
-draft carries forward the five tracking areas, the GZ Lite adoption case,
-live GitHub Project dogfooding, an Issues-only verification exercise, and
-permanent shipped history. The #45 assessment still needs acceptance. After
-explicit approval of the exact PRD edition, reconcile #44 and seek authority
-for bounded implementation issue intake.
+Review [Draft 7](docs/superpowers-backplane/specs/backplane-1.0-prd.md) for
+#44. The maintainer confirmed the requirement identity rule and asked for
+the three Draft 6 review adjustments. Draft 7 gives authority and identity
+separate acceptance criteria, requires 1.0 guidance to describe the single
+Backplane method and record structure, and makes published release inclusion
+permanent with corrections recorded as new linked work. The #45 assessment
+still needs acceptance. After explicit approval of the exact PRD edition,
+reconcile #44 and seek authority for bounded implementation issue intake.
 
 # Backplane 1.0 PRD review decisions — 2026-12-14
 

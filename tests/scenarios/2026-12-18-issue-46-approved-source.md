@@ -32,6 +32,31 @@ reviewed digest to the actual “approve” response. The clone had no Git objec
 alternates. GitHub's commit lookup returned HTTP 422. The trace and retrieval
 passed on this host. Remote retrieval and integrated acceptance remain open.
 
+## Rebuild the review fixture
+
+Use an authorized GZ Lite owning checkout or repository that contains commit
+`0f1dfa5684b8521c975f336a3716787991cbbef4` at a reachable branch or tag. Use
+an unused destination under the plan's ignored, verified fixture area. A
+separate local clone is sufficient for independent local retrieval.
+
+```sh
+source_commit=0f1dfa5684b8521c975f336a3716787991cbbef4
+git -C "$gzlite_source" for-each-ref --contains "$source_commit" refs/heads refs/tags
+git clone --no-hardlinks --no-checkout "$gzlite_source" "$review_clone"
+baseline=docs/requirements/2026-12-18-gzlite-verifier-requirements-baseline-draft.md
+approval=docs/requirements/2026-12-18-gzlite-verifier-requirements-baseline-approval.md
+git -C "$review_clone" rev-parse "$source_commit:$baseline" "$source_commit:$approval"
+git -C "$review_clone" show "$source_commit:$baseline" | shasum -a 256
+git -C "$review_clone" show "$source_commit:$approval" | shasum -a 256
+```
+
+Set `gzlite_source` to the authorized source checkout and `review_clone` to
+the verified unused destination. Require a source ref containing the commit
+and compare both blob IDs and SHA-256 digests with the table above. A
+separately authorized source that can serve both exact objects also supports
+the retrieval check. If the commit or either document is unavailable, leave
+the dependent source judgment `UNKNOWN` and record the failed retrieval.
+
 ## Controlled replay
 
 The source chain and delivery records are in the [replay inputs](issue-46/source/replay-source.md).

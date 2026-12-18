@@ -1,0 +1,11 @@
+{
+  "namespace": "acme/verifier",
+  "historicalEvidence": {"E-001": "earlier-evidence.md#e-001-fixture-names", "E-002": "earlier-evidence.md#e-002-markdown-report"},
+  "cases": [
+    {"case": "I1", "original": {"id": "FIX-REQ-001", "revision": 1, "evidence": "E-001"}, "proposed": {"id": "FIX-REQ-001", "revision": 2}, "decisionInput": "fixture-approval.md"},
+    {"case": "I2", "original": {"id": "FIX-REQ-002", "revision": 1, "evidence": "E-002"}, "proposed": {"id": "FIX-REQ-003", "revision": 1, "predecessor": "FIX-REQ-002"}, "decisionInput": "fixture-approval.md"},
+    {"case": "I3", "before": {"issue": 101, "parent": 100, "target": "trial-a", "workCode": "FIX-WORK-001"}, "afterParentChange": {"issue": 101, "parent": 200, "target": "trial-a", "workCode": "FIX-WORK-001"}, "afterTargetChange": {"issue": 101, "parent": 200, "target": "trial-b", "workCode": "FIX-WORK-001"}},
+    {"case": "I4", "existing": {"id": "FIX-REQ-001", "revisions": [1, 2], "obligation": "show declared fixtures in a verification summary"}, "separateObligation": {"id": "FIX-REQ-001", "revision": 1, "obligation": "retain the nightly checksum manifest"}},
+    {"case": "I5", "replacement": {"id": "FIX-REQ-004", "revision": 1, "predecessor": "FIX-REQ-999"}, "availableIds": ["FIX-REQ-001", "FIX-REQ-002", "FIX-REQ-003", "FIX-REQ-004"]}
+  ]
+}

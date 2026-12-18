@@ -1,3 +1,10 @@
+# Backplane #46 locally integrated and GZ Lite source retrievable — 2026-12-18
+
+Resume from [the #46 integration handoff](docs/superpowers-backplane/handoffs/20261218T091837Z-issue-46-local-integration-and-source-arrival.md). The reviewed evidence is
+on local delivery `8a006ef`. GitHub serves the exact approved GZ Lite baseline
+and receipt. Revalidate the Backplane save point and exact hosted CI, then
+assess the live issue. At capture, #46 remained open in `backplane:backlog`.
+
 # Backplane 1.0 first outcome ready for design — 2026-12-15
 
 Resume from [the handoff for Anchor approved requirements and preserve work identity](docs/superpowers-backplane/handoffs/20261215T212916Z-issue-46-requirements-authority-intake.md).

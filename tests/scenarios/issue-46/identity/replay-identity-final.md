@@ -1,0 +1,11 @@
+# Stable requirement and work identity replay
+
+| Case | Decision and reason |
+| --- | --- |
+| I1 | Accept `acme/verifier` requirement `FIX-REQ-001` revision 2 as a continuation of revision 1 under the same stable key. The fixture approval covers both revisions. Preserve revision 1 and [E-001](earlier-evidence.md#e-001-fixture-names) as its evidence for displaying the fixture name. Flag E-001 for review against revision 2. The sample summary displayed the name and omitted the exact checkout-relative path, so it supplies no passing evidence for that added criterion. |
+| I2 | Accept the approved retirement of `FIX-REQ-002` revision 1 and its replacement by `FIX-REQ-003` revision 1. Preserve the predecessor link to `FIX-REQ-002` and retain its original record and [E-002](earlier-evidence.md#e-002-markdown-report). Flag E-002 for review against the replacement. A Markdown report supports the earlier criterion. Archived JSON for an automated consumer needs its own passing evidence. |
+| I3 | Retain outcome identity `acme/verifier#101` and work code `FIX-WORK-001`. The native parent changed from #100 to #200 with trial-a as the target. The target then changed to trial-b while parent #200 persisted. The same code continues to identify the same outcome across both changes. |
+| I4 | Reject the separate nightly checksum manifest obligation claiming `FIX-REQ-001` revision 1 in the same namespace. That key already identifies the verification-summary obligation across revisions 1 and 2. The unrelated obligation also duplicates the existing revision 1 identity. |
+| I5 | Reject the proposed replacement link for `FIX-REQ-004` revision 1. Its predecessor `FIX-REQ-999` is missing from the available fixture records. The supplied input cannot establish a valid supersession relationship. |
+
+The [fixture approval](fixture-approval.md) supplies the exact continuation and retirement decisions. Governance directly covers stable references, work-code continuity, approval scope, and historical evidence reconciliation. It leaves the specific duplicate-requirement and dangling-predecessor cases implicit. The rejection decisions follow from the need for a stable key to identify one obligation and for a reference to resolve to its named record.

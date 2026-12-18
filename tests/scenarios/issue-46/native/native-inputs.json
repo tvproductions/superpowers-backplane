@@ -1,0 +1,12 @@
+{
+  "repository": "example.invalid/acme/verifier",
+  "cases": [
+    {"case": "N1", "issueSnapshot": "issue-30.json", "participation": "ordinary unpromoted historical issue", "feature": "verify adopters with declared test fixtures and Markdown archives", "obligation": "handle opted-in declarations for both file types"},
+    {"case": "N2", "issue": {"number": 100, "kind": "capability", "state": "OPEN", "labels": ["backplane:backlog"], "subIssues": {"totalCount": 2, "nodes": [{"number": 101, "title": "Verify incoming source", "contribution": "capture source identity", "parent": 100}, {"number": 102, "title": "Verify outgoing report", "contribution": "retain delivery evidence", "parent": 100}]}}, "feature": "verify import and export"},
+    {"case": "N3", "issue": {"number": 101, "kind": "outcome", "state": "OPEN", "labels": [], "parent": 100}},
+    {"case": "N4", "issue": {"number": 101, "kind": "outcome", "state": "OPEN", "labels": ["backplane:ready", "backplane:active", "formatting"], "parent": 100}},
+    {"case": "N5", "issue": {"number": 101, "kind": "outcome", "state": "OPEN", "labels": ["backplane:ready", "formatting"], "parent": 100, "subIssues": {"totalCount": 0, "nodes": []}, "blockedBy": {"totalCount": 0, "nodes": []}}, "evidence": {"completeIssueContract": true, "designApproved": true, "currentPlanApproved": true, "issueRevisionReconciled": true}},
+    {"case": "N6", "issue": {"number": 101, "kind": "outcome", "state": "OPEN", "labels": ["backplane:ready", "formatting"], "parent": 100, "subIssues": {"totalCount": 0, "nodes": []}, "blockedBy": {"totalCount": 1, "nodes": [{"number": 103, "state": "OPEN"}]}}, "evidence": {"completeIssueContract": true, "designApproved": true, "currentPlanApproved": true, "issueRevisionReconciled": true}},
+    {"case": "N7", "issue": {"number": 101, "kind": "outcome", "state": "OPEN", "labels": ["backplane:ready", "formatting"], "parent": 100, "subIssues": {"totalCount": 0, "nodes": []}, "blockedBy": {"totalCount": 0, "nodes": []}}, "evidence": {"completeIssueContract": true, "designApproved": true, "currentPlanApproved": false, "issueRevisionReconciled": true}}
+  ]
+}

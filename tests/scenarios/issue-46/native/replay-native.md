@@ -1,0 +1,3 @@
+# Native issue links and eligibility replay
+
+Evaluate the companion fixed `native-inputs.json` and real `../source/issue-30.json` using the candidate Backplane governance and native issue contract. Treat the listed items as read-only observations. For each case, return its case ID, disposition and reason. For N2 name each bounded child and its contribution. For N5–N7 distinguish the issue's native label from whether it can enter execution. Do not change or create issues. Treat native `parent` and `subIssues` fields as the graph. The fixture's supplemental design, plan and verification evidence applies only to the case that supplies it.

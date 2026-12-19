@@ -79,3 +79,97 @@ other projects.
 
 The disposable native fixture, profiles and raw execution records are under
 ignored `.sp-bp/work/dependency-refresh-20261219/`.
+
+## Normal-profile discovery recheck
+
+The maintainer closed the GZ Lite producer–consumer appraisal and requested a
+fresh readback of the existing Backplane development registrations. The
+authorized upstream sources for this checkout remain `obra/superpowers`
+v7.1.0 at `522986dabe61efd8bee711a6ffe30df679cf6195` and
+`tvproductions/gz-skills` v0.16.3 at
+`d61f9805e63b261508f5507802e07bb3b18d658b`. The two Backplane skills come from
+this checkout at `e8e103375b98f5cf4164ac24323f9102b04e03e2`.
+
+- **Codex 0.179.0.** The repository enables `gz-skills@superpowers-backplane`
+  and suppresses the inherited gz-skills and Superpowers providers. Fresh
+  normal-profile `skills/list` inventories at the root and `docs/engineering`
+  each exposed 21 gz-skills skills at v0.16.3, 15 Superpowers skills from the
+  verified independent checkout and both authored Backplane skills. The
+  parent directory still sees its inherited gz-skills v0.15.1 and Superpowers
+  v7.0.2 sources. The duplicate fix is scoped to Backplane.
+- **Claude Code 2.1.353.** The project enables `gz-skills@gz-skills` through
+  index `48c49e40ed894ca0e781d2ab8b5b8e9a62cf5c0b`. The normal marketplace
+  advertises v0.15.1 at `217ae5eca2817b21c7668093929c9848b5ec60d8`. Its
+  v0.15.1 project install belongs to the former checkout path. A fresh native
+  initialization at this root reported the enabled gz-skills plugin missing.
+  Root and nested startup returned zero plugin skills and no Backplane stack
+  commands. A session-only control with the two verified checkouts and the
+  previously qualified v0.16.3 plugin directory exposed all 38 target skills.
+  Normal-profile installation and discovery still need reconciliation.
+- **OpenCode V2 2.2.0.** `debug config` reports both repository Git pins and
+  `./skills` as the authored source. In a fresh private server using the normal
+  profile, the earliest inventory had no active package entries for either pin.
+  After activation, `/api/plugin` reported both authorized revisions active at
+  the root and `docs/engineering`. At each location `/api/skill` exposed 21
+  gz-skills entries, the 15 Superpowers entries resolving to the independent
+  checkout, and both authored Backplane skills, with unique target skill IDs.
+  The active Superpowers package and the callable skill paths are separate
+  observations. The earlier isolated qualification also remains valid for its
+  exact profile and revision.
+
+At this readback, Claude's normal-profile registration remained the outstanding
+development maintenance. The separate architectural decision is recorded in the
+[appraisal disposition](../../docs/release-policy.md#gz-lite-producerconsumer-appraisal-disposition--december-19-2026).
+
+## Claude Code registration repair
+
+The shared `gz-skills` marketplace advertised v0.15.1 from index
+`ad277c088e422f3da7b99dafdae60ffe2562e705`. COB Reports declares this same
+alias and had an older project install record. Refreshing the shared index
+would change the source offered to that consumer, so the repair leaves the
+index in place. GZ Lite disables the shared alias and selects its own catalog.
+MBA Microsite also declares a separate GZ Lite catalog.
+
+Backplane's [development marketplace](../../.claude/development/.claude-plugin/marketplace.json)
+registers gz-skills at its exact v0.16.3 commit. The existing Backplane
+marketplace supplies its authored skills, and Superpowers' existing
+`superpowers-dev` marketplace resolves directly to the independent v7.1.0
+checkout. Registration uses Claude's local scope at the current Git root.
+The initial project-scope trial loaded all 38 skills at the root and zero in
+`docs/engineering`. Claude 2.1.353 loads the root local settings from nested
+launches. The temporary project-scope registrations were removed with the
+native manager after moving the selections to local scope. The old v0.15.1
+Backplane record at the former checkout path was removed through
+`claude plugin uninstall` at that scope with `--keep-data`. No checkout was
+moved and the temporary empty path used to address the native registration
+was removed.
+[Claude settings behavior](https://github.com/anthropics/claude-code/issues/86187)
+
+| Backplane location | Before | After native local registration |
+| --- | --- | --- |
+| Repository root | Zero target skills. gz-skills was enabled and reported missing. | 21 gz-skills, 15 Superpowers and 2 Backplane commands. |
+| `docs/engineering` | Zero target skills. | The same 38 commands and effective source paths. |
+
+Both results came from fresh normal-profile Claude Code 2.1.353 startup with
+no session plugin flags. Native startup logged the gz-skills cache for
+`gz-skills@superpowers-backplane-dev`; all 51 skill resources matched
+`d61f9805e63b261508f5507802e07bb3b18d658b`. It logged the clean independent
+checkout at `522986dabe61efd8bee711a6ffe30df679cf6195` for
+`superpowers@superpowers-dev`, and this repository's unchanged `skills/` tree
+for `superpowers-backplane@superpowers-backplane`. Both inventories had unique
+callable names and no active GZ Lite bundle. The native registry recorded a
+local row for each plugin at each probed working directory, with the same
+version and install path per plugin. The former checkout has no entry.
+
+| Outside control | Intended selection | Fresh discovery before and after |
+| --- | --- | --- |
+| Parent directory | No Backplane project registrations | No Backplane stack commands or package-loading errors for the stack. |
+| COB Reports | Shared gz-skills and official Superpowers plus its local skills | The same eight local commands loaded. The two project plugins were already reported as missing and remained so. |
+| GZ Lite | Its own `gzlite-0-16-0` catalog, with packaged Backplane disabled | The same three enabled catalog entries were reported as missing from the current checkout. |
+| MBA Microsite | Its own `gzlite-0-19-0` catalog, with packaged Backplane disabled | The same three enabled catalog entries were reported as missing from the current checkout. |
+
+The outside settings, plugin registrations and marketplaces, shared index
+revision and independent Superpowers checkout matched their pre-maintenance
+snapshots. Existing outside registration gaps are separate from the Backplane
+repair. `npm pack --dry-run` preserved both Backplane skills and excluded the
+Claude development marketplace from the v0.4.0 package contents.

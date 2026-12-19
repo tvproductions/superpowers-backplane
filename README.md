@@ -79,7 +79,26 @@ repository's own `./skills`. Codex uses `.agents/plugins/marketplace.json`
 with `.codex/config.toml`, which disables the inherited `gz-skills@gz-skills`
 entry for this checkout so the repository pin is the active source. Codex also
 disables the inherited `superpowers@superpowers-dev` plugin here so it loads
-Superpowers from `.agents/superpowers`. Claude Code uses `.claude/settings.json`
-at project scope and pins the immutable marketplace index that selects gz-skills
-`v0.16.3`. Native plugin managers own their caches.
-Restart an existing session to refresh its skill list.
+Superpowers from `.agents/superpowers`.
+
+For development in this checkout, Claude Code uses three repository-local plugins.
+Register their marketplaces from the repository root after the independent
+Superpowers checkout is present. Claude records the checkout paths and
+enablement in local settings at the Git root so fresh sessions started in
+subdirectories see the same providers. The development marketplace selects the
+exact gz-skills v0.16.3 commit and the shared `gz-skills` marketplace remains
+available to other projects.
+
+```sh
+claude plugin marketplace add .claude/development --scope local
+claude plugin marketplace add .agents/superpowers --scope local
+claude plugin marketplace add . --scope local
+claude plugin install gz-skills@superpowers-backplane-dev --scope local
+claude plugin install superpowers@superpowers-dev --scope local
+claude plugin install superpowers-backplane@superpowers-backplane --scope local
+```
+
+Start a fresh session to verify the sources. For a relocated checkout, inspect
+the marketplace paths and project registrations before reinstalling. Update the
+affected registration through Claude's native manager and preserve any other
+projects that use its marketplace.

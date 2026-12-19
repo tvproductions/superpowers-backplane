@@ -6,6 +6,12 @@ source alongside the authored Backplane skills. The handoff records the GZ Lite
 guard results and the evidence needed to qualify a development catalog. The
 current adoption decision remains in force, and #44 awaits its next outcome.
 
+The Claude Code repair supersedes this handoff's stale-registration finding.
+Fresh root and nested sessions loaded the exact development sources, and the
+outside controls matched their baselines. See the
+[maintenance receipt](tests/scenarios/2026-12-19-dependency-refresh.md#claude-code-registration-repair)
+and the [accepted appraisal disposition](docs/release-policy.md#gz-lite-producerconsumer-appraisal-disposition--december-19-2026).
+
 # Backplane #46 closed and #44 ready for next outcome selection — 2026-12-18
 
 Resume from [the #46 closeout handoff](docs/superpowers-backplane/handoffs/20261218T095138Z-issue-46-closed-and-parent-remaining-scope.md). GitHub confirmed that #46

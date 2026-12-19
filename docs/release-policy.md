@@ -288,3 +288,36 @@ existing 3.14 authority and `>=0.13.5` uv floor. The starter's generated
 adopter instructions, application naming and layout rules, and verifier
 commands apply to its own bundle and adopters. Backplane's issue-bound release
 acceptance remains governed by this repository.
+
+## GZ Lite producer–consumer appraisal disposition — December 19, 2026
+
+The maintainer accepted the appraisal and closed the investigation on December
+19. GZ Lite remains Backplane's authoritative shared engineering and release
+policy alignment source. Backplane retains its own lifecycle, distribution,
+acceptance and publication authority. The existing exemption covers full starter
+adoption and bundle bootstrap. Backplane may selectively consume independently
+released GZ Lite development tools through its existing dependency decisions.
+[Appraisal and evidence](superpowers/handoffs/20261219T221622Z-backplane-development-stack-and-producer-appraisal.md)
+
+Maintain one authorized active provider per callable capability in the relevant
+host scope. In appraising discovery, distinguish locally authored capabilities
+from consumed packages. Apply this distinction through the existing source and
+enablement evidence, without adding a producer mode, registry, validator,
+configuration flag or governance mechanism.
+
+The maintainer supplied an additional independent replay of GZ Lite v0.28.1's
+`Preparation._check_skills` at `6b7e8b3532b1bf1a282a77cb2e0c748bf6d1d4c5`.
+Qualified Backplane names were rejected from each of two modeled sources.
+Unqualified Backplane names were accepted from both. This isolates the effect
+of name qualification without establishing source ownership. The result is
+predicate evidence only. Mixed-catalog discovery and adoption in a fresh host
+remain unverified. Preserve this distinction when evaluating any future
+source-aware reading of the existing check.
+[_check_skills at the tested revision](https://github.com/tvproductions/gzlite/blob/6b7e8b3532b1bf1a282a77cb2e0c748bf6d1d4c5/src/gzlite/codex_native.py#L485)
+
+Reopen the adoption question when a specific recurring maintenance operation
+can be retired and a supported configuration demonstrates equivalent or stronger
+discovery integrity. Use the existing host verification and applicable GZ Lite
+ADRs. Require exact source and activation evidence, one authorized active
+provider per capability, locally authored Backplane skills, and disabled
+packaged Backplane. The maintainer retains the adoption decision.

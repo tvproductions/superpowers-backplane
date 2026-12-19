@@ -1,0 +1,16 @@
+{
+  "name": "superpowers-backplane-dev",
+  "description": "Development dependencies for the Backplane checkout",
+  "owner": {"name": "tvproductions"},
+  "plugins": [
+    {
+      "name": "gz-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tvproductions/gz-skills.git",
+        "sha": "d61f9805e63b261508f5507802e07bb3b18d658b"
+      },
+      "description": "Supporting GovZero engineering procedures"
+    }
+  ]
+}

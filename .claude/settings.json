@@ -1,14 +1,5 @@
 {
-  "extraKnownMarketplaces": {
-    "gz-skills": {
-      "source": {
-        "source": "github",
-        "repo": "tvproductions/gz-skills",
-        "ref": "48c49e40ed894ca0e781d2ab8b5b8e9a62cf5c0b"
-      }
-    }
-  },
   "enabledPlugins": {
-    "gz-skills@gz-skills": true
+    "gz-skills@gz-skills": false
   }
 }

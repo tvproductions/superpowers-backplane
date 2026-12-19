@@ -1,2 +1,10 @@
+# Backplane's marketplace owns the gz-skills selection for this checkout.
+[plugins."gz-skills@gz-skills"]
+enabled = false
+
 [plugins."gz-skills@superpowers-backplane"]
 enabled = true
+
+# The .agents/skills link selects the independent Superpowers checkout.
+[plugins."superpowers@superpowers-dev"]
+enabled = false

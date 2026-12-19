@@ -264,3 +264,27 @@ the existing Astral CPython distribution requirement auditable through the
 download source, SHA-256, and effective interpreter. The December 14
 [maintenance receipt](../tests/scenarios/2026-12-14-dependency-refresh.md)
 records the actual provisioning and verification.
+
+## Source review on December 19, 2026
+
+Reviewed `CHANGELOG.md`, `docs/versioning.md`, `docs/baseline-policy.md`,
+and the Python, Astral, naming, and verification guidance at
+[GZ Lite main `9c8bde2`](https://github.com/tvproductions/gzlite/tree/9c8bde21ae3890bd7ceb31fb0b4b1760799571c9).
+At the time of this policy review, the latest published release was
+[v0.27.0](https://github.com/tvproductions/gzlite/releases/tag/v0.27.0)
+at `6d6b8bedf0e09e62d25f59578e495f25b7ba2727`. Main's
+[December 19 verification guidance](https://github.com/tvproductions/gzlite/blob/9c8bde21ae3890bd7ceb31fb0b4b1760799571c9/docs/engineering/verification-policy.md#verify-dependency-and-tool-updates)
+specifies lock, installation, and changed-consumer checks for routine
+bounded updates. It calls for a full local gate when impact is broad or
+uncertain. Backplane exercised its full publisher gate for this change to
+the resolver, both primary analyzers, and the environment and hook chain.
+The [maintenance receipt](../tests/scenarios/2026-12-19-dependency-refresh.md)
+records the changed-consumer checks alongside that gate.
+
+The reviewed policy retains SemVer, coherent minor-release bundles, a newly
+written PRD for every major, Python 3.14 for ordinary projects in the current
+release cycle, and a minimum-compatible uv policy. Backplane retains its
+existing 3.14 authority and `>=0.13.5` uv floor. The starter's generated
+adopter instructions, application naming and layout rules, and verifier
+commands apply to its own bundle and adopters. Backplane's issue-bound release
+acceptance remains governed by this repository.

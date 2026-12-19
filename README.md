@@ -76,7 +76,10 @@ revision in `SUPERPOWERS.md`.
 For repository-scoped OpenCode V2 use, `opencode.jsonc` pins the native
 Superpowers plugin to `v7.1.0`, gz-skills to `v0.16.3`, and exposes this
 repository's own `./skills`. Codex uses `.agents/plugins/marketplace.json`
-with `.codex/config.toml`; Claude Code uses `.claude/settings.json` at project
-scope. Claude Code pins the immutable marketplace index that selects gz-skills
-`v0.16.3`. Native plugin managers own their caches; these settings do not enable
-gz-skills account-wide. Restart an existing session to refresh its skill list.
+with `.codex/config.toml`, which disables the inherited `gz-skills@gz-skills`
+entry for this checkout so the repository pin is the active source. Codex also
+disables the inherited `superpowers@superpowers-dev` plugin here so it loads
+Superpowers from `.agents/superpowers`. Claude Code uses `.claude/settings.json`
+at project scope and pins the immutable marketplace index that selects gz-skills
+`v0.16.3`. Native plugin managers own their caches.
+Restart an existing session to refresh its skill list.

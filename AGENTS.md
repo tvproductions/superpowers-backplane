@@ -242,9 +242,11 @@
 
 ## Architectural decisions
 
-Follow [the repository architectural-decision binding](docs/engineering/architectural-decisions.md)
-during design, implementation and review. Inspect actual docs/decisions records
-and approval evidence; reuse covered decisions and obtain separate explicit
-identified-edition approval before dependent new/material choices. Continue
-independent authorized work. Follow the focused native backlog checkpoint
+Follow [the repository architectural-decision binding](docs/engineering/architectural-decisions.md).
+Write an ADR only for an architecture decision that meets the
+[gz-skills rule](https://github.com/tvproductions/gz-skills/blob/main/skills/gzs-architectural-decisions/SKILL.md#when-to-write-an-adr).
+Record everything else in its own home.
+Reuse docs/decisions records and their approval evidence. Obtain separate explicit
+approval of the identified edition before work that depends on a new or
+replacement architecture decision. Follow the focused native backlog checkpoint
 integration without changing checkpoint/v1 or creating a second authority store.

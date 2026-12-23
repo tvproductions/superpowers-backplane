@@ -33,7 +33,7 @@ An existing bounded approved issue may proceed to planning without repeating
 brainstorming. Cross-cutting behavior uses a reviewed specification. Backplane
 surrounds upstream Superpowers; it adds no alternate development lifecycle.
 
-At consequential design, planning, start, execution, review and capture boundaries,
+When work depends on an architecture decision,
 follow the focused [architectural-decision integration](../../skills/managing-superpowers-backlog/references/architectural-decisions.md).
 Project ADRs own decisions and their actual approval; Backplane preserves references
 using existing issue/spec/plan and typed evidence records. Reuse covered approvals,

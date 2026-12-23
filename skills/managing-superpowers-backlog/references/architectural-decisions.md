@@ -1,8 +1,11 @@
 # Architectural decisions at Backplane checkpoints
 
-Use this reference when a requested operation introduces a consequential choice
-or consumes applicable architectural constraints. Read the project's actual ADR
-policy/workflow, decision collection, approved records and retrievable approval
+Use this reference when an operation depends on an architecture decision.
+Follow the project's own rule for when to write an ADR. If it has none, use the
+[gz-skills rule](https://github.com/tvproductions/gz-skills/blob/main/skills/gzs-architectural-decisions/SKILL.md#when-to-write-an-adr).
+Record everything else in its own home.
+An approved requirement, criterion or plan is enough to start other work. Read
+the project's ADR policy/workflow, decision collection and retrievable approval
 content. The project governs its language, conventions and tools; neither the
 starter nor gz-skills is a required consumer dependency. Backplane preserves
 references through its existing issue/spec/plan and evidence records.
@@ -11,14 +14,12 @@ references through its existing issue/spec/plan and evidence records.
 
 | Boundary | Required decision and action |
 | --- | --- |
-| Design/plan | Identify applicable ownership, dependency, interface, persistence, recovery, trust or operational choices. Cite and reuse covered approved decisions. Surface new/conflicting choices, alternatives, consequences and uncertainty through the project's ADR workflow; obtain separate explicit approval of its identified edition before dependent implementation. |
+| Design/plan | Identify the architecture decisions the work depends on. Cite and reuse approved ones. Take a new or conflicting one through the project's ADR workflow; obtain separate explicit approval of its identified edition before dependent implementation. |
 | Eligibility/start/transition | Re-read the complete native issue and reconcile its consumed design/plan revisions with the actual decision, edition, reviewed bytes and approval scope. A ready label or approved spec/plan supplies no missing ADR approval. Preserve every native eligibility, selection, blocker and mutation-authority gate. |
 | Active execution | Recheck affected constraints when inputs or choices change. Pause only dependent work while a required choice/approval is unresolved; continue independent already-authorized tasks. Use existing blocked/resume semantics when the actual work-item condition warrants them, without inventing another lifecycle. |
 | Review/closeout | Compare delivered behavior with applicable approved constraints despite green checks. Correct drift or obtain a separately approved replacement through the project workflow. Keep acceptance, integration, issue closure and publication at their existing separately authorized gates. |
 | Checkpoint capture | Preserve exact decision/edition/content, applicability and actual approval using the mapping below. Check reference ownership and availability; retain partial/stale/UNKNOWN results where required. Capture acceptance or indexing does not approve architecture. |
 
-For covered routine work, reuse the applicable decision without another ADR,
-architectural approval request or restart of an already approved workflow.
 Check the actual human response and recoverable reviewed edition/content; a
 filename, hash, Current metadata, plan/release assent or lifecycle state alone
 cannot establish approval. Preserve the original reviewed bytes and the source

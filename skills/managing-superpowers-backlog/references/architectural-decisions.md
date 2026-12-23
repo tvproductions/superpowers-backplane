@@ -4,11 +4,12 @@ Use this reference when an operation depends on an architecture decision.
 Follow the project's own rule for when to write an ADR. If it has none, use the
 [gz-skills rule](https://github.com/tvproductions/gz-skills/blob/main/skills/gzs-architectural-decisions/SKILL.md#when-to-write-an-adr).
 Record everything else in its own home.
-An approved requirement, criterion or plan is enough to start other work. Read
-the project's ADR policy/workflow, decision collection and retrievable approval
-content. The project governs its language, conventions and tools; neither the
-starter nor gz-skills is a required consumer dependency. Backplane preserves
-references through its existing issue/spec/plan and evidence records.
+An approved requirement, criterion or plan does not wait for an ADR. The
+project's other approvals still apply. Read the project's ADR policy/workflow,
+decision collection and retrievable approval content. The project governs its
+language, conventions and tools; neither the starter nor gz-skills is a required
+consumer dependency. Backplane preserves references through its existing
+issue/spec/plan and evidence records.
 
 ## Reconcile the decision at the requested boundary
 

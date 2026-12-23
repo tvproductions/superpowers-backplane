@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Follow the project's own rule for when to write an ADR, or the gz-skills rule
+  if it has none. Only work that depends on an architecture decision
+  waits for its approval.
+
 ## 0.4.0 — November 29, 2026
 
 - Support [OpenCode V2 installation and maintenance](docs/installing-opencode.md)

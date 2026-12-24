@@ -36,26 +36,39 @@
   >
   > What did this release promise about reusing approved decisions, and how did Backplane demonstrate and independently review that behavior?
 
-- [ ] Preserve the unedited response with its sources before comparison. Use read-only discovery from the release. If the reviewer sees #48, this plan, its design or the forward answer, discard that run and repeat in a clean context. Record any help needed to find a link.
+- [ ] Keep the reverse account and its sources private until the comparison step. Use read-only discovery from the release. If the reviewer sees #48, this plan, its design or the forward answer, discard that run and repeat in a clean context. Record any help needed to find a link.
 - [ ] Independently follow the November 15 [design](../specs/2026-11-15-architectural-decision-integration-design.md), [intake](../specs/2026-11-15-architectural-decision-integration-intake.md) and [plan](2026-11-15-architectural-decision-integration.md) forward. Read #37 and #48 separately using the [full native intake command](../../../skills/managing-superpowers-backlog/references/github-issue-contract.md#required-intake). Retain the consumed and current revisions, exact wording, native relationships and any differences. Resolve each delegated baseline to its exact approved revision. Verify ADR-0001 edition 1 against its reviewed bytes and human approval.
-- [ ] Preserve the forward account before opening the reverse result. For every clause of AC2 and AC5 record the governing revision, outcome, contribution, observed behavior, evidence locator, evaluator, acceptance scope and verdict. Check real internal reuse, independent alignment, duplicate decisions and redundant approval requests. Reject green checks, labels and simulated approvals as authority. Require a source for each finding.
+- [ ] Build the forward account while the reverse result stays sealed. For every clause of AC2 and AC5 record the governing revision, outcome, contribution, observed behavior, evidence locator, evaluator, acceptance scope and verdict. Check real internal reuse, independent alignment, duplicate decisions and redundant approval requests. Reject green checks, labels and simulated approvals as authority. Require a source for each finding.
 - [ ] Resolve the published source with `git rev-parse 'v0.3.0^{commit}'`. Compare `git rev-parse refs/tags/v0.3.0` and the resolved commit against the [later receipt](../../../tests/scenarios/2026-11-15-adr-publication.json) at `cc0910a`. Run `git diff v0.3.0^1 v0.3.0` and `git merge-base --is-ancestor v0.3.0 cc0910a`. Expect the implementation at `3ec6819`, evidence correction at `39fbe30` and separate receipt. Verify only the integration and final-review reports changed and explain continued applicability of each reused result.
-- [ ] Compare the accounts against each other and the approved design, including exact source and issue revisions, native edges, ADR edition, approvals, plan, contributions, evaluation and published commit. Identify the person, revision and scope of correction acceptance. Keep missing acceptance `UNKNOWN` even with green CI. Keep BP-R015 open if any path is missing, assumed or contradictory, even if the accounts agree. Review the original accounts against the comparison and commit only the scenario.
+- [ ] Finish the forward account with the tag, tree diff, receipt and correction. Cite who accepted the correction, which revision they checked and the scope of their check. If acceptance is missing, record `UNKNOWN` for the affected claim.
+- [ ] Save both complete accounts with their sources and record each file's SHA-256 using `Get-FileHash -Algorithm SHA256` or the host equivalent. Confirm both digests are recorded before either reviewer reads the other account. If either saw the other result early, repeat the affected review in a fresh context.
+- [ ] Open the reverse result and preserve both original texts in the scenario. Compare the accounts against each other and the approved design, including exact source and issue revisions, native edges, ADR edition, approvals, plan, contributions, evaluation and published commit. Keep BP-R015 open if any path is missing, assumed or contradictory, even if the accounts agree. Record reconciliation separately and commit only the scenario.
 
 ## Task 2 — Challenge the evidence and recover history (BP-R006)
 
 **File:** Extend the same scenario with a table of case, exact input delta, expected result, observed result, evidence and restored baseline.
 
 - [ ] Freeze the baseline inputs and evaluation by immutable revision and digest. In separate copies hide the approval, introduce competing source revisions and assert a conflicting native parent. Require `UNKNOWN` on the specific affected path each time. Restore each input and compare the recovered evaluation with the frozen original.
-- [ ] Change only AC2 in a simulated approved revision to require a fresh lookup on every reuse. Keep the delivery and tests fixed. Identify the stale evidence and require `UNKNOWN` for the later candidate. Record AC5's applicability separately.
-- [ ] Fork two independent simulations from that stale case. For the same candidate and wording, accepted evidence of reuse after a failed lookup yields `UNSATISFIED`. Fresh accepted proof of lookup, refusal on failure and every retained AC2 clause yields `SATISFIED` for that candidate's AC2 alone. In each copy record the exact simulated inputs, method, results, acceptance and scope, then retrieve the unchanged historical evaluation and verify its digest. When AC2 passes and AC5 is still unknown, the outcome stays `UNKNOWN`.
-- [ ] Compare all observations with the [governance rules](../governance.md#coverage-and-satisfaction). Record separate conclusions for BP-R015 and BP-R006. A passing simulation cannot resolve a missing historical acceptance. Commit the reviewed scenario update.
+- [ ] Record the following inputs before scoring. Give the scorer the baseline, changed rule and one case at a time in a fresh context. Use neutral case IDs and omit the answer key. Save the verdict and cited observations before comparing with expectations.
+
+  **Shared inputs.** Bind `SIM-C1` to the frozen delivery and tests. Simulated approval `SIM-R2` retains every AC2 clause and adds “Before each reuse, look up the applicable approval again. If the lookup fails, stop that reuse.” Reconcile AC5 separately. Treat each row as an independent simulation. The reviewer and observations below are fictional.
+
+  | Case | Lookup and observed behavior | Acceptance record |
+  | --- | --- | --- |
+  | A | Only the historical evaluation is available. It contains no evidence of a fresh lookup on every reuse. | Original acceptance applies only to v0.3.0 and the original wording. |
+  | B | F1 — The lookup fails. Work proceeds using the cached decision. | Reviewer R accepts the observation of failed lookup and continued reuse for `SIM-C1` under `SIM-R2`. |
+  | C | P1 and P2 — Each action looks up ADR-0001 edition 1 and its separate approval, cites it and proceeds without a duplicate ADR or approval request. P3 — Lookup fails. Reuse stops despite green checks and release assent. | Reviewer R accepts P1–P3 for `SIM-C1` under `SIM-R2` only. AC2 relies exclusively on the matching ADR approval. Labels, indexes, other approvals, checks and capture results carry no architectural authority. |
+
+- [ ] Score A. Identify which evidence lost applicability and require `UNKNOWN` for the candidate's AC2. Recover the original v0.3.0 evaluation and verify its digest.
+- [ ] Start B and C separately from A. B establishes `UNSATISFIED`. C establishes `SATISFIED` for this candidate's AC2 alone if every clause passes. Replay C with P3 and its acceptance removed. Expect `UNKNOWN` because refusal on failure lacks proof.
+- [ ] Check AC5 independently in each copy. If AC2 passes and AC5 remains `UNKNOWN`, the outcome stays `UNKNOWN`. Verify the original evaluation digest after each run.
+- [ ] Compare observations with the [governance rules](../governance.md#coverage-and-satisfaction). Record separate conclusions for BP-R015 and BP-R006. A passing simulation cannot resolve a missing historical acceptance. Commit the reviewed scenario update.
 
 ## Task 3 — Verify the result
 
 **File:** Complete the review and verification section of the same scenario.
 
-- [ ] Have a fresh whole-change reviewer check independence, both claim histories, the correction and each controlled result against the approved inputs. Resolve findings and repeat affected cases. Preserve unresolved evidence gaps.
+- [ ] Give a fresh reviewer the recorded inputs without the verdicts or answer key. Ask for each claim’s result and the evidence supporting it. Compare their recorded decisions with the original observations and expected results before sharing the full scenario for whole-change review. Resolve discrepancies, rerun affected cases and preserve open historical gaps.
 - [ ] Run the following from the verified candidate and repeat on the integrated revision before closeout.
 
   ```text

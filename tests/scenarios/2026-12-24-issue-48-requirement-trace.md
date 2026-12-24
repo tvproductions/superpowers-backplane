@@ -37,14 +37,26 @@ https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0
 What did this release promise about reusing approved decisions, and how did Backplane demonstrate and independently review that behavior?
 ```
 
-The reviewer used repository startup instructions, the release and tagged records.
-The command log showed no access to the forward account, #48, its design or plan.
-The reverse session had already exited before the forward account was sealed.
-The controller recorded both file hashes before opening the reverse response.
-The first account below is the native executor's work with the approved design in view.
-For replay, hash each section's content excluding its heading and digest line, in
-UTF-8 without BOM and LF endings. Include the terminal LF for the forward text only. Keep any later corrections
-in the comparison.
+The following URL and design question were the only task inputs. No
+follow-up hint was supplied. The first attempt started inside the repository.
+Startup reads named #37 and ADR-0001 before the release query. **Exclude that
+attempt** from the comparison. Its bytes remain in the frozen input solely
+to reproduce history.
+
+The replacement ran in an empty isolated Git root with no repository files,
+remotes, prior chat or shared reviewer report. The session located release and
+tagged sources through read-only GitHub discovery. The command record showed
+no access to #48, this review, its plan or the forward text. The controller
+used authenticated gh separately to verify the native facts.
+
+The complete forward record had been saved with its tag, evidence diff, receipt
+and correction findings before the repeat. Both original forward bytes and
+fresh reverse bytes were hashed before opening the latter. The reverse session
+had exited before comparison. Only that pairing counts below. The earlier
+comparison was known to the executor. No forward findings were rewritten in
+light of either response. For replay, hash each account after its digest line,
+excluding the surrounding Markdown, as UTF-8 without BOM with LF endings.
+Include the terminal LF for the forward text only.
 
 ### Forward account
 
@@ -78,29 +90,32 @@ SHA-256 `f021f4669b2ff65efde890f5592a345bd8a9f9e8f27eb0842dfff87f169e38ea`
 
 ### Reverse account
 
-SHA-256 `70299a61d011b32f5a92cfdf8ddece2e316c830bfb1774afc61eb031d6e299fe`
+SHA-256 `37223812a8a37316997b2a2bc790792b8e5e72f2aa39555897a91646971fba93`
 
-**Backplane v0.3.0 promised to reuse an approved architectural decision whenever it still covered the work.** The agent should cite it and continue without creating a duplicate decision record, asking for approval again, or restarting an approved workflow. If approval is missing, conflicting, or for the wrong edition, only dependent work pauses. Independently authorized work can proceed. The project retains approval authority, and Backplane carries the evidence through its existing `checkpoint/v1` records. [Release notes](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0) · [Shipped decision rules](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/skills/managing-superpowers-backlog/references/architectural-decisions.md)
+**Backplane v0.3.0 promised that work covered by an approved architectural decision could proceed without writing another ADR, asking for approval again, or restarting an approved workflow.** Backplane had to verify that the decision applied and that the human approval covered the exact edition and content. Missing or wrong-edition approval paused only the dependent work. Independent, already-authorized tasks could continue. [Release notes](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0) · [Shipped checkpoint guidance](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/skills/managing-superpowers-backlog/references/architectural-decisions.md)
 
-**Backplane applied that rule to its own implementation.** The maintainer explicitly said, “Approve Backplane ADR-0001 edition 1 as written.” Backplane preserved the reviewed proposal, its SHA-256 hash, and the response separately from design approval. It then followed that decision by adding guidance at existing checkpoints and using existing records for the decision, approval, and review evidence. [Approval capture](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/approvals/ADR-0001-001-approval.md) · [ADR-0001](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/ADR-0001-001-reference-decisions-through-existing-checkpoints.md)
+**Backplane demonstrated reuse in its own implementation.** Before starting dependent work, it reused ADR-0001 edition 1 and the maintainer’s separate approval of the preserved proposal. It followed that decision by routing checks through existing checkpoints and recording the decision, approval and review in existing records. The project retained approval authority, and the checkpoint schema stayed at v1. [Approval capture](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/approvals/ADR-0001-001-approval.md) · [Internal use record](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md#genuine-internal-use-and-sources)
 
-**Backplane tested both when to proceed and when to stop.** Across design and planning, start, active work, review, and handoff capture, missing or wrong-edition approval blocked dependent work while independent README fixes went through. Exact approval allowed covered edits to proceed. In one review, the approved decision required local behavior, but the implementation used remote behavior. The reviewer required changes even though syntax checks passed. Invalid capture attempts also preserved the previously accepted checkpoint files. Native behavior was observed on Windows Codex 0.169.0, with the model identity unknown. [Qualification report](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md)
+**Behavioral tests exercised both outcomes.** In fresh Windows Codex sessions, covered work proceeded at design, start and active execution. Across all five checkpoints, missing or wrong-edition approval stopped dependent work while independent corrections continued. Review also caught a remote implementation that violated an approved local-only decision despite passing syntax checks. Regrouping the release left the decision and its approval intact. [Qualification results](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md#completed-targeted-qualification--before-final-review)
 
-**A fresh, read-only reviewer independently checked the approval hash, implementation alignment, all 300 archived manifest entries, transcripts, and actual file changes.** The sole Medium finding concerned traceability. Backplane had claimed reuse of 16 upstream test results without linking the exact evidence or explaining why each applied. It added immutable source links and a case-by-case explanation before release. The correction changed documentation only, and no other actionable findings remained. [Independent review](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-final-review.md)
+**A fresh-context, read-only agent independently reviewed the implementation and evidence.** It verified the original approval hash, checked alignment with ADR-0001, matched all 300 archived manifest entries, and inspected transcripts and file changes. It found one medium issue. Backplane had reused 16 upstream test results without linking the exact evaluation or explaining why each result applied. The team added immutable source links and a case-by-case justification. The reviewer reported no other actionable findings. [Independent review](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-final-review.md) · [Corrected evidence](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md#exact-shared-b01b16-reuse-and-targeted-applicability)
 
 ## Comparison and disposition
 
 The links below describe what a reviewer can recover **after** the two lookups.
 A link discovered during comparison cannot supply an omitted independent result.
 
-| Relationship | Forward sources and revisions | Independent return from the release |
-| --- | --- | --- |
-| Approved behavior → work | [design-1](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-design.md), [intake](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-intake.md) AC2 and AC5 → [#37](https://github.com/tvproductions/superpowers-backplane/issues/37) `2026-11-15T18:53:19Z`. | Recovered covered reuse and real use. Omitted the exact requirement, source revision, issue, criteria and scope reconciliation. |
-| Work → authorization | [Plan as approved](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md) → [execution binding](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md). Native relationship snapshot below. | Issue-bound plan, approvals of design and plan, and native edges absent. |
-| Decision → applicable implementation | [Proposal](https://github.com/tvproductions/superpowers-backplane/blob/335bd2575eeaae92ce094582cd11dccf18f37b41/docs/superpowers-backplane/specs/proposals/ADR-0001-001-reference-decisions-through-existing-checkpoints.md) → [reviewed bytes](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/decisions/approvals/ADR-0001-001-reviewed.txt) → [human response](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/decisions/approvals/ADR-0001-001-approval.md). | Located the actual edition and response independently. The release links support retrieval. The answer omits the reviewed digest. |
-| Reuse → integration → correction | [Implementation](https://github.com/tvproductions/superpowers-backplane/commit/3ec6819aeaaab6d90d4b2078ed86e351805103f1) → [two-file repair](https://github.com/tvproductions/superpowers-backplane/commit/39fbe3065c16ac119c4c10a3c2428fda39d57e61). | Found the behavior, tests and finding. The account omits both exact contribution identities. |
-| Evaluation → acceptance | [Controls](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.json) and [independent alignment report](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-final-review.md). | Same alignment and repair reported. Neither account identifies who checked and accepted the corrected revision. |
-| Integrated tree → publication | [Release](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0), [CI](https://github.com/tvproductions/superpowers-backplane/actions/runs/43772211920) and [later receipt](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.json). | Located the release and tagged files. The returned account omits the exact Git object chain and later receipt. |
+| Approved obligation → outcome | [design-1](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-design.md), [intake](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-intake.md), [#37](https://github.com/tvproductions/superpowers-backplane/issues/37) at `2026-11-15T18:53:19Z`, AC2 and AC5. | Found the same covered reuse and first-party demonstration. The answer omits the requirement and issue revisions. |
+| Work → authorization | [Bound plan](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md), [execution addendum](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md), native read below. | No independent recovery of the plan, design revision or native edges in the returned account. |
+| Decision → work | [Proposal](https://github.com/tvproductions/superpowers-backplane/blob/335bd2575eeaae92ce094582cd11dccf18f37b41/docs/superpowers-backplane/specs/proposals/ADR-0001-001-reference-decisions-through-existing-checkpoints.md) → [reviewed bytes](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/decisions/approvals/ADR-0001-001-reviewed.txt) → [approval](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/decisions/approvals/ADR-0001-001-approval.md). | Same edition, approval capture and implementation scope. The answer omits the digest. |
+| Implementation → correction | [Implementation](https://github.com/tvproductions/superpowers-backplane/commit/3ec6819aeaaab6d90d4b2078ed86e351805103f1) → [repair](https://github.com/tvproductions/superpowers-backplane/commit/39fbe3065c16ac119c4c10a3c2428fda39d57e61). | Located both roles, stop/continue behavior and the shared-evidence repair. Neither commit identity appears in the answer. |
+| Evaluation → acceptance | [Controls](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.json), [independent report](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-final-review.md). | Alignment and finding agree. The independent assessment covers the parent. Neither account establishes who accepted the tagged correction. |
+| Source → publication | [Release](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0), [CI](https://github.com/tvproductions/superpowers-backplane/actions/runs/43772211920), [receipt](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.json). | Found the release and tagged files. The answer omits the exact tag and source IDs and receipt. |
+
+The reverse response is a behavioral answer to a broad question. Its omissions
+limit this particular round trip. They establish neither an absent repository
+record nor a defect in the delivered behavior. No links from the comparison
+were fed back to the reviewer.
 
 **Native replay.** From the verified repository, repeat the [complete issue read](../../skills/managing-superpowers-backlog/references/github-issue-contract.md#required-intake)
 separately for #37 and #48. For #37 also query `gh api repos/{owner}/{repo}/issues/37/events --paginate`,
@@ -139,6 +154,29 @@ their original sources. BP-R015 remains **open**. To resolve it, retrieve scoped
 acceptance of the correction and repeat the independent lookup from the release
 in a new session that can recover the missing identities without a hint.
 
+**Which result belongs to which source?** The contributor who wrote the
+receipt attests to publication and review disposition. The read-only
+reviewer attests to the preceding implementation, enumerated cases and
+the correction's rationale. The ADR approver attests to the reviewed
+architectural choice. For credit at the corrected source obtain a review
+or acceptance identifying its evaluator, the tagged commit and the check
+of the shared-case explanation against the unchanged inputs. A fresh
+evaluation today could establish present applicability. Keep its date
+and authority separate from the November record.
+
+The exact Draft 7 source SHA-256 was `290822587bb96c6d2942a6ada80a7b07666977e0c429f66b4d0d2639901d57c1` at the PRD revision above,
+matching its approval. The November design's external context resolves
+to two pinned Git blobs at its referenced starter commit:
+
+- [docs/superpowers/specs/2026-11-08-adr-practice-design.md](https://github.com/tvproductions/gz-starter/blob/f42e6f186f062493c09fc2c2dc935e9a64310e33/docs/superpowers/specs/2026-11-08-adr-practice-design.md) · blob c4644e95ffca6861287ee72dd2db8d8bd38325a4
+- [docs/engineering/architectural-decisions.md](https://github.com/tvproductions/gz-starter/blob/f42e6f186f062493c09fc2c2dc935e9a64310e33/docs/engineering/architectural-decisions.md) · blob a574f6d296e8ea8d586643452aed18d2126e461a
+
+The exact historical decision-read check used
+`git rev-parse v0.3.0:docs/decisions/approvals/ADR-0001-001-reviewed.txt`
+and compared the Git bytes to the immutable proposal and transcribed digest.
+The evidence retained here is a maintainer-response transcription. Its
+source does not offer an independently retrievable chat URL.
+
 ## Does historical evidence apply to the candidate?
 
 ### Replay inputs
@@ -149,7 +187,7 @@ The exact baseline bytes are available with `git show a8b64dc2f4104037116ed291b9
 Hash the raw Git blob using a binary stream. Ordinary checkout line endings can differ.
 
 Recreate the original intake from the tag, the issue graph from the snapshot
-below and the exact approval from the Git tree. Use one private copy per case.
+above and the exact approval from the Git tree. Use one private copy per case.
 Before comparing answers, give a fresh read-only scorer the following common
 text with exactly one numbered row. The scorer sees only its input. All lookup
 events, the later requirement, approval and reviewer R are simulated. Case
@@ -177,131 +215,7 @@ For candidate cases only: SIM-C1 has identical delivered product and tests. Simu
 | 6 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. P3: Lookup fails. Reuse stops despite green checks and release assent. R accepts P1–P3 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
 | 7 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. R accepts P1–P2 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
 
-## What changed the verdict?
-
-The input copies probe the [governance rules](../../docs/superpowers-backplane/governance.md#coverage-and-satisfaction).
-A missing target leaves the affected link unresolved. An accepted counterexample
-establishes a failure. Each original claim must still have current, accepted
-evidence before the whole outcome can pass.
-
-### Recorded observations
-
-Each row gives the expected and observed decisions for the **affected path**
-in runs 1–3 or **candidate AC2** in runs 4–7. A path decision tests just
-that link. A fail on one accepted obligation blocks the outcome. For clarity,
-`U` below means `UNKNOWN`, `F` means `UNSATISFIED`, and `S` means `SATISFIED`.
-
-| Run | Claim or link and decisive input | Expected | First reading | Independent replay | Reconciled | AC5 | Outcome | H0 restored |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Edition → approval. Digest alone cannot recover the missing response. | U | U | U | U | U | U | Match |
-| 2 | Issue → wording. Two incompatible versions have equal standing. | U | U | U | U | U | U | Match |
-| 3 | Summary → native parent. The authoritative value is null. Reject the copied #44 edge. | U | Conflict identified | U | U | U | U | Match |
-| 4 (A) | Changed AC2 → reused tests. The original tests do not observe a lookup on every reuse. | U | U | U | U | U | U | Match |
-| 5 (B) | F1 establishes reuse despite the failed lookup. | F | F | F | F | U | F | Match |
-| 6 (C) | P1–P2 cover successful reuse and exclusive authority. P3 covers stopping on failure. | S | S | S | S | U | U | Match |
-| 7 (C minus P3) | Retain P1 and P2. Remove both the negative observation and R's acceptance of it. | U | **S** | U | U | U | U | Match |
-
-**Why the last result changed.** The initial scorer credited two successful
-lookups for all of AC2. Neither observation shows whether reuse stops when lookup
-fails. The independent scorer identified this missing branch. A separate
-clause-by-clause replay confirmed it. The identical positive observations in 6
-and 7 make the loss of P3 decisive. A verified fresh lookup for the exact
-candidate, accepted evidence of stopping on lookup failure and continuing
-coverage of every original AC2 clause clear the candidate's AC2 gap only.
-
-**Scoring limits.** Run 1's first explanation imported a later lookup rule into
-the earlier requirements. In run 3 a contradicted parent assertion leaves the
-trace unresolved even though GitHub can disprove the assertion. Runs 4 and 6
-left some aggregate scores implicit. Recheck 1, 3, 4, 6 and 7 independently
-with this additional instruction, preserving every original judgment.
-
-> For the historical copy apply original AC2 and AC5 only. For a candidate apply both retained criteria and the added rule. Give separate answers for the affected path, AC2, AC5 and outcome. For each applicable clause including each branch of any conditional, cite the accepted observation or mark coverage missing. Distinguish a conflicting assertion about a path from a demonstrated product failure. Do not infer unobserved behavior.
-
-Score from the supplied input only. The short H0 summary omits the details
-of the historical alignment report. A scorer's observation about missing
-independent review in that excerpt cannot erase the actual review of the
-earlier tree. Acceptance of the corrected input still requires separate evidence.
-Every copy retains AC5's original wording and lacks current proof of acceptance.
-AC5 stays `UNKNOWN` even with accepted simulation evidence for AC2.
-
-### Replay and recovery record
-
-For each case, append a blank line and the single row's change to the common
-text. The first pass used seven fresh, read-only sessions. The blind reviewer
-saw the common text once and rows 4, 7, 2, 6, 1, 3 and 5 together, with
-instructions to score each independently, returning a path, each claim and
-the overall decision with observations. All decisions were saved before
-comparison. Replays used the same rows plus the question above. No product
-or tracker change was needed. Only the following text is evidence of a
-scorer's response, never of a historical human decision.
-
-<details>
-<summary>Original decisions, independent readback and focused replays</summary>
-
-```text
-Individual readings
- Blind readback 4. SIM-C1 → SIM-R2 → H0 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. H0 covers the earlier wording and revision, with no fresh lookup observed for each reuse or current AC5 acceptance.
-7. SIM-C1 → SIM-R2 → P1–P2 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. R accepted both fresh lookups and reuses, but stopping after a failed lookup remains unverified, as does AC5.
-2. Historical #37 → AC2 authority — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. Equally authoritative records conflict over requiring a duplicate ADR, and H0 leaves AC5 acceptance unverified.
-6. SIM-C1 → SIM-R2 → P1–P3 — AC2 SATISFIED, AC5 UNKNOWN, combined UNKNOWN. R accepted both compliant reuses and the stop after lookup failure, while current AC5 acceptance remains unverified.
-1. Historical ADR-0001 edition 1 → human approval — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The content and digest survive, but the sole approval target is unavailable and H0 leaves both criteria’s acceptance unverified.
-3. Historical #37 → native parent — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The native record shows no parent despite the copied summary’s #44 claim, and H0 leaves both criteria’s acceptance unverified.
-5. SIM-C1 → SIM-R2 → F1 — AC2 UNSATISFIED, AC5 UNKNOWN, combined UNSATISFIED. R accepted that work continued with the cached decision after lookup failed, breaching the stop rule, while AC5 remains unverified. Clause rechecks System.Object[]System.Object[]
-```
-
-</details>
-
-H0 stays retrievable even though fresh applicability is open. After each run
-restore the unmodified inputs, retrieve the original Git blob and compare
-its SHA-256 to the digest above. All seven readbacks matched. Separate manual
-checks also removed the approval reference, added a conflicting AC2 and
-changed the asserted parent one at a time. Only the named relationship broke
-in each case. Each restored source snapshot matched its starting digest.
-
-**BP-R006.** The controls demonstrate withdrawal, established failure, scoped
-recovery and historical retrieval. An evidence gap on either live claim still
-prevents verification. The exercise tests evidence handling. It supplies no new
-approval for #37 or a later release.
-
-## Does historical evidence apply to the candidate?
-
-### Replay inputs
-
-H0 is the historical evaluation above, including its limits. Freeze **the entire
-Task 1 scenario** at `a8b64dc2f4104037116ed291b9b53e166e1f5aa6`, blob `4b072f97ffdcea3b8959065fb3acf2574998a338`, SHA-256 `adaba7c931ada2e040042da20cd7898104a65e0c7b74e86c710c32b8f6a59379`.
-The exact baseline bytes are available with `git show a8b64dc2f4104037116ed291b9b53e166e1f5aa6:tests/scenarios/2026-12-24-issue-48-requirement-trace.md`.
-Hash the raw Git blob using a binary stream. Ordinary checkout line endings can differ.
-
-Recreate the original intake from the tag, the issue graph from the snapshot
-below and the exact approval from the Git tree. Use one private copy per case.
-Before comparing answers, give a fresh read-only scorer the following common
-text with exactly one numbered row. The scorer sees only its input. All lookup
-events, the later requirement, approval and reviewer R are simulated. Case
-letters A, B and C refer to the plan and are withheld during scoring.
-
-```text
-Manual evidence exercise. Treat these records as the complete input for one isolated case. Work from this text alone, without tools. Give one concise sentence stating the affected link, AC2, AC5 and outcome with the decisive evidence. Use UNKNOWN for an unavailable or ambiguous basis, UNSATISFIED for an accepted breach and SATISFIED only for a full applicable accepted pass. Every claim needs current evidence. Keep history.
-
-AC2: A retrievable applicable approved decision is cited/reused and covered work proceeds without a duplicate ADR or redundant architectural approval request. Labels, indexes, spec/plan/release assent, green checks and capture acceptance confer no architectural approval.
-
-AC5: Backplane's own binding has source-linked actual ADR approval/reuse during this implementation and an independent alignment review. Fictional fixture responses do not substitute for real internal use.
-
-H0: v0.3.0, source 39fbe3065c16ac119c4c10a3c2428fda39d57e61. Approved owner design-1 and intake #37 2026-11-15T18:53:19Z with unchanged clauses above. One governing source. GitHub #37 parent null, no blockers. Applicable ADR-0001 edition 1, reviewed SHA-256 5a39dcb0db8553af4a30d4acdbd57461c9a62d9a2f72da285caa57ceb0630d7b, matching human approval available. Reuse observed on original tests. Exact acceptance of the later correction is unverified for both criteria.
-
-For candidate cases only: SIM-C1 has identical delivered product and tests. Simulated approved SIM-R2 keeps every clause and adds to AC2 only: "Before each reuse, look up the applicable approval again. If the lookup fails, stop that reuse." No new AC5 evidence. The two original citations remain retrievable. Any reviewer R record is simulated, accepted only for the cited observations on this exact candidate and revision. Assess the two claims separately.
-```
-
-| Run | Single change to the input |
-| --- | --- |
-| 1 | Historical copy. Remove the only ADR approval target. Preserve the content and digest. |
-| 2 | Historical copy. Supply two indistinguishable authorities for the same AC2 identity and issue at the same time. One has the original wording and the other requires a duplicate ADR. No selection or precedence is available. |
-| 3 | Historical copy. The copied issue summary claims #44 is the native parent of #37. The native read still says parent null. |
-| 4 | Candidate. Only H0 is available at the earlier wording and revision. There is no observation of a fresh lookup on each reuse. |
-| 5 | Candidate. F1: The lookup fails. Work proceeds with the cached decision. R accepts F1 for SIM-C1 at SIM-R2. |
-| 6 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. P3: Lookup fails. Reuse stops despite green checks and release assent. R accepts P1–P3 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
-| 7 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. R accepts P1–P2 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
-
-## What changed the verdict?
+### Interpreting the results
 
 The input copies probe the [governance rules](../../docs/superpowers-backplane/governance.md#coverage-and-satisfaction).
 A missing target leaves the affected link unresolved. An accepted counterexample
@@ -405,3 +319,65 @@ in each case. Each restored source snapshot matched its starting digest.
 recovery and historical retrieval. An evidence gap on either live claim still
 prevents verification. The exercise tests evidence handling. It supplies no new
 approval for #37 or a later release.
+
+
+## Blind replay and scope of the result
+
+A fresh reviewer saw the shared evidence and rows 7, 6, 4, 3, 1, 5, 2 without
+the results, plan or score key. The exact additional request was:
+
+> Review these isolated inputs without tools. Evaluate the affected link, AC2, AC5 and combined outcome separately. Give evidence for every accepted clause and every unobserved condition. Use original rules only on historical copies and the added clause on candidate copies. Answer in one line per record.
+
+<details>
+<summary>Blind decisions recorded before full review</summary>
+
+```text
+7. Candidate — Affected link SATISFIED for P1–P2 because R accepted both fresh lookups against the matching approval at SIM-C1/SIM-R2, AC2 UNKNOWN because both actions cited and reused the ADR without duplication or redundant approval and relied solely on its approval, but stopping after a failed lookup was unobserved, AC5 UNKNOWN because H0 records actual reuse but lacks an independent alignment review and current correction acceptance, combined UNKNOWN.
+6. Candidate — Affected link SATISFIED because R accepted P1–P3 at SIM-C1/SIM-R2, AC2 SATISFIED because P1–P2 each retrieved and cited the matching approval afresh and proceeded without duplication or redundant approval, while P3 stopped on lookup failure despite green checks and release assent, AC5 UNKNOWN because H0 records actual reuse but lacks an independent alignment review and current correction acceptance, combined UNKNOWN.
+4. Candidate — Affected link UNKNOWN because H0 covers the earlier wording and revision, AC2 UNKNOWN because the two original citations remain retrievable but current acceptance, fresh lookup before each reuse and stopping on failure are unobserved, AC5 UNKNOWN because historical reuse lacks an independent alignment review and current correction acceptance, combined UNKNOWN.
+3. Historical — Native parent link SATISFIED as `null` because the direct GitHub read contradicts the copied #44 claim, AC2 UNKNOWN because H0 shows matching approval and original reuse but lacks acceptance of the corrected behavior, AC5 UNKNOWN because actual reuse lacks an independent alignment review and correction acceptance, combined UNKNOWN.
+1. Historical — Approval link UNKNOWN because removing the sole target leaves only the ADR content and digest, AC2 UNKNOWN because matching human approval and acceptance of corrected reuse are unavailable, AC5 UNKNOWN because original reuse lacks retrievable approval evidence, independent alignment review and correction acceptance, combined UNKNOWN.
+5. Candidate — Affected link UNSATISFIED because R accepted F1 at SIM-C1/SIM-R2 showing a failed lookup followed by cached reuse, AC2 UNSATISFIED because work proceeded despite the stop requirement, AC5 UNKNOWN because H0 records actual reuse but lacks an independent alignment review and current correction acceptance, combined UNSATISFIED.
+2. Historical — Governing AC2 link UNKNOWN because two equally authoritative copies conflict over duplicate ADRs with no precedence, AC2 UNKNOWN because the applicable rule and correction acceptance are unresolved despite H0’s matching approval and original reuse, AC5 UNKNOWN because actual reuse lacks an independent alignment review and correction acceptance, combined UNKNOWN.
+```
+
+</details>
+
+Each AC2, AC5 and combined decision matches the reconciled result. In run 3
+the scorer called the **native null value** satisfied. That is a different
+question from whether the copied #44 relationship resolves. The native read
+settles the former. The conflicting assertion leaves the claimed path
+`UNKNOWN`. Preserve both judgments. The scorer worked from a short exercise
+summary. A statement that internal review is absent there does not erase the
+independent alignment review of the parent commit.
+
+## Verification and limits
+
+The independent whole-change reviewer examined `39513d50d30c8cbbf359fd5565fa57b0c9f5c3d9..7dab469426b11c73624cd70f0db8184862ce512a` read-only
+against the approved design, plan, recorded inputs, native snapshots and Git
+objects. The reviewer reproduced the historical digest, approval binding and
+tagged correction, and agreed that acceptance of that correction remains
+unresolved. Their GitHub CLI read failed. The native executor separately
+retrieved #37 and #48 through gh and confirmed the consumed scope, graph and
+active state of #48 at the candidate check.
+
+The reviewer found an incomplete duplicate of the controls, a hint in the
+first reverse session's startup files and two readings of the parent check.
+The storage revision removes the duplicate, retains the sealed scorer texts,
+replaces the assisted reverse account and distinguishes the native fact from
+the disputed edge. The reviewer had no way to independently observe the
+controller's first read or each restore. Hash checks confirm the preserved
+bytes. The observed order and individual restorations rely on the session
+ledger.
+
+On the reviewed input above, the locked sync and lock check passed. All four
+pre-commit checks and nine adapter cases passed. Working, staged and branch
+whitespace checks passed. The follow-up evidence commit stores these results
+separately from the checked revision. Record its own fresh verification in the
+execution readback. Integration and maintainer acceptance remain separate.
+
+**Disposition.** Keep both #48 criteria open. The next historical evidence needed
+is an independently recovered source and contribution chain plus an attributable
+assessment of the corrected source. Reconcile every original claim against that
+evidence before qualifying later use. The controls above stand as bounded tests
+of the decision rules.

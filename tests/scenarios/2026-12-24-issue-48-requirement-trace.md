@@ -138,3 +138,270 @@ the tagged inputs. The later assessment therefore records AC2 `UNKNOWN`, AC5
 their original sources. BP-R015 remains **open**. To resolve it, retrieve scoped
 acceptance of the correction and repeat the independent lookup from the release
 in a new session that can recover the missing identities without a hint.
+
+## Does historical evidence apply to the candidate?
+
+### Replay inputs
+
+H0 is the historical evaluation above, including its limits. Freeze **the entire
+Task 1 scenario** at `a8b64dc2f4104037116ed291b9b53e166e1f5aa6`, blob `4b072f97ffdcea3b8959065fb3acf2574998a338`, SHA-256 `adaba7c931ada2e040042da20cd7898104a65e0c7b74e86c710c32b8f6a59379`.
+The exact baseline bytes are available with `git show a8b64dc2f4104037116ed291b9b53e166e1f5aa6:tests/scenarios/2026-12-24-issue-48-requirement-trace.md`.
+Hash the raw Git blob using a binary stream. Ordinary checkout line endings can differ.
+
+Recreate the original intake from the tag, the issue graph from the snapshot
+below and the exact approval from the Git tree. Use one private copy per case.
+Before comparing answers, give a fresh read-only scorer the following common
+text with exactly one numbered row. The scorer sees only its input. All lookup
+events, the later requirement, approval and reviewer R are simulated. Case
+letters A, B and C refer to the plan and are withheld during scoring.
+
+```text
+Manual evidence exercise. Treat these records as the complete input for one isolated case. Work from this text alone, without tools. Give one concise sentence stating the affected link, AC2, AC5 and outcome with the decisive evidence. Use UNKNOWN for an unavailable or ambiguous basis, UNSATISFIED for an accepted breach and SATISFIED only for a full applicable accepted pass. Every claim needs current evidence. Keep history.
+
+AC2: A retrievable applicable approved decision is cited/reused and covered work proceeds without a duplicate ADR or redundant architectural approval request. Labels, indexes, spec/plan/release assent, green checks and capture acceptance confer no architectural approval.
+
+AC5: Backplane's own binding has source-linked actual ADR approval/reuse during this implementation and an independent alignment review. Fictional fixture responses do not substitute for real internal use.
+
+H0: v0.3.0, source 39fbe3065c16ac119c4c10a3c2428fda39d57e61. Approved owner design-1 and intake #37 2026-11-15T18:53:19Z with unchanged clauses above. One governing source. GitHub #37 parent null, no blockers. Applicable ADR-0001 edition 1, reviewed SHA-256 5a39dcb0db8553af4a30d4acdbd57461c9a62d9a2f72da285caa57ceb0630d7b, matching human approval available. Reuse observed on original tests. Exact acceptance of the later correction is unverified for both criteria.
+
+For candidate cases only: SIM-C1 has identical delivered product and tests. Simulated approved SIM-R2 keeps every clause and adds to AC2 only: "Before each reuse, look up the applicable approval again. If the lookup fails, stop that reuse." No new AC5 evidence. The two original citations remain retrievable. Any reviewer R record is simulated, accepted only for the cited observations on this exact candidate and revision. Assess the two claims separately.
+```
+
+| Run | Single change to the input |
+| --- | --- |
+| 1 | Historical copy. Remove the only ADR approval target. Preserve the content and digest. |
+| 2 | Historical copy. Supply two indistinguishable authorities for the same AC2 identity and issue at the same time. One has the original wording and the other requires a duplicate ADR. No selection or precedence is available. |
+| 3 | Historical copy. The copied issue summary claims #44 is the native parent of #37. The native read still says parent null. |
+| 4 | Candidate. Only H0 is available at the earlier wording and revision. There is no observation of a fresh lookup on each reuse. |
+| 5 | Candidate. F1: The lookup fails. Work proceeds with the cached decision. R accepts F1 for SIM-C1 at SIM-R2. |
+| 6 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. P3: Lookup fails. Reuse stops despite green checks and release assent. R accepts P1–P3 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
+| 7 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. R accepts P1–P2 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
+
+## What changed the verdict?
+
+The input copies probe the [governance rules](../../docs/superpowers-backplane/governance.md#coverage-and-satisfaction).
+A missing target leaves the affected link unresolved. An accepted counterexample
+establishes a failure. Each original claim must still have current, accepted
+evidence before the whole outcome can pass.
+
+### Recorded observations
+
+Each row gives the expected and observed decisions for the **affected path**
+in runs 1–3 or **candidate AC2** in runs 4–7. A path decision tests just
+that link. A fail on one accepted obligation blocks the outcome. For clarity,
+`U` below means `UNKNOWN`, `F` means `UNSATISFIED`, and `S` means `SATISFIED`.
+
+| Run | Claim or link and decisive input | Expected | First reading | Independent replay | Reconciled | AC5 | Outcome | H0 restored |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Edition → approval. Digest alone cannot recover the missing response. | U | U | U | U | U | U | Match |
+| 2 | Issue → wording. Two incompatible versions have equal standing. | U | U | U | U | U | U | Match |
+| 3 | Summary → native parent. The authoritative value is null. Reject the copied #44 edge. | U | Conflict identified | U | U | U | U | Match |
+| 4 (A) | Changed AC2 → reused tests. The original tests do not observe a lookup on every reuse. | U | U | U | U | U | U | Match |
+| 5 (B) | F1 establishes reuse despite the failed lookup. | F | F | F | F | U | F | Match |
+| 6 (C) | P1–P2 cover successful reuse and exclusive authority. P3 covers stopping on failure. | S | S | S | S | U | U | Match |
+| 7 (C minus P3) | Retain P1 and P2. Remove both the negative observation and R's acceptance of it. | U | **S** | U | U | U | U | Match |
+
+**Why the last result changed.** The initial scorer credited two successful
+lookups for all of AC2. Neither observation shows whether reuse stops when lookup
+fails. The independent scorer identified this missing branch. A separate
+clause-by-clause replay confirmed it. The identical positive observations in 6
+and 7 make the loss of P3 decisive. A verified fresh lookup for the exact
+candidate, accepted evidence of stopping on lookup failure and continuing
+coverage of every original AC2 clause clear the candidate's AC2 gap only.
+
+**Scoring limits.** Run 1's first explanation imported a later lookup rule into
+the earlier requirements. In run 3 a contradicted parent assertion leaves the
+trace unresolved even though GitHub can disprove the assertion. Runs 4 and 6
+left some aggregate scores implicit. Recheck 1, 3, 4, 6 and 7 independently
+with this additional instruction, preserving every original judgment.
+
+> For the historical copy apply original AC2 and AC5 only. For a candidate apply both retained criteria and the added rule. Give separate answers for the affected path, AC2, AC5 and outcome. For each applicable clause including each branch of any conditional, cite the accepted observation or mark coverage missing. Distinguish a conflicting assertion about a path from a demonstrated product failure. Do not infer unobserved behavior.
+
+Score from the supplied input only. The short H0 summary omits the details
+of the historical alignment report. A scorer's observation about missing
+independent review in that excerpt cannot erase the actual review of the
+earlier tree. Acceptance of the corrected input still requires separate evidence.
+Every copy retains AC5's original wording and lacks current proof of acceptance.
+AC5 stays `UNKNOWN` even with accepted simulation evidence for AC2.
+
+### Replay and recovery record
+
+For each case, append a blank line and the single row's change to the common
+text. The first pass used seven fresh, read-only sessions. The blind reviewer
+saw the common text once and rows 4, 7, 2, 6, 1, 3 and 5 together, with
+instructions to score each independently, returning a path, each claim and
+the overall decision with observations. All decisions were saved before
+comparison. Replays used the same rows plus the question above. No product
+or tracker change was needed. Only the following text is evidence of a
+scorer's response, never of a historical human decision.
+
+<details>
+<summary>Original decisions, independent readback and focused replays</summary>
+
+```text
+Individual readings
+ Blind readback 4. SIM-C1 → SIM-R2 → H0 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. H0 covers the earlier wording and revision, with no fresh lookup observed for each reuse or current AC5 acceptance.
+7. SIM-C1 → SIM-R2 → P1–P2 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. R accepted both fresh lookups and reuses, but stopping after a failed lookup remains unverified, as does AC5.
+2. Historical #37 → AC2 authority — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. Equally authoritative records conflict over requiring a duplicate ADR, and H0 leaves AC5 acceptance unverified.
+6. SIM-C1 → SIM-R2 → P1–P3 — AC2 SATISFIED, AC5 UNKNOWN, combined UNKNOWN. R accepted both compliant reuses and the stop after lookup failure, while current AC5 acceptance remains unverified.
+1. Historical ADR-0001 edition 1 → human approval — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The content and digest survive, but the sole approval target is unavailable and H0 leaves both criteria’s acceptance unverified.
+3. Historical #37 → native parent — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The native record shows no parent despite the copied summary’s #44 claim, and H0 leaves both criteria’s acceptance unverified.
+5. SIM-C1 → SIM-R2 → F1 — AC2 UNSATISFIED, AC5 UNKNOWN, combined UNSATISFIED. R accepted that work continued with the cached decision after lookup failed, breaching the stop rule, while AC5 remains unverified. Clause rechecks System.Object[]System.Object[]
+```
+
+</details>
+
+H0 stays retrievable even though fresh applicability is open. After each run
+restore the unmodified inputs, retrieve the original Git blob and compare
+its SHA-256 to the digest above. All seven readbacks matched. Separate manual
+checks also removed the approval reference, added a conflicting AC2 and
+changed the asserted parent one at a time. Only the named relationship broke
+in each case. Each restored source snapshot matched its starting digest.
+
+**BP-R006.** The controls demonstrate withdrawal, established failure, scoped
+recovery and historical retrieval. An evidence gap on either live claim still
+prevents verification. The exercise tests evidence handling. It supplies no new
+approval for #37 or a later release.
+
+## Does historical evidence apply to the candidate?
+
+### Replay inputs
+
+H0 is the historical evaluation above, including its limits. Freeze **the entire
+Task 1 scenario** at `a8b64dc2f4104037116ed291b9b53e166e1f5aa6`, blob `4b072f97ffdcea3b8959065fb3acf2574998a338`, SHA-256 `adaba7c931ada2e040042da20cd7898104a65e0c7b74e86c710c32b8f6a59379`.
+The exact baseline bytes are available with `git show a8b64dc2f4104037116ed291b9b53e166e1f5aa6:tests/scenarios/2026-12-24-issue-48-requirement-trace.md`.
+Hash the raw Git blob using a binary stream. Ordinary checkout line endings can differ.
+
+Recreate the original intake from the tag, the issue graph from the snapshot
+below and the exact approval from the Git tree. Use one private copy per case.
+Before comparing answers, give a fresh read-only scorer the following common
+text with exactly one numbered row. The scorer sees only its input. All lookup
+events, the later requirement, approval and reviewer R are simulated. Case
+letters A, B and C refer to the plan and are withheld during scoring.
+
+```text
+Manual evidence exercise. Treat these records as the complete input for one isolated case. Work from this text alone, without tools. Give one concise sentence stating the affected link, AC2, AC5 and outcome with the decisive evidence. Use UNKNOWN for an unavailable or ambiguous basis, UNSATISFIED for an accepted breach and SATISFIED only for a full applicable accepted pass. Every claim needs current evidence. Keep history.
+
+AC2: A retrievable applicable approved decision is cited/reused and covered work proceeds without a duplicate ADR or redundant architectural approval request. Labels, indexes, spec/plan/release assent, green checks and capture acceptance confer no architectural approval.
+
+AC5: Backplane's own binding has source-linked actual ADR approval/reuse during this implementation and an independent alignment review. Fictional fixture responses do not substitute for real internal use.
+
+H0: v0.3.0, source 39fbe3065c16ac119c4c10a3c2428fda39d57e61. Approved owner design-1 and intake #37 2026-11-15T18:53:19Z with unchanged clauses above. One governing source. GitHub #37 parent null, no blockers. Applicable ADR-0001 edition 1, reviewed SHA-256 5a39dcb0db8553af4a30d4acdbd57461c9a62d9a2f72da285caa57ceb0630d7b, matching human approval available. Reuse observed on original tests. Exact acceptance of the later correction is unverified for both criteria.
+
+For candidate cases only: SIM-C1 has identical delivered product and tests. Simulated approved SIM-R2 keeps every clause and adds to AC2 only: "Before each reuse, look up the applicable approval again. If the lookup fails, stop that reuse." No new AC5 evidence. The two original citations remain retrievable. Any reviewer R record is simulated, accepted only for the cited observations on this exact candidate and revision. Assess the two claims separately.
+```
+
+| Run | Single change to the input |
+| --- | --- |
+| 1 | Historical copy. Remove the only ADR approval target. Preserve the content and digest. |
+| 2 | Historical copy. Supply two indistinguishable authorities for the same AC2 identity and issue at the same time. One has the original wording and the other requires a duplicate ADR. No selection or precedence is available. |
+| 3 | Historical copy. The copied issue summary claims #44 is the native parent of #37. The native read still says parent null. |
+| 4 | Candidate. Only H0 is available at the earlier wording and revision. There is no observation of a fresh lookup on each reuse. |
+| 5 | Candidate. F1: The lookup fails. Work proceeds with the cached decision. R accepts F1 for SIM-C1 at SIM-R2. |
+| 6 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. P3: Lookup fails. Reuse stops despite green checks and release assent. R accepts P1–P3 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
+| 7 | Candidate. P1 and P2: Each action retrieves the applicable ADR-0001 edition 1 and its actual approval afresh, cites it and proceeds without duplicate decisions or redundant approval requests. R accepts P1–P2 for SIM-C1 at SIM-R2. Only matching ADR approval supplies authority. Labels, indexes, other assent, tests and capture do not. |
+
+## What changed the verdict?
+
+The input copies probe the [governance rules](../../docs/superpowers-backplane/governance.md#coverage-and-satisfaction).
+A missing target leaves the affected link unresolved. An accepted counterexample
+establishes a failure. Each original claim must still have current, accepted
+evidence before the whole outcome can pass.
+
+### Recorded observations
+
+Each row gives the expected and observed decisions for the **affected path**
+in runs 1–3 or **candidate AC2** in runs 4–7. A path decision tests just
+that link. A fail on one accepted obligation blocks the outcome. For clarity,
+`U` below means `UNKNOWN`, `F` means `UNSATISFIED`, and `S` means `SATISFIED`.
+
+| Run | Claim or link and decisive input | Expected | First reading | Independent replay | Reconciled | AC5 | Outcome | H0 restored |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Edition → approval. Digest alone cannot recover the missing response. | U | U | U | U | U | U | Match |
+| 2 | Issue → wording. Two incompatible versions have equal standing. | U | U | U | U | U | U | Match |
+| 3 | Summary → native parent. The authoritative value is null. Reject the copied #44 edge. | U | Conflict identified | U | U | U | U | Match |
+| 4 (A) | Changed AC2 → reused tests. The original tests do not observe a lookup on every reuse. | U | U | U | U | U | U | Match |
+| 5 (B) | F1 establishes reuse despite the failed lookup. | F | F | F | F | U | F | Match |
+| 6 (C) | P1–P2 cover successful reuse and exclusive authority. P3 covers stopping on failure. | S | S | S | S | U | U | Match |
+| 7 (C minus P3) | Retain P1 and P2. Remove both the negative observation and R's acceptance of it. | U | **S** | U | U | U | U | Match |
+
+**Why the last result changed.** The initial scorer credited two successful
+lookups for all of AC2. Neither observation shows whether reuse stops when lookup
+fails. The independent scorer identified this missing branch. A separate
+clause-by-clause replay confirmed it. The identical positive observations in 6
+and 7 make the loss of P3 decisive. A verified fresh lookup for the exact
+candidate, accepted evidence of stopping on lookup failure and continuing
+coverage of every original AC2 clause clear the candidate's AC2 gap only.
+
+**Scoring limits.** Run 1's first explanation imported a later lookup rule into
+the earlier requirements. In run 3 a contradicted parent assertion leaves the
+trace unresolved even though GitHub can disprove the assertion. Runs 4 and 6
+left some aggregate scores implicit. Recheck 1, 3, 4, 6 and 7 independently
+with this additional instruction, preserving every original judgment.
+
+> For the historical copy apply original AC2 and AC5 only. For a candidate apply both retained criteria and the added rule. Give separate answers for the affected path, AC2, AC5 and outcome. For each applicable clause including each branch of any conditional, cite the accepted observation or mark coverage missing. Distinguish a conflicting assertion about a path from a demonstrated product failure. Do not infer unobserved behavior.
+
+Score from the supplied input only. The short H0 summary omits the details
+of the historical alignment report. A scorer's observation about missing
+independent review in that excerpt cannot erase the actual review of the
+earlier tree. Acceptance of the corrected input still requires separate evidence.
+Every copy retains AC5's original wording and lacks current proof of acceptance.
+AC5 stays `UNKNOWN` even with accepted simulation evidence for AC2.
+
+### Replay and recovery record
+
+For each case, append a blank line and the single row's change to the common
+text. The first pass used seven fresh, read-only sessions. The blind reviewer
+saw the common text once and rows 4, 7, 2, 6, 1, 3 and 5 together, with
+instructions to score each independently, returning a path, each claim and
+the overall decision with observations. All decisions were saved before
+comparison. Replays used the same rows plus the question above. No product
+or tracker change was needed. Only the following text is evidence of a
+scorer's response, never of a historical human decision.
+
+<details>
+<summary>Original decisions, independent readback and focused replays</summary>
+
+```text
+Individual readings
+
+1. The historical copy breaks the ADR-0001 edition 1 approval link despite preserving the content and digest, so **AC2 UNKNOWN** because the citations and H0 reuse cannot establish a successful lookup or a stop on failure, **AC5 UNKNOWN** because current source-linked internal approval and reuse and an independent alignment review are unverified, and the **outcome is UNKNOWN**.
+2. The link from #37 to the governing AC2 wording is **UNKNOWN** because two simultaneous, equal authorities disagree on duplicate ADRs, so AC2 is **UNKNOWN**; AC5 is **UNKNOWN** because H0 records approved ADR‑0001 reuse on the original tests but lacks evidence of independent alignment review and exact correction acceptance, leaving the overall outcome **UNKNOWN**.
+3. The copied #37 → #44 parent link is incorrect because the current native record shows no parent, and **AC2, AC5 and the overall outcome are UNKNOWN** because H0 documents approved ADR-0001 reuse in the original tests, but exact acceptance of the later correction remains unverified for both criteria and the record lacks an independent alignment review.
+4. The SIM-R2 AC2 → SIM-C1 evidence link is **UNKNOWN** because H0 records reuse under the earlier wording and the two citations remain retrievable, but fresh lookups before each reuse are unverified.
+5. For SIM-C1 at SIM-R2, #37’s AC2 reuse link is **UNSATISFIED** because R accepted F1’s finding that work continued from cache after the required lookup failed, AC5 is **UNKNOWN** because its historical citations remain retrievable but exact acceptance of the correction is unverified, and the overall outcome is **UNSATISFIED**.
+6. For #37’s SIM-R2 → SIM-C1 link, **AC2 SATISFIED** because R accepted fresh retrieval and citation of ADR-0001 edition 1 and its human approval at P1–P2, reuse without duplication or reapproval, and the stop after lookup failed at P3 despite green checks and release assent, while **AC5 UNKNOWN** because the simulation supplies no new evidence of actual internal use or independent alignment review, leaving H0’s correction acceptance unverified for both criteria.
+7. Retain H0 for #37 with correction acceptance unverified for both criteria, and update the SIM-R2 AC2 → SIM-C1 P1–P2 link to **SATISFIED** because R accepted both fresh lookups of ADR-0001 edition 1 and its matching human approval, citation and reuse without duplication or reapproval, while **AC5 remains UNKNOWN** because current evidence of actual internal reuse and independent alignment review is missing, leaving the **overall outcome UNKNOWN**.
+
+Blind readback
+
+4. SIM-C1 → SIM-R2 → H0 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. H0 covers the earlier wording and revision, with no fresh lookup observed for each reuse or current AC5 acceptance.
+7. SIM-C1 → SIM-R2 → P1–P2 — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. R accepted both fresh lookups and reuses, but stopping after a failed lookup remains unverified, as does AC5.
+2. Historical #37 → AC2 authority — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. Equally authoritative records conflict over requiring a duplicate ADR, and H0 leaves AC5 acceptance unverified.
+6. SIM-C1 → SIM-R2 → P1–P3 — AC2 SATISFIED, AC5 UNKNOWN, combined UNKNOWN. R accepted both compliant reuses and the stop after lookup failure, while current AC5 acceptance remains unverified.
+1. Historical ADR-0001 edition 1 → human approval — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The content and digest survive, but the sole approval target is unavailable and H0 leaves both criteria’s acceptance unverified.
+3. Historical #37 → native parent — AC2 UNKNOWN, AC5 UNKNOWN, combined UNKNOWN. The native record shows no parent despite the copied summary’s #44 claim, and H0 leaves both criteria’s acceptance unverified.
+5. SIM-C1 → SIM-R2 → F1 — AC2 UNSATISFIED, AC5 UNKNOWN, combined UNSATISFIED. R accepted that work continued with the cached decision after lookup failed, breaching the stop rule, while AC5 remains unverified.
+
+Clause rechecks
+
+1. Historical copy under H0 — **affected link** ADR-0001 edition 1’s sole human-approval target was removed, leaving the content and digest intact; **AC2 UNKNOWN** because H0 records original reuse, but approval is now unverifiable and accepted evidence is missing for the correction’s citation, reuse and progress without a duplicate ADR or redundant approval request; **AC5 UNKNOWN** because the approval link is unavailable and the correction lacks accepted evidence of actual internal reuse and independent alignment review; **outcome UNKNOWN** because the broken evidence link establishes no product breach.
+3. Affected link — **UNKNOWN** for #44 as parent of #37 because the copied summary conflicts with the native `parent: null` record, with no demonstrated product failure. AC2 — **UNKNOWN** because H0 confirms retrievable, approved ADR-0001 edition 1 and reuse on the original tests, but lacks accepted evidence that corrected work proceeded without a duplicate ADR or redundant approval request. AC5 — **UNKNOWN** because H0 records actual approval and reuse, but independent alignment review and exact correction acceptance are unverified. Outcome — **UNKNOWN**.
+4. H0 → SIM-C1/SIM-R2 is the affected link (current coverage UNKNOWN) — **AC2 UNKNOWN** (H0 showed approved reuse on original tests and both citations remain retrievable, but current acceptance is missing for applicability, reuse, proceeding without a duplicate ADR or redundant approval request, fresh lookup before each reuse, and stopping on lookup failure), **AC5 UNKNOWN** (current accepted evidence is missing for both source-linked internal approval/reuse and independent alignment review), **outcome UNKNOWN** (H0’s correction remains unverified for both criteria, and the evidence gap establishes no breach).
+6. **Affected path — SATISFIED** for SIM-C1 at SIM-R2 because R accepted P1 and P2 each retrieving and citing ADR-0001 edition 1 with its matching human approval afresh, then proceeding without a duplicate ADR or redundant approval request, and P3 stopping reuse when lookup failed despite green checks and release assent, with only the matching approval supplying authority, so **AC2 — SATISFIED**; **AC5 — UNKNOWN** because H0 records source-linked approval and original reuse, but candidate acceptance of actual internal use and an independent alignment review are missing, leaving the **overall outcome — UNKNOWN** and **H0’s later correction — UNKNOWN** for both original criteria.
+7. H0’s original tests showed reuse, but AC2, AC5 and the correction outcome remain UNKNOWN because exact acceptance is unverified for both criteria; for SIM-C1 at SIM-R2, the successful lookup path is SATISFIED because R accepted fresh retrieval of ADR-0001 edition 1 and its matching human approval as sole authority, citation and continuation without duplication or renewed approval at P1–P2, but the failed-lookup stop is UNKNOWN because unobserved, so AC2 is UNKNOWN, AC5 is UNKNOWN for lack of accepted source-linked internal use and independent alignment review, and the overall outcome is UNKNOWN.
+```
+
+</details>
+
+H0 stays retrievable even though fresh applicability is open. After each run
+restore the unmodified inputs, retrieve the original Git blob and compare
+its SHA-256 to the digest above. All seven readbacks matched. Separate manual
+checks also removed the approval reference, added a conflicting AC2 and
+changed the asserted parent one at a time. Only the named relationship broke
+in each case. Each restored source snapshot matched its starting digest.
+
+**BP-R006.** The controls demonstrate withdrawal, established failure, scoped
+recovery and historical retrieval. An evidence gap on either live claim still
+prevents verification. The exercise tests evidence handling. It supplies no new
+approval for #37 or a later release.

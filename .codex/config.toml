@@ -8,3 +8,6 @@ enabled = true
 # The .agents/skills link selects the independent Superpowers checkout.
 [plugins."superpowers@superpowers-dev"]
 enabled = false
+
+[plugins."superpowers@skills-first-starter"]
+enabled = false

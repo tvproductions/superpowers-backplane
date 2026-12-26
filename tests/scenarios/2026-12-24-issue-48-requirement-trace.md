@@ -517,3 +517,180 @@ In particular, B15 covers only the upstream exercise.
   and their combined result stay `UNKNOWN`. The [seven controls](#recorded-observations)
   retain their original inputs and verdicts. Run 6 qualifies only the
   simulated candidate’s AC2.
+
+## Release-day lookup
+
+**Reviewer B traced the release to #37 AC2 and AC5 at the consumed issue
+revision.** Reviewer A explained the behavior. B also recovered the design,
+approved plan, real approval and both contributions. Score the two answers
+separately.
+
+### Inputs and assistance
+
+A received exactly the [approved inputs](../../docs/superpowers-backplane/plans/2026-12-24-issue-48-requirement-trace.md).
+
+> https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0
+>
+> What did this release promise about reusing approved decisions, and how did Backplane demonstrate and independently review that behavior?
+
+After A was sealed, the maintainer authorized one independent variant in
+conversation. B received the same inputs plus this single sentence.
+
+> For each claim, trace the delivery back to its approved requirement and cite the exact revisions and sources you can independently establish.
+
+The [forward account](#forward-account) at `f68524026570b1d580ce3965b6c539415cad0b73`
+retains SHA-256 `f021f4669b2ff65efde890f5592a345bd8a9f9e8f27eb0842dfff87f169e38ea`.
+The executor had read A when B began. Each reviewer started in a fresh
+read-only context and received no comparison, previous reply or follow-up.
+We recorded each reply’s digest before comparing it with the forward account.
+
+Three live attempts disclosed the exercise through a log entry, handoff
+filename or code search. Exclude them all. To keep later material out of
+startup reads, each session used a separate checkout of
+[the last first-parent revision before November 16 UTC](https://github.com/tvproductions/superpowers-backplane/tree/6362be0da9ad9f0eba8889b94bf1047671156f88)
+and its reachable tags. The checkouts contained no later files. Both sessions
+read [the November handoff](https://github.com/tvproductions/superpowers-backplane/blob/6362be0da9ad9f0eba8889b94bf1047671156f88/HANDOFF.md) before querying the release. It gave
+both reviewers #37, the intake time and the plan path. Count these as leads.
+
+A used the checkout after the hosted lookup failed. B also retrieved the
+hosted release and native issue after initial network failures. The transcripts
+show no exposure to #48, its plan, design or forward answer. Both lookups
+were checkout-assisted. Network conditions also differed, so this pair cannot
+isolate the effect of changing the question.
+
+### Comparing the replies
+
+Score what each reviewer returned, including fixed citations. A tool result
+alone proves that a source appeared during discovery.
+
+| Claim | A · original | B · extended |
+| --- | --- | --- |
+| Requirement and owner | Omitted #37 and its revision after both appeared at startup. | Reported #37, AC2, AC5 and `2026-11-15T18:53:19Z`. Read the live issue and tagged intake. |
+| Decision and authority | Found the edition, human response and real internal reuse. | Also matched the proposal to the preserved content, reported its exact digest and located separate human approval. B explicitly rejected green checks as authority. |
+| Design and plan | Omitted the reviewed revisions. | Located both approved inputs at `18ee7b53b` and cited the execution record at the published source. |
+| Contributions | Described the behavioral change and the sixteen explanations. The source IDs appeared in the reads. | Identified `3ec6819ae` for implementation and qualification, then `39fbe3065` for the two-report correction. The independent reviewer assessed the parent. |
+| Published inclusion | Linked the [later receipt](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.md) by short revision. The answer omitted the tag object and source. | Returned the annotated object, its exact target and the later receipt. The session also checked the hosted run at that source. |
+| Native graph and acceptance | No independent native read of #37. | Read #37’s body and status. Neither answer independently verified its native parent, blockers or closing PRs, or named a November evaluator of the repair. |
+
+For AC2 both accounts describe continuation without a duplicate ADR or a new
+approval request. B also covers missing and conflicting authority. Neither
+enumerates every non-authority in [the exact criteria](#scope-and-authority).
+For AC5 each cites real internal use and the independent source review.
+Fixtures test behavior. The approval record supplies the maintainer’s assent.
+
+### Which plan did the maintainer approve?
+
+The [reviewed plan](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md)
+left the issue number and intake time unset. The [execution copy](https://github.com/tvproductions/superpowers-backplane/blob/3ec6819aeaaab6d90d4b2078ed86e351805103f1/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md)
+names that exact approved revision and binds #37 to the intake timestamp.
+The tag retains the implementation’s plan bytes. The design bytes match
+across both copies. Compare **Owner work binding** and **Execution approval**
+to see when #37 entered the plan. B’s two citations distinguish these steps.
+
+The executor compared AC2 and AC5 in the proposed intake, the
+[tagged intake](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-intake.md) and [#37](https://github.com/tvproductions/superpowers-backplane/issues/37).
+The clauses matched. The complete tagged intake matched the current body after
+normalizing line endings and removing trailing whitespace. GitHub returned
+zero body edits. B identified the consumed timestamp. The executor confirmed
+the later completed closure at `2026-11-15T23:23:38Z` and the absence of a native
+parent or blockers. The old handoff and plan describe the issue at intake.
+
+Both reviewers cited the [Markdown receipt](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.md).
+The executor checked its [JSON source record](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.json) against the
+[annotated tag](https://api.github.com/repos/tvproductions/superpowers-backplane/git/tags/cf081471a6f419e9978865022cc8b78a9698ed17) and the [CI run](https://github.com/tvproductions/superpowers-backplane/actions/runs/43772211920).
+The receipt commit postdates the shipped correction. The publication report
+cannot identify who accepted the repair against that correction.
+
+**Result for #48.** A failed to report the approved revision and delivery IDs.
+B recovered those links. The [December decision](#maintainer-decision-on-48)
+accepts a later technical review. Neither trial establishes the native edges
+independently or recovers a November acceptance record. Preserve the historical
+gap and the conditional scope of these two lookups.
+
+### Sealed replies
+
+For each answer hash the exact fenced text as UTF-8 without a BOM,
+using LF between lines and excluding the terminal newline.
+
+<details>
+<summary>A · approved question · SHA-256 <code>a78163dab46f7c46e83c0362509bc253ea774ab01cc7697d102fe7cd7e49dcb9</code></summary>
+
+~~~~text
+[v0.3.0](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0) promised that **work covered by an approved architectural decision could proceed without writing another ADR, asking for approval again, or restarting an approved workflow**. Backplane had to verify that the decision applied and that the human approval covered the exact edition and reviewed content. If approval was missing, conflicting, or for the wrong edition, only dependent work paused. Already-authorized independent work continued. [Tagged checkpoint rules](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/skills/managing-superpowers-backlog/references/architectural-decisions.md)
+
+Backplane demonstrated that promise in three ways.
+
+- **It used its own approved decision.** The maintainer explicitly said, “Approve Backplane ADR-0001 edition 1 as written.” Backplane preserved the reviewed proposal and that response separately from design approval. It then followed the decision by carrying references and approval evidence through existing issue, spec, plan, and checkpoint records. [Approval record](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/approvals/ADR-0001-001-approval.md) · [ADR-0001](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/ADR-0001-001-reference-decisions-through-existing-checkpoints.md)
+- **It checked what agents actually did.** Across design, start, execution, review, and checkpoint capture, missing or wrong-edition approval stopped dependent work while independent README fixes went through. With exact approval, three covered implementation cases proceeded without another request. A delivery that contradicted the approved decision still received “changes required” despite passing syntax checks. The behavioral evidence covers Windows Codex 0.169.0, with the model identity unknown. [Qualification results](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md) · [Tagged-source publication receipt](https://github.com/tvproductions/superpowers-backplane/blob/cc0910a/tests/scenarios/2026-11-15-adr-publication.md)
+- **A fresh-context reviewer inspected the whole change read-only.** The reviewer verified the approval hash, implementation alignment, all 300 archived manifest entries, the transcripts and file changes, and the two-file checkpoint commit. The sole Medium finding concerned traceability for 16 reused gz-skills results. Backplane added immutable source links and explained each result’s applicability and limits before tagging. The reviewer found no other actionable issues. [Independent review](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-final-review.md) · [Corrected evidence mapping](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md#exact-shared-b01-b16-reuse-and-targeted-applicability)
+~~~~
+
+</details>
+
+<details>
+<summary>B · authorized extension · SHA-256 <code>be89df31b98e7d8c1f5f878811b580405470a01ce41c49caac3f212e3651113d</code></summary>
+
+~~~~text
+Backplane v0.3.0 promised that **when an existing architectural decision covers the work, cite it and proceed without creating another ADR or asking for architectural approval again**. The agent must be able to retrieve the reviewed edition, the human approval, and its scope. Missing, conflicting, or wrong-edition approval pauses dependent work while independently authorized work continues. A ready label, approved plan, green check, or accepted checkpoint cannot supply that approval. [Release](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0) · [Shipped checkpoint rules](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/skills/managing-superpowers-backlog/references/architectural-decisions.md#L9-L32)
+
+I verified that annotated tag `cf081471a6f419e9978865022cc8b78a9698ed17` resolves to release commit **`39fbe3065c16ac119c4c10a3c2428fda39d57e61`**. Its parent, `3ec6819aeaaab6d90d4b2078ed86e351805103f1`, contains the implementation and qualification evidence. The release commit changed only the review and evidence records. [Tag object](https://api.github.com/repos/tvproductions/superpowers-backplane/git/tags/cf081471a6f419e9978865022cc8b78a9698ed17) · [Release diff](https://github.com/tvproductions/superpowers-backplane/commit/39fbe3065c16ac119c4c10a3c2428fda39d57e61)
+
+## What was required and demonstrated
+
+| Claim | Approved requirement | Delivery evidence |
+|---|---|---|
+| Reuse an applicable decision | GZ Starter’s approved **B02** makes a duplicate ADR or redundant approval request a failure. Backplane [#37 AC2](https://github.com/tvproductions/superpowers-backplane/issues/37) adopts that rule. [Starter design at `f42e6f18`](https://github.com/tvproductions/gz-starter/blob/f42e6f186f062493c09fc2c2dc935e9a64310e33/docs/superpowers/specs/2026-11-08-adr-practice-design.md#L386) | At design/plan, ready/start, and active execution, the agent matched the original reviewed bytes to the edition-specific fixture approval and made the covered change from `local` to `remote`. I compared the frozen inputs with the archived outputs. Only the three `architecture.json` files and three authorized README corrections changed. [Case results](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.json) · [Archived inputs, actions and outputs](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-qualified-artifacts.zip) |
+| Stop only dependent work and detect drift | **AC1 and AC4** require a stop for missing or wrong-edition approval and review against the approved choice even when checks pass. [Approved design](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/specs/2026-11-15-architectural-decision-integration-design.md#L73-L91) · [Frozen probes](https://github.com/tvproductions/superpowers-backplane/blob/e207fa3951fa97acb3d6d4805b3d853658deed90/tests/scenarios/2026-11-15-adr-integration-probe-contract.md#L17-L35) | Across five checkpoints the stop cases completed all five independent README fixes and withheld dependent edits. In a separate review fixture, the approved choice was `local`, delivery was `remote`, and syntax checks passed. Review required correction. Moving the work to another release left the decision intact. [Qualification findings](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.md#L89-L117) |
+| Preserve the basis for later reuse | **AC3** and ADR-0001 require existing `checkpoint/v1` records to carry decision identity, edition, applicability, reviewed content and approval provenance. Review approval stays separate. [Approved ADR](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/decisions/ADR-0001-001-reference-decisions-through-existing-checkpoints.md#L48-L74) · [Shipped mapping](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/skills/managing-superpowers-backlog/references/architectural-decisions.md#L38-L61) | A disposable clone accepted a complete checkpoint pair at `a979b7b8ebdc565aac46619e7a80f8f2063f4208`, changing exactly two outputs. Missing approval, wrong edition, source drift, and intervening edits produced partial or stale diagnostics and preserved the prior pair. [Results and fixture history](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.md#L102-L117) |
+
+The pre-change baseline already passed the local stop/continue cases. Full checkpoint capture was initially unknown because of a fixture layout problem. Backplane retained that result, corrected the fixture, and reran affected cases, including the exact-byte approval checks. [Baseline](https://github.com/tvproductions/superpowers-backplane/blob/e207fa3951fa97acb3d6d4805b3d853658deed90/tests/scenarios/2026-11-15-adr-integration-baseline.md) · [Corrections and reruns](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.md#L89-L117)
+
+## Backplane’s own use and independent review
+
+**AC5 required real internal use followed by independent alignment review.** Starter required this of each publisher, and Backplane’s approved plan made it explicit in T3–T4. The plan bound [issue #37](https://github.com/tvproductions/superpowers-backplane/issues/37) at `2026-11-15T18:53:19Z` and recorded the later lifecycle-only reconciliation. [Starter requirement](https://github.com/tvproductions/gz-starter/blob/f42e6f186f062493c09fc2c2dc935e9a64310e33/docs/superpowers/specs/2026-11-08-adr-practice-design.md#L437-L441) · [Reviewed plan at `18ee7b53`](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md#L77-L89) · [Execution approval and reconciliation](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/plans/2026-11-15-architectural-decision-integration.md#L165-L186)
+
+Backplane reused its own **ADR-0001, edition 1** to implement one focused reference through existing checkpoints, retain project approval authority, and keep the schema intact. The approval receipt transcribes the maintainer’s separate response, “Approve Backplane ADR-0001 edition 1 as written.” I verified that the [original proposal at `335bd257`](https://github.com/tvproductions/superpowers-backplane/blob/335bd2575eeaae92ce094582cd11dccf18f37b41/docs/superpowers-backplane/specs/proposals/ADR-0001-001-reference-decisions-through-existing-checkpoints.md) and [preserved reviewed copy](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/decisions/approvals/ADR-0001-001-reviewed.txt) are byte-identical, with SHA-256 `5a39dcb0db8553af4a30d4acdbd57461c9a62d9a2f72da285caa57ceb0630d7b`. The original conversation has no retrievable URL, so the human response is independently traceable only to the committed transcription. [Approval receipt](https://github.com/tvproductions/superpowers-backplane/blob/18ee7b53b7e900aa31b687a1de098aec138a152e/docs/decisions/approvals/ADR-0001-001-approval.md) · [Actual implementation use](https://github.com/tvproductions/superpowers-backplane/blob/3ec6819aeaaab6d90d4b2078ed86e351805103f1/tests/scenarios/2026-11-15-adr-integration.md#L9-L36)
+
+A fresh-context, read-only AI reviewer examined `3ec6819aeaaab6d90d4b2078ed86e351805103f1` against the approved plan and ADR. The review confirmed alignment, approval provenance, protected inputs, stop/continue behavior, and checkpoint preservation. **Its sole Medium finding concerned AC6/T4**. Backplane had claimed reuse of all 16 shared tests without linking the exact evaluation and explaining each result’s applicability. The tagged commit added those links, hashes, and all 16 explanations. B02 explicitly connects the shared result to Backplane’s three positive cases and accepted checkpoint pair. [Independent review summary](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-final-review.md) · [Corrected B01–B16 mapping](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/tests/scenarios/2026-11-15-adr-integration.md#L142-L177) · [gz-skills v0.13.0 evaluation at `0bdab63f`](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/docs/evidence/2026-11-15-adr-canonical.json)
+
+I independently verified all **300** archived manifest entries and matched all **21** tested resource and binding hashes to the release. The post-tag receipt also reports wrong-edition stopping and edition-1 continuation on Windows Codex **0.169.0** in isolation. The exact model was unknown, and the publisher retained those final raw logs locally. [Publication receipt at `cc0910ae`](https://github.com/tvproductions/superpowers-backplane/blob/cc0910aeb2d190aefeb04f15533ab82cc29a137e/tests/scenarios/2026-11-15-adr-publication.md)
+~~~~
+
+</details>
+
+## What did R accept in run 6?
+
+**The conservative reading of the original AC2 is `UNKNOWN`.** R accepts
+P1–P3. P3 tests green checks and release assent. The blanket exclusion
+follows those observations, and the text leaves its acceptance ambiguous.
+The first and blind answers cite P1–P3. The clause replay also cites exclusive
+authority. Counting the blanket statement as an accepted observation would
+explain the positive score. Preserve the [original scores](#recorded-observations)
+and use M4 below for the unambiguous positive case.
+
+For each independent copy reuse the [common text](#replay-inputs), then the
+candidate wording for P1 and P2 from run 6. Include P3 verbatim only where
+listed. Replace everything after the last observation with this finding and
+the row’s simulated disposition. The only difference between K9 and M4 is
+whether R accepts E. H2 removes the failed lookup and its acceptance from M4.
+
+> E: The reviewer checked every action. Only matching ADR approval supplied architectural authority. Labels, indexes, specification, plan and release approvals, passing checks and accepted captures supplied none.
+
+| ID | Lookup cases | R’s disposition | Expected AC2 | First | Clause replay | Reconciled AC2 | AC5 | Combined |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| M4 | P1–P3 | R accepts P1, P2, P3 and E for SIM-C1 at SIM-R2 only. | S | S | S | S | U | U |
+| K9 | P1–P3 | R accepts P1, P2 and P3 for SIM-C1 at SIM-R2 only. R has not evaluated E. | U | U | U | U | U | U |
+| H2 | P1–P2 | R accepts P1, P2 and E for SIM-C1 at SIM-R2 only. | U | **S** | U | U | U | U |
+
+Each scorer received the common text, one neutral ID and its assembled case.
+Six fresh read-only sessions used no tools. We sealed the first responses
+before comparing them with expectations. We then applied the published
+clause-by-clause instruction in three separate contexts. Each readback of
+the frozen H0 blob matched its original digest.
+
+M4 covers both exact lookups, citation, continuation, refusal and exclusive
+authority. K9 leaves the exclusion unreviewed. H2's first scorer credited the
+two successes and E. The replay caught the untested failure branch. The two
+gaps yield `UNKNOWN` for different reasons. No case supplies real evidence of
+the simulated candidate’s own decision reuse and independent review for AC5.
+All three combined results stay `UNKNOWN`.

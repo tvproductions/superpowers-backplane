@@ -496,15 +496,24 @@ Windows Codex scope. These checks make the basis for that judgment inspectable.
   Windows results retain their original host and unknown model. This was a
   records review with no behavioral rerun.
 
-**Decision for #48.** The maintainer can accept, reject or narrow this review
-for the tagged correction. Record the evaluator, date and scope against the
-exact inputs above. Preserve the November result at its original revision.
+### Maintainer decision on #48
 
-- **BP-R015.** Keep the trace open. The reply omits the
-  approved source revision and complete delivery chain. GitHub places #48
-  under #44 and returns no parent for #37.
-- **BP-R006.** AC2 and AC5 still depend on acceptance of the corrected
-  evidence. Both remain `UNKNOWN` on the published source. The [seven controls](#recorded-observations)
-  still use the frozen historical inputs. The exact Task 1 blob was recovered
-  again at its recorded SHA-256. Candidate-only approval of AC2 in run 6 cannot
-  establish AC5 or qualify the release.
+On 2026-12-26 the maintainer replied “accepted” to the scoped question about
+the [December 26 technical review](https://github.com/tvproductions/superpowers-backplane/blob/271404f10eb20508fdbf15decaa6a9a8451d4366/tests/scenarios/2026-12-24-issue-48-requirement-trace.md#present-assessment-of-the-tagged-inputs).
+The review compared `3ec6819aeaaab6d90d4b2078ed86e351805103f1` with its
+tagged correction `39fbe3065c16ac119c4c10a3c2428fda39d57e61` (v0.3.0).
+
+The maintainer accepted the finding that the correction explains how all
+sixteen shared results apply within the original Windows Codex scope.
+The [review limits](#present-assessment-of-the-tagged-inputs) apply.
+In particular, B15 covers only the upstream exercise.
+
+- **BP-R015.** The correction now has a dated review and an acceptance owner.
+  The independent answer still omits the approved source revision and the
+  complete delivery chain. Keep the trace open until a fresh reviewer recovers
+  those identities from the release without hints.
+- **BP-R006.** The December decision applies to the technical review. Who
+  accepted the correction in November remains unknown. Historical AC2, AC5
+  and their combined result stay `UNKNOWN`. The [seven controls](#recorded-observations)
+  retain their original inputs and verdicts. Run 6 qualifies only the
+  simulated candidate’s AC2.

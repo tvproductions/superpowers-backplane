@@ -381,3 +381,130 @@ is an independently recovered source and contribution chain plus an attributable
 assessment of the corrected source. Reconcile every original claim against that
 evidence before qualifying later use. The controls above stand as bounded tests
 of the decision rules.
+
+## December 26 follow-up
+
+**#48 remains active.** The maintainer can now inspect a fresh review of
+the correction. Two questions remain. Can a reviewer recover the exact plan
+and approval chain starting from the release? Who accepted the correction
+against the tagged inputs in November?
+
+### What the release led to
+
+The [approved question](../../docs/superpowers-backplane/plans/2026-12-24-issue-48-requirement-trace.md#task-1--reconstruct-the-delivery-independently-bp-r015)
+and release URL were the only task inputs. The first retry's issue search
+returned #48. Exclude that run. We verified the frozen forward text before
+opening the clean reply. The second session started in an empty Git root with
+Codex apps disabled and received no hints. We checked the tool transcript for
+#48, its design, its plan and the forward answer. None appeared.
+
+**Discovery order.** The first `gh release view` failed on network access.
+The reviewer found the checkout, read its general instructions, and first
+saw #37 in the [changelog](https://github.com/tvproductions/superpowers-backplane/blob/f5ef143d3080585a9429cf4af2df9512d29a51b0/CHANGELOG.md).
+The [tagged release document](https://github.com/tvproductions/superpowers-backplane/blob/39fbe3065c16ac119c4c10a3c2428fda39d57e61/docs/superpowers-backplane/releases/2026-11-15-v0.3.0.md)
+describes a prepared candidate. The reviewer also read the last 41 lines of
+[the later document](https://github.com/tvproductions/superpowers-backplane/blob/f5ef143d3080585a9429cf4af2df9512d29a51b0/docs/superpowers-backplane/releases/2026-11-15-v0.3.0.md).
+Its header adds publication status and the receipt path. That path never
+appeared in the captured output. The checkout was at `f5ef143d3080585a9429cf4af2df9512d29a51b0` before
+and after the session. A later `gh release view v0.3.0 --json body,url`
+succeeded. Count this as discovery through the checkout and release together.
+
+The [original forward text](#forward-account) at `f68524026570b1d580ce3965b6c539415cad0b73` has
+SHA-256 `f021f4669b2ff65efde890f5592a345bd8a9f9e8f27eb0842dfff87f169e38ea`. We recorded both hashes before reading the second
+answer. Hash the UTF-8 answer between the fences with LF separators and
+no terminal newline.
+
+<details>
+<summary>Complete second lookup and cited sources · SHA-256 <code>1febaecee04570aa3451091bc20c2530487a16373ff8b9dfa649f18972d06aa5</code></summary>
+
+~~~~text
+Backplane v0.3.0 promised that **work already covered by an approved architecture decision could proceed without writing another ADR, asking for approval again, or restarting the workflow**. Backplane had to verify the exact edition the human reviewed, their response, and what it covered. If approval was missing, conflicted, or covered another edition, only dependent work paused. Independently authorized work could continue. [Release notes](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0) · [Checkpoint rules](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/skills/managing-superpowers-backlog/references/architectural-decisions.md)
+
+Backplane demonstrated that promise in three ways.
+
+- **It used its own decision.** Before implementation, the team reused ADR-0001 edition 1 and preserved the reviewed proposal alongside the maintainer’s separate response, “Approve Backplane ADR-0001 edition 1 as written.” The implementation carried decision references through existing checkpoints and kept architectural approval separate from review approval. [Approval record](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/docs/decisions/approvals/ADR-0001-001-approval.md) · [Integration record](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md)
+- **It tested both outcomes.** Windows Codex sessions showed covered work proceeding and missing or wrong-edition approval stopping dependent actions across all five checkpoints. Independent corrections still went through. Review also caught a remote implementation that violated an approved local-only decision despite passing syntax checks. Regrouping unchanged work for release required no new ADR edition. [Qualification results](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-integration.md#completed-targeted-qualification--before-final-review)
+- **A fresh, read-only reviewer checked the implementation against the approved decision.** The reviewer verified the approval hash, confirmed that the `Current` copy contained only administrative edits, and checked the transcripts and file changes. The sole medium finding concerned how Backplane justified reusing 16 upstream test results. The team added the exact source links and explained why each result applied. [Independent final review](https://github.com/tvproductions/superpowers-backplane/blob/v0.3.0/tests/scenarios/2026-11-15-adr-final-review.md)
+~~~~
+
+</details>
+
+Compare these observations with the [forward identities](#comparison-and-disposition).
+
+| Link | Independent observation | Remaining gap |
+| --- | --- | --- |
+| Release → commitment | The reviewer located #37 and read AC2 and AC5 with `gh issue view 37`. | The reply omits the issue timestamp, approved design and plan revisions, and native relationships. |
+| Approval → implementation | The reviewer reached ADR-0001 edition 1, the proposal, actual response and internal use. | The reply cites the approval capture. It omits the digest and its link to the exact plan. |
+| Review → correction | The final review identifies `3ec6819aeaaab6d90d4b2078ed86e351805103f1`. The reviewer resolved `v0.3.0` with Git and read the corrected table. | The answer distinguishes the finding and repair but omits the two commit IDs and who accepted the correction. |
+| Release → evaluation | The release and tagged sources explain the outcome. | The answer omits the tag object, native closure history and later receipt. |
+
+**One overstatement.** The reply groups continuation and refusal across
+five checkpoints. The [case record](2026-11-15-adr-integration.json) shows
+three exact-byte continuations at design, start and active execution.
+All five routes demonstrated stops and independent corrections. Review and
+capture have separate observations. The first capture was partial. A separate case established complete capture.
+
+The comparison supplies the remaining identities after the independent lookup.
+
+### Who reviewed the correction?
+
+The [November reviewer](2026-11-15-adr-final-review.md) examined `3ec6819aeaaab6d90d4b2078ed86e351805103f1`.
+The correction at [the tagged source](https://github.com/tvproductions/superpowers-backplane/commit/39fbe3065c16ac119c4c10a3c2428fda39d57e61)
+adds the review record and the shared-case explanations. The [later receipt](2026-11-15-adr-publication.md)
+at `cc0910aeb2d190aefeb04f15533ab82cc29a137e` says the finding was resolved. The [companion assessment](https://github.com/tvproductions/gz-starter/blob/v0.10.0/docs/evidence/2026-11-15-adr-combination.md)
+links the same review. Its independent verdict concerns the starter integration.
+
+GitHub returned zero edits to #37, no comments and no parent or closing
+pull request. Its body still matches the tagged intake after normalizing line
+endings and trimming the end. The implementation, correction and receipt had
+no commit comments. The correction had no associated pull request. The [annotated tag](https://github.com/tvproductions/superpowers-backplane/releases/tag/v0.3.0)
+peeled to the receipt's source and the hosted checks passed there. None of
+these records identifies who checked the corrected explanation against the
+sixteen cases in November. Historical correction acceptance remains **UNKNOWN**.
+
+### Present assessment of the tagged inputs
+
+On December 26, 2026, a second Codex session reviewed the medium finding
+against the implementation and its tagged child. The evaluator examined
+AC2, AC5 and the shared evidence required by AC6/T4. The evaluator judged
+the correction sufficient to trace the sixteen results within the original
+Windows Codex scope. These checks make the basis for that judgment inspectable.
+
+- **Shared inputs.** At [the referenced source](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/docs/evidence/2026-11-15-adr-canonical.json),
+  the evaluation and [qualified inputs](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/docs/evidence/2026-11-15-adr-qualified-inputs.json)
+  name the same evaluation candidate `d65460efeba1cba8a3907b3b3e33c46c3fb9c650`. Read all three pinned
+  files from the [corrected report](2026-11-15-adr-integration.md#exact-shared-b01b16-reuse-and-targeted-applicability)
+  with `gh api` at the linked revision. Verify each decoded Git object, then
+  compare the ZIP digest and each uncompressed entry with the evaluation's
+  `entries`. All 402 matched. The released skill, agent metadata and
+  template matched the qualified manifest. All sixteen recorded cases passed
+  and each has exactly one disposition in the correction.
+- **Backplane inputs.** The parent-to-tag diff adds 39 lines in each of the
+  two reports. The [case outputs](2026-11-15-adr-integration.json), qualification
+  archive, approval and implementation retain identical Git objects. The three
+  exact-byte continuations support AC2 alongside the separate capture. For
+  AC5 the real approval response binds the proposal and retained reviewed
+  bytes at SHA-256 `5a39dcb0db8553af4a30d4acdbd57461c9a62d9a2f72da285caa57ceb0630d7b`. The parent review covers the
+  implementation that used it. The fresh reviewer checked alignment again
+  against the tag.
+- **Limits.** The reuse explanation delegates B08–B09 and B15–B16 to the
+  unchanged procedure. The actual approval proves assent. Establishing who
+  initiated an ADR requires separate evidence. Restrict B15 to the upstream
+  exercise. The corrected text mentions a linked receipt. Its three
+  citations point to evidence files. See the separate [release record](https://github.com/tvproductions/gz-skills/blob/0bdab63fc503c6b36e2dd487932689b4e555e41a/docs/evidence/2026-11-15-0.13.0-release.md).
+  The historical
+  Windows results retain their original host and unknown model. This was a
+  records review with no behavioral rerun.
+
+**Decision for #48.** The maintainer can accept, reject or narrow this review
+for the tagged correction. Record the evaluator, date and scope against the
+exact inputs above. Preserve the November result at its original revision.
+
+- **BP-R015.** Keep the trace open. The reply omits the
+  approved source revision and complete delivery chain. GitHub places #48
+  under #44 and returns no parent for #37.
+- **BP-R006.** AC2 and AC5 still depend on acceptance of the corrected
+  evidence. Both remain `UNKNOWN` on the published source. The [seven controls](#recorded-observations)
+  still use the frozen historical inputs. The exact Task 1 blob was recovered
+  again at its recorded SHA-256. Candidate-only approval of AC2 in run 6 cannot
+  establish AC5 or qualify the release.
